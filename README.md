@@ -41,7 +41,8 @@ across **12,000 GitHub repositories**.
   (e.g., *Keyword Stuffing*) closely resemble ordinary developers, showing that detection must rely on behavioral
   evidence rather than static profile metadata.
 
-The full ClickHouse database snapshot and trained models are distributed via Zenodo *(link to be added upon release)*.
+The full ClickHouse database snapshot, trained models, and archived replication bundle are hosted on Zenodo:
+[https://doi.org/10.5281/zenodo.24589827](https://doi.org/10.5281/zenodo.24589827).
 
 ## Repository Structure
 
@@ -65,10 +66,11 @@ taxonomy/              search log, reports, incidents, open codes, coding decisi
 2. A ClickHouse server, e.g. `docker run -d -p 8123:8123 clickhouse/clickhouse-server`.
    Set `SPREAD_CLICKHOUSE_URL`, `SPREAD_CLICKHOUSE_USER`, `SPREAD_CLICKHOUSE_PASSWORD` if they differ from the defaults
    (`http://127.0.0.1:8123/`, `default`, empty); the database name is `SPREAD_DATABASE` (default `spread`).
-3. Download the dataset bundle (see *Dataset*). It contains `tables/*.parquet` and `models/`:
-   load the tables with `python data/load.py <bundle>/tables`, and copy `models/issue_spam_model.pkl` to `reference/`
-   and `models/multilingual-e5-base/` (ONNX export of `intfloat/multilingual-e5-base`, revision
-   `d128750597153bb5987e10b1c3493a34e5a4502a`) to `reference/models/`.
+3. Download the dataset bundle from Zenodo ([https://doi.org/10.5281/zenodo.24589827](https://doi.org/10.5281/zenodo.24589827)),
+   which provides the 24 `*.parquet` table files and `models.tar.gz`:
+   place the `.parquet` files in a `tables/` directory and load them with `python data/load.py tables/`, and extract
+   `models.tar.gz` so that `issue_spam_model.pkl` is placed in `reference/` and `multilingual-e5-base/` (ONNX export of
+   `intfloat/multilingual-e5-base`, revision `d128750597153bb5987e10b1c3493a34e5a4502a`) is placed in `reference/models/`.
 
 ## Usage
 
