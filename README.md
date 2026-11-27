@@ -1,8 +1,29 @@
 # SPREAD: Symptom-driven Abuse Detection for GitHub
 
-Artifact of the paper *Weaponizing the Commons: Understanding the Abuse of the GitHub Ecosystem*.
-It contains the eight SPREAD detectors, the dataset needed to run them on the RQ1 benchmark, the detection results
-on the 12,000 scanned repositories, the RQ1-RQ4 analysis scripts, and the taxonomy coding materials.
+Replication package for the paper *Weaponizing the Commons: Understanding the Abuse of the GitHub Ecosystem*.
+
+## Overview
+
+Open-source hosting platforms such as GitHub are increasingly targeted by *abuse behaviors* that exploit legitimate
+discovery, collaboration, and reputation mechanisms to distort platform metrics, disrupt development workflows, and
+deceive developers. In this paper, we conduct a large-scale empirical study of GitHub abuse:
+
+- **Taxonomy (Sec. III)**: Through a multivocal literature review and systematic coding of 74 reports (46 incidents), we
+  distill **8 abuse behaviors across 3 categories** — *Discovery Manipulation* (Fake Stars, Automatic Updates, Keyword
+  Stuffing, Typo Squatting), *Collaboration Abuse* (Issue Spam, Reputation Farming), and *Credential Forgery* (Spoofed
+  Contributor, Fake Stats) — together with their observable symptoms and involved account roles.
+- **Detection Framework (RQ1)**: We design **SPREAD**, a symptom-driven detection framework covering all eight
+  behaviors, achieving **0.88 F1** (precision 0.86, recall 0.90) on a balanced 476-item benchmark.
+- **Empirical Findings (RQ2–RQ4)**: Scanning **12,000 GitHub repositories**, we find that detected abuse is highly
+  uneven (**7.16%** overall vs. **37.85%** among repositories with ≥ 10,000 stars), concentrating in popular and active
+  projects rather than a particular repository source; behaviors mostly occur independently and are executed by
+  specialized accounts recurring across repositories within a single behavior; and disposable accounts conducting
+  externally initiated abuse differ sharply from ordinary accounts, whereas owners conducting internally initiated abuse
+  resemble legitimate developers.
+
+This repository contains the eight SPREAD detectors, benchmark and calibration labels, pseudonymized scan results on the
+12,000 repositories, RQ1–RQ4 analysis scripts, and the taxonomy coding materials. The full database snapshot and trained
+models are distributed separately via Zenodo (link to be added upon release).
 
 ## Layout
 
