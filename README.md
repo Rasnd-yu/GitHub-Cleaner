@@ -1,31 +1,49 @@
-# SPREAD: Symptom-driven Abuse Detection for GitHub
+# Weaponizing the Commons: Understanding the Abuse of the GitHub Ecosystem
 
-Replication package for the paper *Weaponizing the Commons: Understanding the Abuse of the GitHub Ecosystem*.
+Official replication package and detection framework (**SPREAD**) for the paper *Weaponizing the Commons: Understanding
+the Abuse of the GitHub Ecosystem*.
 
-## Overview
+## Paper Summary
 
-Open-source hosting platforms such as GitHub are increasingly targeted by *abuse behaviors* that exploit legitimate
-discovery, collaboration, and reputation mechanisms to distort platform metrics, disrupt development workflows, and
-deceive developers. In this paper, we conduct a large-scale empirical study of GitHub abuse:
+Open-source hosting platforms such as GitHub have become critical infrastructure of the modern software supply chain.
+Beyond traditional code-level vulnerabilities, these platforms face covert socio-technical *abuse behaviors* that
+exploit legitimate discovery, collaboration, and reputation mechanisms to distort platform metrics, disrupt development
+workflows, and deceive developers.
 
-- **Taxonomy (Sec. III)**: Through a multivocal literature review and systematic coding of 74 reports (46 incidents), we
-  distill **8 abuse behaviors across 3 categories** — *Discovery Manipulation* (Fake Stars, Automatic Updates, Keyword
-  Stuffing, Typo Squatting), *Collaboration Abuse* (Issue Spam, Reputation Farming), and *Credential Forgery* (Spoofed
-  Contributor, Fake Stats) — together with their observable symptoms and involved account roles.
-- **Detection Framework (RQ1)**: We design **SPREAD**, a symptom-driven detection framework covering all eight
-  behaviors, achieving **0.88 F1** (precision 0.86, recall 0.90) on a balanced 476-item benchmark.
-- **Empirical Findings (RQ2–RQ4)**: Scanning **12,000 GitHub repositories**, we find that detected abuse is highly
-  uneven (**7.16%** overall vs. **37.85%** among repositories with ≥ 10,000 stars), concentrating in popular and active
-  projects rather than a particular repository source; behaviors mostly occur independently and are executed by
-  specialized accounts recurring across repositories within a single behavior; and disposable accounts conducting
-  externally initiated abuse differ sharply from ordinary accounts, whereas owners conducting internally initiated abuse
-  resemble legitimate developers.
+Through a multivocal literature review and systematic coding of **74 abuse reports (46 incidents)**, we distill a
+taxonomy of **8 representative abuse behaviors across 3 categories** — *Discovery Manipulation* (Fake Stars, Automatic
+Updates, Keyword Stuffing, Typo Squatting), *Collaboration Abuse* (Issue Spam, Reputation Farming), and *Credential
+Forgery* (Spoofed Contributor, Fake Stats) — and implement **SPREAD**, a symptom-driven detection framework deployed
+across **12,000 GitHub repositories**.
 
-This repository contains the eight SPREAD detectors, benchmark and calibration labels, pseudonymized scan results on the
-12,000 repositories, RQ1–RQ4 analysis scripts, and the taxonomy coding materials. The full database snapshot and trained
-models are distributed separately via Zenodo (link to be added upon release).
+### Research Questions & Key Findings
 
-## Layout
+- **RQ1 — Detection Effectiveness** (*How accurate and effective is SPREAD?*)
+  Evaluated on a balanced benchmark of **476** labeled instances covering all eight behaviors, SPREAD achieves an
+  overall **F1 of 0.88** (precision **0.86**, recall **0.90**). Manual verification of **344** detection results on the
+  scanning corpus further validates its performance beyond the benchmark.
+- **RQ2 — Prevalence & Involved Accounts** (*How prevalent are abuse behaviors across repositories, and which accounts are involved?*)
+  Across **12,000** repositories (trending, companion, and general), abuse is detected in **7.16%** overall and rises to
+  **37.85%** among repositories with ≥ 10,000 stars; the higher prevalence in trending repositories (**14.42%** vs.
+  **2.00%** in general) is largely explained by popularity and activity. Externally initiated *Issue Spam* and
+  *Reputation Farming* target popular projects, whereas *Typo Squatting* concentrates in small, young copycats. Among
+  **22,231** involved accounts, core developers of externally targeted projects are victims rather than perpetrators,
+  and automated accounts mainly act as media for *Issue Spam*.
+- **RQ3 — Co-occurrence Patterns** (*Do abuse behaviors exhibit co-occurrence patterns?*)
+  Only **7.68%** of flagged repositories exhibit more than one behavior, mostly trending repositories. The dominant pair
+  (*Issue Spam* and *Reputation Farming*) is largely explained by target popularity and is carried out by different
+  accounts. Multi-behavior accounts are predominantly victims or beneficiaries (only one account perpetrates two
+  behaviors); abuse accounts instead specialize and recur across repositories within a single behavior.
+- **RQ4 — Account Characteristics** (*What are the characteristics of accounts involved in abuse behaviors?*)
+  Profiling **21,152** accounts across four roles against non-abuse reference accounts reveals a clear divergence:
+  accounts executing externally initiated abuse (fake stargazers, spammers, reputation farmers) are young, inactive, and
+  often deleted, forming a distinct low-profile cluster; in contrast, owners conducting internally initiated abuse
+  (e.g., *Keyword Stuffing*) closely resemble ordinary developers, showing that detection must rely on behavioral
+  evidence rather than static profile metadata.
+
+The full ClickHouse database snapshot and trained models are distributed via Zenodo *(link to be added upon release)*.
+
+## Repository Structure
 
 ```
 detect.py              run the detectors on a list of repositories
