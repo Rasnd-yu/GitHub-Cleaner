@@ -139,9 +139,10 @@ Run from the repository root, e.g. `python analysis/RQ2_repos.py`; outputs go to
 
 ## Taxonomy materials
 
-`taxonomy/search_log.csv` (searches), `reports.csv` (102 candidate reports and screening decisions), `incidents.csv`,
-`open_codes.csv` (26 open codes), `coding_decisions.csv` (decisions of both coders and the adjudicated result per report
-and code), `incident_labels.csv`, `behaviors.csv`, `categories.csv`, `agreement.csv`, `saturation.csv`.
+`taxonomy/examples.md` (concrete illustrative examples for all eight behaviors), `search_log.csv` (searches),
+`reports.csv` (102 candidate reports and screening decisions), `incidents.csv`, `open_codes.csv` (26 open codes),
+`coding_decisions.csv` (decisions of both coders and the adjudicated result per report and code),
+`incident_labels.csv`, `behaviors.csv`, `categories.csv`, `agreement.csv`, `saturation.csv`.
 
 ## Ethics
 
