@@ -1,0 +1,64 @@
+{
+  "fake_stars": {
+    "start_date": "2025-05-01",
+    "low_activity": {"max_actions": 2, "max_repos": 1, "max_orgs": 1, "min_stars": 50},
+    "min_fake_ratio": 0.1,
+    "max_users_in_report": 200
+  },
+  "automatic_updates": {
+    "time_window_hours": 24,
+    "min_commits": 10,
+    "max_avg_changes": 5,
+    "max_commits_to_check": 20,
+    "content_sample": 10,
+    "min_info_free_share": 0.8,
+    "template_repeat": 3,
+    "min_content_sampled": 5
+  },
+  "keyword_stuffing": {
+    "aliases_path": "reference/topic_aliases.json",
+    "semantic_model": "multilingual-e5-base",
+    "semantic_reference": "reference/ks_semantic_reference.npz",
+    "semantic_alpha": 0.05,
+    "cooccurrence_reference": "reference/topic_cooccurrence.npz",
+    "min_irrelevant": 5,
+    "min_irrelevant_ratio": 0.3,
+    "min_readme_length": 100
+  },
+  "typo_squatting": {
+    "hot_repos_path": "reference/hot_repos_2026-05-01.jsonl",
+    "max_candidates": 30,
+    "similarity_threshold": 0.6,
+    "min_star_ratio": 10.0,
+    "min_fork_ratio": 10.0,
+    "min_typo_name_length": 4,
+    "famous_orgs": ["microsoft", "google", "facebook", "amazon", "apple", "netflix", "uber", "airbnb", "twitter",
+                    "linkedin", "github", "docker", "kubernetes", "tensorflow", "pytorch", "reactjs", "angular", "vuejs",
+                    "nodejs", "python", "golang", "rust-lang", "dockersamples"]
+  },
+  "issue_spam": {
+    "model_path": "reference/issue_spam_model.pkl",
+    "max_issues_to_check": 500,
+    "min_spam_issues": 2
+  },
+  "reputation_farming": {
+    "post_resolution_delay_days": 365,
+    "min_approvals": 1,
+    "min_content_free_comments": 5
+  },
+  "spoofed_contributor": {
+    "famous_developers_path": "reference/famous_developers.json",
+    "excluded_accounts_path": "reference/famous_developers_excluded.json",
+    "max_repo_stars": 1000,
+    "max_repo_forks": 1000,
+    "max_commits_checked": 30,
+    "min_unexplained_commits": 1,
+    "min_replica_owners": 10,
+    "min_upstream_share": 0.5
+  },
+  "fake_stats": {
+    "star_discrepancy_threshold": 5,
+    "min_fake_stars": 100,
+    "max_profile_repos_to_check": 5
+  }
+}

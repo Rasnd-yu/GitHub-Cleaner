@@ -1,0 +1,10 @@
+{
+  "description": "spoofed_contributor: accounts in famous_developers.json that are not individuals and are never treated as impersonated developers (accounts not recognized by is_machine).",
+  "accounts": {
+    "cursoragent": "commit identity of the Cursor editor AI agent",
+    "azure-sdk": "service account of the Azure SDK team",
+    "Octomerger": "bot that merges GitHub documentation pull requests",
+    "microsoftopensource": "open source management service account",
+    "HKUDS": "organization account"
+  }
+}

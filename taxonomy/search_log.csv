@@ -1,0 +1,57 @@
+query_id,date,source,query,result_links_returned
+Q01,2026-11-19,general web search engine,GitHub fake stars campaign malware repositories report,18
+Q02,2026-11-19,general web search engine,GitHub search manipulation automatic commits malicious repositories,10
+Q03,2026-11-19,general web search engine,GitHub repo confusion attack cloned repositories malware Apiiro,10
+Q04,2026-11-19,general web search engine,GitHub typosquatting repositories impersonating popular projects,15
+Q05,2026-11-19,general web search engine,GitHub topics keyword stuffing SEO malicious repositories,16
+Q06,2026-11-19,general web search engine,Stargazers Ghost Network GitHub Check Point,19
+Q07,2026-11-19,general web search engine,GitHub issues phishing notification fake security alert repositories OAuth app campaign,18
+Q08,2026-11-19,general web search engine,GitHub comments abused malware file upload Microsoft repository URL,17
+Q09,2026-11-19,general web search engine,Hacktoberfest spam pull requests maintainers DigitalOcean,19
+Q10,2026-11-19,general web search engine,GitHub fake fix comments Lumma Stealer issues malicious links,18
+Q11,2026-11-19,general web search engine,AI generated pull requests spam open source maintainers GitHub 2025,19
+Q12,2026-11-19,general web search engine,gitloker GitHub extortion notifications repositories wiped,18
+Q13,2026-11-19,general web search engine,GitHub contribution graph fake commits backdated profile manipulation,17
+Q14,2026-11-19,general web search engine,GitHub follower farming bots follow-back fake followers profile,18
+Q15,2026-11-19,general web search engine,North Korean IT workers fake GitHub profiles GitHub blog,17
+Q16,2026-11-19,general web search engine,GitHub spoofed commits impersonate famous developer unverified commits attack,10
+Q17,2026-11-19,general web search engine,GitHub achievements farming Pull Shark badges bots,18
+Q18,2026-11-19,general web search engine,GitHub Sponsors fraud abuse or fake engagement GitHub acceptable use enforcement spam accounts,17
+Q19,2026-11-19,general web search engine,empirical study spam GitHub issues pull requests bots arXiv,10
+Q20,2026-11-19,general web search engine,GitHub fake forks malicious forks inflate popularity study,10
+Q21,2026-11-19,general web search engine,GitHub Discussions spam crypto scam airdrop mentions developers phishing,18
+Q22,2026-11-19,general web search engine,Trend Micro GitHub repositories SEO README stealer BoryptGrab,20
+Q23,2026-11-19,general web search engine,GitHub repositories malware fake game cheats cracked software Redox stealer 1100 repositories,16
+Q24,2026-11-19,general web search engine,ReversingLabs Banana Squad GitHub trojanized repositories hidden backdoor,18
+Q25,2026-11-19,general web search engine,malicious proof of concept exploits GitHub fake PoC repositories study,10
+Q26,2026-11-19,general web search engine,Sophos ischhfd83 backdoored GitHub repositories automated commits workflow,18
+Q27,2026-11-19,general web search engine,airdrop farmers spamming GitHub low quality pull requests Starknet Celestia,16
+Q28,2026-11-19,general web search engine,GitHub SEO spam repositories backlinks gambling casino spam GitHub Pages,19
+Q29,2026-11-19,general web search engine,Du ACSAC 2020 Promotion-as-a-Service GitHub stars forks,18
+Q30,2026-11-19,general web search engine,GitHub stars bought for VC funding startups fake stars investors 2026,20
+Q31,2026-11-19,general web search engine,site:github.blog spam fake accounts inauthentic activity pull requests controls maintainers,16
+Q32,2026-11-19,general web search engine,GitHub 刷星 刷 star 黑产 买卖 开源项目,9
+Q33,2026-11-19,general web search engine,GitHub Actions marketplace typosquatting malicious actions impersonate verified creators,13
+Q34,2026-11-19,general web search engine,GitHub stars incentivized airdrop reward star repository token giveaway inauthentic engagement,19
+Q35,2026-11-19,general web search engine,typosquatted Go modules GitHub repositories impersonate popular packages Socket 2025,19
+Q36,2026-11-19,general web search engine,GitHub notification phishing fake job offer mentions developers crypto scam 2023 2024,18
+Q37,2026-11-19,general web search engine,OpenSSF Siren reputation farming closed issues pull requests advisory,16
+Q38,2026-11-19,general web search engine,fake GitHub repositories AI tools malware lure 2025 fake DeepSeek OpenClaw repos stars,19
+Q39,2026-11-19,general web search engine,GitHub spam issues porn links SEO spam issue tracker flood repositories,19
+Q40,2026-11-19,general web search engine; verification search,QuipNetwork airdrop star all repositories GitHub stars 48 hours,19
+Q41,2026-11-19,general web search engine; verification search,Archestra spam pull requests commit author existing contributor GitHub interaction limit bypass,18
+Q42,2026-11-19,general web search engine; verification search,Huntress Bing AI search fake OpenClaw installer GitHub repository infostealer,20
+Q43,2026-11-19,general web search engine; verification search,fake DeepSeek TUI GitHub repositories Rust malware researchers report,20
+Q44,2026-11-19,general web search engine; verification search,"BleepingComputer 35,000 code repos not hacked clones flood GitHub to serve malware August 2022",20
+Q45,2026-11-19,general web search engine; verification search,"Wired ""The GitHub Black Market That Helps Coders Cheat the Popularity Contest"" date author",16
+Q46,2026-11-19,general web search engine; verification search,"""Machine Learning-Based Spam Filter for GitHub Repository Issues"" Firake",16
+Q47,2026-11-20,general web search engine; round 2,"GitHub repositories fake activity automated commits GitHub Actions ""recently updated"" malware campaign",
+Q48,2026-11-20,general web search engine; round 2,GitHub repository topics abuse spam tags SEO malicious repositories topics poisoning,
+Q49,2026-11-20,general web search engine; round 2,GitHub commit impersonation Linus Torvalds fake commits contributors list spoofed author,
+Q50,2026-11-20,general web search engine; round 2,Dependabot impersonation commits GitHub malicious commits fake author Checkmarx 2023,
+Q51,2026-11-20,general web search engine; round 2,GitHub contribution graph auto commit bot keep streak green squares abuse,
+Q52,2026-11-20,general web search engine; round 2,"""co-authored-by"" abuse GitHub fake co-author famous developers contributors spoof",
+Q53,2026-11-20,general web search engine; round 2,GitHub repositories stuffed with unrelated topics free robux keygen crack spam repositories search results,
+Q54,2026-11-20,general web search engine; round 2,"GitHub topics manipulation trending topics spam repositories ""topics"" blackhat SEO malware lure 2025",
+Q55,2026-11-20,general web search engine; backward snowballing from R51 (GitVenom mention),Kaspersky GitVenom GitHub repositories auto-commits fake projects 2025 Securelist,
+Q56,2026-11-20,general web search engine; backward snowballing from R57 (TeamPCP mention),TeamPCP supply chain campaign spoofed maintainer identity git commits 2026,

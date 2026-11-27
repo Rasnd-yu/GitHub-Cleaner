@@ -1,0 +1,4 @@
+category,behaviors,shared property (card-sort criterion: exploited platform function),n_incidents
+Discovery Manipulation,FS AU KS TS,"manipulates the signals developers use to find and choose repositories (popularity, recency, search relevance, project name)",21
+Collaboration Abuse,IS RF,"uses other projects' collaboration channels (issues, comments, PRs, reviews)",17
+Credential Forgery,SC FK,"forges or borrows identity and track-record signals (commit authorship, profile metrics)",15

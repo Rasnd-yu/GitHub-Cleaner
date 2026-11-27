@@ -1,0 +1,11 @@
+{
+  "description": "fake_stats: accounts whose cards are not counted as \"someone else's statistics card\": authors of the card services (their logins are the documentation examples) and authors of published profile README templates.",
+  "accounts": {
+    "anuraghazra": "author of anuraghazra/github-readme-stats (documentation example)",
+    "DenverCoder1": "author of DenverCoder1/github-readme-streak-stats (documentation example)",
+    "ryo-ma": "author of ryo-ma/github-profile-trophy (documentation example)",
+    "vn7n24fzkq": "author of vn7n24fzkq/github-profile-summary-cards (documentation example)",
+    "Ashutosh00710": "author of Ashutosh00710/github-readme-activity-graph (documentation example)",
+    "iuricode": "published the profile README template iuricode/readme-template"
+  }
+}

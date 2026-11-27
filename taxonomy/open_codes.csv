@@ -1,0 +1,27 @@
+open_code,label,axial_concept
+OC01,stars bought or sold,FS
+OC02,stars from fake or low-activity accounts,FS
+OC03,stars exchanged or rewarded,FS
+OC04,frequent trivial automated commits or updates,AU
+OC05,popular or unrelated keywords as topics,KS
+OC06,names identical or similar to popular projects,TS
+OC07,copies of legitimate projects carrying malicious code,TS
+OC08,phishing or malware content in issues,IS
+OC09,spam or malicious comments,IS
+OC10,mentions that trigger notification e-mails,IS
+OC11,low-quality or spam pull requests,IS
+OC12,late interactions on closed or merged items,RF
+OC13,forged commit authorship,SC
+OC14,backdated commits or fabricated contribution graph,FK
+OC15,fake or farmed followers,FK
+OC16,farmed achievements or badges,FK
+OC17,inflated or borrowed profile signals,FK
+OC18,fake organization affiliation,FK
+OC19,README stuffed with SEO keywords,emergent (out of scope)
+OC20,comment attachments yield trusted-looking URLs,emergent (out of scope)
+OC21,fake developer personas,emergent (out of scope)
+OC22,compromised or hijacked accounts used,condition/consequence
+OC23,AI-generated content or AI agents,condition/consequence
+OC24,platform removal or response,condition/consequence
+OC25,malware delivered via releases or downloads,condition/consequence
+OC26,contributions or endorsements made to build reputation,RF

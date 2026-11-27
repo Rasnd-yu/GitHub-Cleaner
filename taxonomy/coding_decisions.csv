@@ -1,0 +1,268 @@
+report_id,incident_id,open_code,label,concept,coder1,coder2,final,basis,evidence
+R1,I45,OC15,fake or farmed followers,FK,K,K,K,agreement,After every account was created it would then follow my friend’s Github and logout immediately afterwards.
+R2,I51,OC13,forged commit authorship,SC,K,K,K,agreement,The only thing that GitHub is doing here is linking the fake commit to their account based on their e-mail address.
+R3,I33,OC05,popular or unrelated keywords as topics,KS,D,D,D,agreement,
+R3,I33,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R3,I33,OC09,spam or malicious comments,IS,D,D,D,agreement,
+R3,I33,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R3,I33,OC11,low-quality or spam pull requests,IS,K,K,K,agreement,"""And each of them requires maintainer time to visit the pull request page, evaluate its spamminess, close it, tag it as spam, lock the thread to prevent further spam comments, and then report the spammer to GitHub in the hopes of stopping their time-wasting rampage."" Since then, the number of pull requests identified as spam has risen to 28."
+R4,I33,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R4,I33,OC11,low-quality or spam pull requests,IS,K,K,K,agreement,"Digital Ocean addresses spam in their FAQ, putting the burden of dealing with it entirely on the maintainers: Spammy pull requests can be given a label that contains the word “invalid” or “spam” to discount them."
+R5,I03,OC01,stars bought or sold,FS,K,K,K,agreement,"According to our observations about price (i.e., $0.50 for each fork operation and $0.40 for each star operation) in Section 2.2, the lower bound of the revenue of all promotion service providers could have been up to $3.41 million in 2018 and $4.37 million in 2019."
+R5,I03,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"4.5 Fake Stars and Forks Since the profit of GitHub promoters mainly comes from stars and forks, they must perform numerous star and fork operations."
+R5,I03,OC03,stars exchanged or rewarded,FS,K,K,K,agreement,"One of them is called GitStar [23], which serves as a platform for users to exchange their stars and forks."
+R5,I03,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R5,I03,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R5,I03,OC13,forged commit authorship,SC,D,D,D,agreement,
+R5,I03,OC14,backdated commits or fabricated contribution graph,FK,K,K,K,agreement,"Note that though this feature has been discovered before for creating pixel art on a personal homepage in GitHub [16], we are the first to report how this can be abused for promotion."
+R5,I03,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R5,I03,OC17,inflated or borrowed profile signals,FK,D,D,D,agreement,
+R6,I40,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R6,I40,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R6,I40,OC13,forged commit authorship,SC,K,K,K,agreement,"Adding Spoofed Contributors In a similar manner, it is also possible to spoof the identity of the committer and attribute a commit to a real existing user account on GitHub."
+R6,I40,OC14,backdated commits or fabricated contribution graph,FK,K,K,K,agreement,"If we go on with our previous example, fake commit in April 2010, we can see that the activity graph is as follows: At this point, there is nothing preventing us from automatically generating fake commits and fill our graph of 2010 to look however we want."
+R6,I40,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R7,I40,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R7,I40,OC13,forged commit authorship,SC,K,K,K,agreement,"Furthermore, the researchers discovered that the identity of the committer can be spoofed, to attribute the commit to a real GitHub account, such as a top contributor on the platform."
+R7,I40,OC14,backdated commits or fabricated contribution graph,FK,K,K,K,agreement,"“Since the activity graph displays activity on both public and private repositories, it is impossible to discredit these fake commits and therefore this deception technique can be hard to detect as well,” Checkmarx says."
+R8,I40,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R8,I40,OC13,forged commit authorship,SC,K,K,K,agreement,GitHub provides a pair of features that developers can use to mitigate the risk of falling for spoofed contributors or falsified commits.
+R8,I40,OC14,backdated commits or fabricated contribution graph,FK,K,K,K,agreement,"GitHub provides this commit data in activity graphs on the user’s profile page, but these data points can be easily manipulated, Yehuda Gelb, security researcher at Checkmarx, said in a video on Checkmarx’ blog."
+R9,I10,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R9,I10,OC07,copies of legitimate projects carrying malicious code,TS,K,K,K,agreement,Malicious clones equip attackers with remote access Developer James Tucker pointed out that cloned repositories containing the malicious URL not only exfiltrated a user's environment variables but additionally contained a one-line backdoor.
+R10,I02,OC01,stars bought or sold,FS,K,K,K,agreement,"For the bargain price of $6 paid in ether, the crypto token of the Ethereum blockchain, WIRED bought 50 stars for a dormant GitHub project via the straightforwardly branded site BuyGithub.com."
+R10,I02,OC02,stars from fake or low-activity accounts,FS,M,M,M,agreement,
+R11,I42,OC13,forged commit authorship,SC,(not coded),K,K,adjudicated (supplemented in manual review): SC: the article demonstrates adding celebrity contributors such as Linus Torvalds,"All you need to do is to add the desired contributor to the commit, and suddenly as a Christmas miracle, he becomes one!"
+R11,I42,OC14,backdated commits or fabricated contribution graph,FK,(not coded),K,K,adjudicated (supplemented in manual review): FK: backdated commits give a new account a year of contributions,"all you should do is manipulate the commit date, and GitHub will present it as if you were active 24/7/365, including Saturdays and Holidays."
+R11,I42,OC16,farmed achievements or badges,FK,(not coded),K,K,adjudicated (supplemented in manual review): FK: achievements unlocked through API automation,"Using the GitHub API and simple automation, you can achieve all the badges within a few seconds or the golden level of them within an hour (darn them rate limit)."
+R11,I42,OC17,inflated or borrowed profile signals,FK,K,K,K,agreement,"Unfortunately, GitHub design allows attackers to spoof their profile's credibility, thus fooling legitimate users into trusting them."
+R11,I42,OC18,fake organization affiliation,FK,(not coded),K,K,adjudicated (supplemented in manual review): FK: fake organization affiliation on the profile,The verification symbol does not verify whether you work in that company but only proves that the company’s domain is verified.
+R12,I04,OC01,stars bought or sold,FS,K,K,K,agreement,"They will sell you 1,000 fake GitHub stars for as little as $64."
+R12,I04,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"You might be tempted to frame this up as a classical machine learning problem: simply buy some fake stars, and train a classifier to identify real vs fake stars."
+R12,I04,OC03,stars exchanged or rewarded,FS,D,D,D,agreement,
+R12,I04,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R12,I04,OC15,fake or farmed followers,FK,D,K,K,"adjudicated: FK: the same fake accounts follow the same users, i.e., purchased followers inflate profile statistics","If we use these as a starting point, we see that these fake profiles have been used to follow the same users, fork the same repos and star the same projects."
+R12,I04,OC17,inflated or borrowed profile signals,FK,D,D,D,agreement,
+R13,I34,OC08,phishing or malware content in issues,IS,(not coded),K,K,adjudicated (supplemented in manual review): IS: issues opened only to farm airdrops,"“Please don’t submit a GitHub issue just for farming purposes,” said a researcher at Scroll known as Pseudo."
+R13,I34,OC09,spam or malicious comments,IS,K,K,K,agreement,"Spamming GitHub comments Pseudo noted that the Scroll GitHub repository received more than 1,000 comments over the weekend, the vast majority coming from airdrop farmers."
+R13,I34,OC12,late interactions on closed or merged items,RF,D,D,D,agreement,
+R13,I34,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R14,I09,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,Uploading them back to GitHub with identical names.
+R14,I09,OC07,copies of legitimate projects carrying malicious code,TS,K,K,K,agreement,"The targeted repos are in a small niche and have low popularity, making it easier for unsuspecting developers to make the mistake and clone their malicious impersonators."
+R14,I09,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R14,I09,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R15,I09,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"But dependency confusion attacks take advantage of how package managers work, while repo confusion attacks simply rely on humans to mistakenly pick the malicious version over the real one, sometimes employing social engineering techniques."
+R15,I09,OC07,copies of legitimate projects carrying malicious code,TS,K,K,K,agreement,GitHub is under attack from malicious forks—clones of established software repositories with injected Trojans.
+R16,I09,OC06,names identical or similar to popular projects,TS,(not coded),D,D,adjudicated (supplemented in manual review): no evidence on how names were imitated in this report; copying is OC07,
+R16,I09,OC07,copies of legitimate projects carrying malicious code,TS,K,K,K,agreement,"plan by which attackers are using automated procedures to copy and insert harmful code into preexisting repositories, giving the impression that they are authentic."
+R17,I09,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"The ""repo confusion"" scheme is simple: programmatically copying, Trojanizing, and reuploading existing repos, hoping that developers download the wrong one."
+R17,I09,OC07,copies of legitimate projects carrying malicious code,TS,K,K,K,agreement,"The ""repo confusion"" scheme is simple: programmatically copying, Trojanizing, and reuploading existing repos, hoping that developers download the wrong one."
+R18,I09,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"Apiiro discovers malicious GitHub repository confusion campaign - TFiR 0 Apiiro researchers recently discovered a malicious repository confusion campaign that has impacted over 100,000 GitHub repositories."
+R18,I09,OC07,copies of legitimate projects carrying malicious code,TS,D,D,D,agreement,
+R19,I31,OC08,phishing or malware content in issues,IS,(not coded),K,K,adjudicated (supplemented in manual review): IS: crypto lures and fake recruitment phishing in issue/PR discussions,This campaign is a coordinated eﬀort to post comments on otherwise unrelated discussions in GitHub issues and PRs advertising a supposed cryptocurrency product launch and urging users to click through certain links.
+R19,I31,OC09,spam or malicious comments,IS,(not coded),K,K,"adjudicated (supplemented in manual review): IS: 149 observed spam comments targeting 2,825 users",This campaign is a coordinated eﬀort to post comments on otherwise unrelated discussions in GitHub issues and PRs advertising a supposed cryptocurrency product launch and urging users to click through certain links.
+R19,I31,OC10,mentions that trigger notification e-mails,IS,K,K,K,agreement,The examples analyzed are two distinct spam campaigns observed on GitHub in early 2024 and the analysis shows that users are clearly targeted algorithmically and that the targeting method correlates with some topical interests such as cryptocurrencies as well as certain social niches related to those same preferences.
+R20,I07,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,Many of the stargazers are created on the same date.
+R20,I07,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,"Automatic Updates By leveraging GitHub Actions, the attackers automatically update the repositories at a very high frequency by modifying a file, usually called “log”, with the current date and time or just some random small change."
+R20,I07,OC05,popular or unrelated keywords as topics,KS,K,K,K,agreement,"Key Points GitHub search manipulation: Attackers create malicious repositories with popular names and topics, using techniques like automated updates and fake stars to boost search rankings and deceive users."
+R20,I07,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R21,I07,OC01,stars bought or sold,FS,M,M,M,agreement,
+R21,I07,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"""Attackers create malicious repositories with popular names and topics, using techniques like automated updates and fake stars to boost search rankings and deceive users,"" security researcher Yehuda Gelb said."
+R21,I07,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,"""Attackers create malicious repositories with popular names and topics, using techniques like automated updates and fake stars to boost search rankings and deceive users,"" security researcher Yehuda Gelb said."
+R21,I07,OC05,popular or unrelated keywords as topics,KS,K,K,K,agreement,"""Attackers create malicious repositories with popular names and topics, using techniques like automated updates and fake stars to boost search rankings and deceive users,"" security researcher Yehuda Gelb said."
+R22,I07,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"Fake accounts starring the malicious repository Source: Checkmarx Hiding in Visual Studio projects The malware payload is usually hidden inside build events in malicious Visual Studio project files, although Checkmarx has seen some variations."
+R22,I07,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,Examples of malicious repositories Source: Checkmarx The attackers utilized GitHub Actions to automatically update these repositories at a very high frequency by modifying a log file with a minor random change.
+R22,I07,OC05,popular or unrelated keywords as topics,KS,K,D,D,"adjudicated: this report says ""named after popular topics"", i.e., repository names; KS of I07 rests on the Checkmarx reports",
+R23,I07,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"Attackers were also observed creating multiple fake accounts in order to promote their own malicious repositories, adding fake stars in an attempt to make the asset seem more trustworthy."
+R23,I07,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,"The first of these involves leveraging the platform’s automation tool, GitHub Action, to frequently update the malicious repositories, making very minor tweaks to a log file or by updating the date or time, for example."
+R24,I53,OC13,forged commit authorship,SC,D,D,D,agreement,
+R24,I53,OC14,backdated commits or fabricated contribution graph,FK,K,K,K,agreement,"Another 🤯 thing I have learned is that when using GitHub, there are two commit dates - the original Author Date (marking the point of time when the commit was created) and Commit Date (changing when the commit gets edited - or rebased)."
+R25,I24,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R25,I24,OC08,phishing or malware content in issues,IS,D,K,K,adjudicated: IS: phishing comments posted in issue and PR threads,"Since at least February, dozens of developers targeted in this campaign have received similar fake job offers or security alert emails from ""notifications@github.com"" after being tagged in spam comments added to random repo issues or pull requests using compromised GitHub accounts."
+R25,I24,OC09,spam or malicious comments,IS,K,K,K,agreement,"Since at least February, dozens of developers targeted in this campaign have received similar fake job offers or security alert emails from ""notifications@github.com"" after being tagged in spam comments added to random repo issues or pull requests using compromised GitHub accounts."
+R25,I24,OC10,mentions that trigger notification e-mails,IS,K,K,K,agreement,"Since at least February, dozens of developers targeted in this campaign have received similar fake job offers or security alert emails from ""notifications@github.com"" after being tagged in spam comments added to random repo issues or pull requests using compromised GitHub accounts."
+R25,I24,OC11,low-quality or spam pull requests,IS,D,D,D,agreement,
+R26,I38,OC11,low-quality or spam pull requests,IS,D,D,D,agreement,
+R26,I38,OC12,late interactions on closed or merged items,RF,K,K,K,agreement,This includes commenting or approving on these closed items.
+R27,I38,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R27,I38,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R27,I38,OC12,late interactions on closed or merged items,RF,K,K,K,agreement,The suspicious activity that prompted the discussion was regarding certain Github accounts approving or commenting on old pull requests and issues that had long been resolved or closed.
+R27,I38,OC13,forged commit authorship,SC,D,D,D,agreement,
+R27,I38,OC14,backdated commits or fabricated contribution graph,FK,M,M,M,agreement,
+R27,I38,OC17,inflated or borrowed profile signals,FK,D,D,D,agreement,
+R28,I38,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R28,I38,OC11,low-quality or spam pull requests,IS,M,M,M,agreement,
+R28,I38,OC12,late interactions on closed or merged items,RF,K,K,K,agreement,Participants in the discussion on OpenSSF’s Slack channel reported that suspicious and spammy accounts have been commenting on and approving issues and PRs that were closed/merged over a year ago.
+R29,I38,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R29,I38,OC12,late interactions on closed or merged items,RF,K,K,K,agreement,"So, the issue revolves around GitHub (or equivalent platforms) accounts approving or commenting on old pull requests and issues that were already resolved or closed, where these meaningless contributions show up prominently on the user’s profile and activity feed, making their involvement seem more significant than it actually is, without closer look."
+R29,I38,OC14,backdated commits or fabricated contribution graph,FK,M,M,M,agreement,
+R29,I38,OC17,inflated or borrowed profile signals,FK,D,D,D,agreement,
+R30,I24,OC10,mentions that trigger notification e-mails,IS,K,K,K,agreement,"As a result, all the tagged users receive emails from the notifications@github.com address."
+R31,I08,OC01,stars bought or sold,FS,K,K,K,agreement,"Considering that Stargazers Ghost Network has operated publicly since July 2023 and likely on a smaller scale since August 2022, we estimate the total profit to be approximately $100,000 for the entire lifespan of Stargazers Ghost Network."
+R31,I08,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,Figure 1 – Stargazer Ghost account.
+R31,I08,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R31,I08,OC05,popular or unrelated keywords as topics,KS,D,D,D,agreement,
+R31,I08,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R31,I08,OC07,copies of legitimate projects carrying malicious code,TS,D,D,D,agreement,
+R31,I08,OC15,fake or farmed followers,FK,D,K,K,adjudicated: FK: the operator sells GitHub following services,"According to the post, this account offers services for starring, following, forking, and watching GitHub accounts and repositories, as well as fulfilling any other requested actions on GitHub."
+R32,I01,OC01,stars bought or sold,FS,K,K,K,agreement,"An example repository that probably bought fake stars Example repositories that are probably a victim of fake star campaigns (their shared spikes are possibly due to a large swarm of fake star accounts starring all of them around the same time, note the sudden bump of fake stars since 2024) Introducing a New “Suspicious Stars on GitHub” Alert # Based on this research, Socket is launching a new “Su"
+R32,I01,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,Fake star campaigns are rapidly growing.
+R32,I01,OC07,copies of legitimate projects carrying malicious code,TS,D,D,D,agreement,
+R32,I01,OC17,inflated or borrowed profile signals,FK,D,D,D,agreement,
+R33,I26,OC08,phishing or malware content in issues,IS,D,K,K,adjudicated: IS: existing issues carry malware-lure comments,GitHub users are reporting a new influx of spambots hitting their issues with comments that link to malicious executables.
+R33,I26,OC09,spam or malicious comments,IS,K,K,K,agreement,GitHub users are reporting a new influx of spambots hitting their issues with comments that link to malicious executables.
+R33,I26,OC10,mentions that trigger notification e-mails,IS,K,K,K,agreement,The spam comments also land in email inboxes for those with email notifications turned on.
+R33,I26,OC11,low-quality or spam pull requests,IS,D,D,D,agreement,
+R34,I26,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R34,I26,OC09,spam or malicious comments,IS,K,K,K,agreement,Not The First Attempt at Weaponizing GitHub Comments This isn’t the first time GitHub comments have been weaponized to spread malware.
+R35,I15,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"Next, we created multiple organizations with names closely resembling the well-known projects and forked all their repositories related to GitHub Actions."
+R35,I15,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R35,I15,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R36,I25,OC07,copies of legitimate projects carrying malicious code,TS,D,D,D,agreement,
+R36,I25,OC08,phishing or malware content in issues,IS,K,K,K,agreement,"Last month, BleepingComputer reported that threat actors were replying to people's questions in GitHub Issues with fake fixes that also installed the Lumma Stealer malware."
+R36,I25,OC10,mentions that trigger notification e-mails,IS,K,K,K,agreement,"To make the lure more convincing, the email originates from legitimate GitHub email address, notifications@github.com, and is signed ""Best regards, Github Security Team"" in the message body."
+R37,I25,OC07,copies of legitimate projects carrying malicious code,TS,D,D,D,agreement,
+R37,I25,OC08,phishing or malware content in issues,IS,K,K,K,agreement,I read it as github-scammer.com I think this is more a skill issue rather than something that needs to try to be stopped technically.
+R37,I25,OC09,spam or malicious comments,IS,D,D,D,agreement,
+R37,I25,OC10,mentions that trigger notification e-mails,IS,K,K,K,agreement,"The comment is what’s malicious, but the email would pass SPF etc since it’s a notification email from github itself which contains the user input."
+R38,I01,OC01,stars bought or sold,FS,K,K,K,agreement,"5.2 Finding 8: Buying fake stars may help a repository gain real attention in the short term (i.e., less than two months), but the effect is about 5x smaller compared to real stars; in the long term, buying fake stars has a negative effect on star gain."
+R38,I01,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"Since accounts with the low-activity signature (31.99% of accounts in fake star campaigns) have one day of activity by construction, we focus on the activity duration of accounts with the lockstep signature."
+R38,I01,OC03,stars exchanged or rewarded,FS,K,M,M,"adjudicated: exchange platforms are cited as background, not observed in the study",
+R38,I01,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R38,I01,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R38,I01,OC09,spam or malicious comments,IS,D,D,D,agreement,
+R38,I01,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R38,I01,OC17,inflated or borrowed profile signals,FK,M,M,M,agreement,
+R39,I01,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"This reduced the result to 3,100,000 fake stars given by 278,000 accounts to 15,835 repositories."
+R40,I16,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R40,I16,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"We identified 25 typosquatting repositories, many of which targeted popular actions such as actions/checkout."
+R40,I16,OC07,copies of legitimate projects carrying malicious code,TS,D,D,D,agreement,
+R41,I32,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R41,I32,OC08,phishing or malware content in issues,IS,K,K,K,agreement,1 January 2025 249 Machine Learning-Based Spam Filter for GitHub Repository Issues of spam issues can degrade quality of Issue Tracking System and complicates the task of identifying the issues to collaborate on.
+R41,I32,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R42,I54,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R42,I54,OC06,names identical or similar to popular projects,TS,D,M,M,adjudicated: repo confusion (I09) is mentioned as a prior incident,
+R42,I54,OC07,copies of legitimate projects carrying malicious code,TS,M,M,M,agreement,
+R42,I54,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R42,I54,OC12,late interactions on closed or merged items,RF,D,D,D,agreement,
+R42,I54,OC13,forged commit authorship,SC,K,K,K,agreement,"2) Reputation Hijacking: Malicious pushers can add popular OSS contributors with GitHub accounts, e.g., Linus Torvalds, to their potentially malicious repositories."
+R42,I54,OC17,inflated or borrowed profile signals,FK,K,K,K,agreement,"The account claims the unverified address; others cannot reclaim the same address, GitHub links the account to all commits that contain the address, and generates a link to the corresponding user profile."
+R43,I55,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,"The attackers weren’t, of course, manually updating each of the 200 repositories to maintain authenticity, but simply used timestamp files that updated every few minutes."
+R44,I55,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,"The threat actors also used tags and fake commits, updating a timestamp file every few minutes to trick victims into believing their GitHub repositories were active and legitimate."
+R44,I55,OC13,forged commit authorship,SC,D,D,D,agreement,
+R45,I13,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R45,I13,OC05,popular or unrelated keywords as topics,KS,K,K,K,agreement,"A quote from the article translated to english: When there are not enough topics, try mixing up the words: capcut pro crack pc / capcut pro crack download for pc / free download capcut pro / download capcut pro crack Add these words to the beginning and end of each topic: free / download / crack / cracked / for pc / pc crack и тд For games, use words: download / free / cheat(s) / hack(s) / wallhac"
+R45,I13,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R45,I13,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R46,I13,OC05,popular or unrelated keywords as topics,KS,K,K,K,agreement,"Key tactics include: Topic Poisoning: Repositories are tagged with search-optimized phrases like free Roblox aimbot download or FL Studio crack for PC, exploiting GitHub’s topic system to surface in Google searches."
+R46,I13,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R46,I13,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R47,I17,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"Developers should audit new modules in isolated environments, carefully review commits for anomalies, and pay special attention to any package that closely mimics a known library’s name."
+R47,I17,OC07,copies of legitimate projects carrying malicious code,TS,(not coded),K,K,adjudicated (supplemented in manual review): TS: clones of the hypert library with hidden functions,"These typosquatted clones – github.com/shallowmulti/hypert, github.com/shadowybulk/hypert, github.com/belatedplanet/hypert, and github.com/thankfulmai/hypert – embed concealed functions to enable remote code execution."
+R48,I23,OC08,phishing or malware content in issues,IS,K,K,K,agreement,"Related Articles: FakeGit malware campaign returns with 17,610 malicious GitHub repos Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions Hackers compromise 4,800 GitHub accounts to steal cloud credentials Fake security tools on GitHub push backdoors and infostealers Fake OpenAI, SpaceX events used to steal Microsoft, Google accounts GitHub GitHub Issue OAuth Phishing Repository Lawr"
+R48,I23,OC09,spam or malicious comments,IS,D,D,D,agreement,
+R49,I23,OC08,phishing or malware content in issues,IS,K,K,K,agreement,"April 30, 2025 Attack Overview Step 1: Phishing Alert via GitHub Issues Attackers post fake security alerts to GitHub Issues, which automatically trigger email notifications to developers."
+R49,I23,OC10,mentions that trigger notification e-mails,IS,K,K,K,agreement,"April 30, 2025 Attack Overview Step 1: Phishing Alert via GitHub Issues Attackers post fake security alerts to GitHub Issues, which automatically trigger email notifications to developers."
+R50,I35,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R50,I35,OC08,phishing or malware content in issues,IS,K,K,K,agreement,"""Not only does Github provide site-integrated tools that allow users to submit fake, machine-generated issues and PRs in violation of my project's submission rules, they then cover up the fact the tools were used in the first place, preventing me from enforcing my project's rules manually,"" McClure said."
+R50,I35,OC11,low-quality or spam pull requests,IS,K,D,K,adjudicated: IS: maintainers report machine-generated PRs submitted against project rules,"Following a frustrating incident with an AI-generated fake vulnerability report, the curl project authored new documentation requiring contributors to disclose any use of AI tools when submitting security reports or pull requests, warning that AI-generated slop wastes valuable triage time."
+R50,I35,OC12,late interactions on closed or merged items,RF,D,D,D,agreement,
+R50,I35,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R51,I14,OC01,stars bought or sold,FS,M,M,M,agreement,
+R51,I14,OC02,stars from fake or low-activity accounts,FS,M,K,K,adjudicated: FS: a fake-star detector flags about 25% of the incident repositories,"We found that, among the repositories for which we could get information, the average number of stars per repository was only 2.78 – a lot fewer than the numbers quoted in previous research. We also used Checkmarx’s Python script, designed to assess repositories for illicit stargazing activity (linked from this article; see also Prior work). The tool marked only 25% of the repositories on our list as suspicious in this respect."
+R51,I14,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,"unrelated4391 made only 17 commits Figure 14: Third contributors – in this case, Matarixm – typically only made two commits: the YAML files, one of which contains the auto-commit workflow logic These distinct roles may indicate that some kind of automation framework underpins this campaign."
+R51,I14,OC05,popular or unrelated keywords as topics,KS,D,D,D,agreement,
+R51,I14,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R51,I14,OC07,copies of legitimate projects carrying malicious code,TS,D,M,M,adjudicated: malicious forks are a background case,
+R51,I14,OC09,spam or malicious comments,IS,D,D,D,agreement,
+R51,I14,OC10,mentions that trigger notification e-mails,IS,D,D,D,agreement,
+R51,I14,OC13,forged commit authorship,SC,M,D,M,"adjudicated: GitVenom is mentioned (followed by snowballing, I55)",
+R52,I14,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,"Sophos noted that ischhfd83 ""appears to be going to some lengths to make their backdoored repositories seem legitimate."" Looking at the YAML files in their repositories, the researchers found that the individual or individuals behind this campaign used a GitHub Actions workflow to automate commits to repos, with some registering nearly 60,000 in just a few months."
+R52,I14,OC07,copies of legitimate projects carrying malicious code,TS,D,D,D,agreement,
+R53,I11,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,One example repository name in a query string of a URL is shown in red here: hxxps[://]dieserbenni[.]ru/paste?repo=file-extension-spoofer The name alone does not differentiate between the benign repositories and the malicious repositories that have identical names.
+R53,I11,OC07,copies of legitimate projects carrying malicious code,TS,K,K,K,agreement,It is not known how many times the malicious repositories were cloned by developers.
+R53,I11,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R54,I01,OC01,stars bought or sold,FS,K,K,K,agreement,"(Try Googling ""buy GitHub stars."") But it's also possible to trade for stars on exchange sites."
+R54,I01,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,The use of fake stars on GitHub began growing in 2022 and surged in 2024.
+R54,I01,OC03,stars exchanged or rewarded,FS,K,K,K,agreement,"(Try Googling ""buy GitHub stars."") But it's also possible to trade for stars on exchange sites."
+R54,I01,OC17,inflated or borrowed profile signals,FK,M,D,M,adjudicated: profiles boosted with acquired stars is background,
+R55,I29,OC08,phishing or malware content in issues,IS,K,K,K,agreement,"The attacker abused GitHub’s notification system to deliver the fraudulent messages, by creating issues across multiple repositories and tagging targeted users."
+R55,I29,OC10,mentions that trigger notification e-mails,IS,K,K,K,agreement,"The fake YC application website Source: BleepingComputer ""During the process, you may see a standard withdrawal notification — this confirms your signature to record verification stamps on-chain."
+R56,I43,OC01,stars bought or sold,FS,D,D,D,agreement,
+R56,I43,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R56,I43,OC13,forged commit authorship,SC,D,D,D,agreement,
+R56,I43,OC14,backdated commits or fabricated contribution graph,FK,K,K,K,agreement,What it does: Generates a shell script that creates backdated commits to draw pixel art in your contribution graph.
+R56,I43,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R56,I43,OC17,inflated or borrowed profile signals,FK,K,K,K,agreement,github-contribution-graph-action — Set It and Forget It github.com/bcanseco/github-contribution-graph-action — 223 ⭐ The logical endpoint: fully automated profile inflation.
+R57,I50,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R57,I50,OC05,popular or unrelated keywords as topics,KS,D,D,D,agreement,
+R57,I50,OC07,copies of legitimate projects carrying malicious code,TS,D,M,M,adjudicated: TeamPCP forks are a background case,
+R57,I50,OC13,forged commit authorship,SC,K,K,K,agreement,"Normal reasons commits go unsigned: No GPG/SSH key configured Co-authored with AI (Claude, Copilot) Automated bot commits Squash merges lose signatures From 70379aad1a8b40919ce8b382d3cd7d0315cde1d0 Mon Sep 17 00:00:00 2001 Commit SHA The SHA-1 hash uniquely identifies this commit and can't be forged."
+R57,I50,OC14,backdated commits or fabricated contribution graph,FK,D,D,D,agreement,
+R57,I50,OC16,farmed achievements or badges,FK,D,D,D,agreement,
+R58,I35,OC11,low-quality or spam pull requests,IS,K,K,K,agreement,"GitHub has formally acknowledged that AI-generated “slop” is overwhelming open-source projects, forcing maintainers to sift through poor pull requests, abandoned submissions and guideline violations — and is now considering restricting or even disabling pull requests, the core mechanism of open collaboration."
+R59,I39,OC11,low-quality or spam pull requests,IS,K,D,D,"adjudicated: the report presents the PRs as reputation farming (coded OC26/RF), not as spam",
+R59,I39,OC26,contributions or endorsements made to build reputation,RF,(not coded),K,K,adjudicated (supplemented in manual review): RF: the report calls the mass PRs reputation farming,"According to Socket, this suggests it is deliberately generating activity in a bid to be viewed as trustworthy, a tactic known as ‘reputation farming.’  It looks busy, while building provenance and associations with well-known projects. The fact that Kai Gritun’s activity was non-malicious and passed human review shouldn’t obscure the wider significance of these tactics, Socket said."
+R60,I21,OC01,stars bought or sold,FS,D,D,D,agreement,
+R60,I21,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R60,I21,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"Interestingly, one of these mimics the original openclaw-installer and was created a day after the original account, organisation, and repository were taken down."
+R60,I21,OC07,copies of legitimate projects carrying malicious code,TS,(not coded),D,D,adjudicated (supplemented in manual review): copied source is benign; malware sits in unrelated releases,
+R60,I21,OC08,phishing or malware content in issues,IS,K,K,K,agreement,"This issue was closed shortly after to remove traces of self-promotion, and an identical issue was raised before a member of OpenClaw closed it off as spam."
+R61,I21,OC06,names identical or similar to popular projects,TS,(not coded),K,K,adjudicated (supplemented in manual review): TS: openclaw-installer organization imitates the OpenClaw installer,"In addition to capitalizing on OpenClaw's popularity, this scam had two other key factors contributing to its success. First, the malware was hosted on GitHub, which users trust. OpenClaw has tens of thousands of forks hosted on GitHub, so users see the fake installers and are more likely to believe it's legitimate code. Plus, this one was connected to a GitHub organization called openclaw-installer, which made it all the more believable."
+R61,I21,OC07,copies of legitimate projects carrying malicious code,TS,(not coded),D,D,adjudicated (supplemented in manual review): copied source is benign; malware sits in unrelated releases,
+R61,I21,OC08,phishing or malware content in issues,IS,K,K,K,agreement,"The account joined GitHub in September 2025, and didn't have any public actions until it opened an issue on the official OpenClaw repository promoting another one, openclaw-trading-assistant, under the organization molt-bot, which was later marked as spam."
+R61,I21,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R62,I21,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"According to researchers at Huntress, attackers created malicious GitHub repositories posing as OpenClaw Windows installers, including a repo called openclaw-installer."
+R63,I49,OC04,frequent trivial automated commits or updates,AU,K,K,K,agreement,The README gets constantly updated every hour so that it will appear in the GitHub search higher.
+R63,I49,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"I was able to find more than 100 of such repositories, some of them are completely generated by LLMs to get the traffic from search engines and GitHub, while others mimic popular repositories."
+R63,I49,OC09,spam or malicious comments,IS,D,D,D,agreement,
+R64,I30,OC02,stars from fake or low-activity accounts,FS,D,D,D,agreement,
+R64,I30,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R64,I30,OC08,phishing or malware content in issues,IS,K,K,K,agreement,"Security platform OX Security published a report on Wednesday detailing an active phishing campaign targeting OpenClaw in which threat actors create fake GitHub accounts, open issue threads in attacker-controlled repositories, and tag dozens of developers."
+R64,I30,OC10,mentions that trigger notification e-mails,IS,(not coded),K,K,adjudicated (supplemented in manual review): IS: developers tagged in bulk to trigger notifications,"Security platform OX Security published a report on Wednesday detailing an active phishing campaign targeting OpenClaw in which threat actors create fake GitHub accounts, open issue threads in attacker-controlled repositories, and tag dozens of developers."
+R64,I30,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R64,I30,OC17,inflated or borrowed profile signals,FK,D,D,D,agreement,
+R65,I20,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"TroyDen also manufactured social proof: multiple throwaway GitHub accounts added stars and forks to the repositories without any legitimate activity, padding the credibility signal that the commit history alone could not provide."
+R65,I20,OC05,popular or unrelated keywords as topics,KS,D,D,D,agreement,
+R65,I20,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"The repository impersonated a Docker deployment tool for a legitimate AI project to deploy containerized OpenClaw, using the real upstream repository, a polished README, and a github.io page to appear authentic."
+R65,I20,OC07,copies of legitimate projects carrying malicious code,TS,(not coded),K,K,adjudicated (supplemented in manual review): TS: real upstream repository with an added malicious directory,"Netskope Threat Labs is tracking a trojanized GitHub repository distributing a custom LuaJIT trojan engineered to evade automated detection. The repository impersonated a Docker deployment tool for a legitimate AI project to deploy containerized OpenClaw, using the real upstream repository, a polished README, and a github.io page to appear authentic."
+R66,I46,OC01,stars bought or sold,FS,K,K,K,agreement,"The pricing is surprisingly cheap: 50-100 stars: $5-10 500-1,000 stars: $25-64 Premium packages with ""natural"" delivery over weeks: $100-200 ""Star insurance"" (replacements if GitHub purges them): extra $20-50 Aged accounts with achievements and commit history: up to $5,000 each Some services even sell complete engagement packages: stars, forks, watchers, and issue comments bundled together."
+R66,I46,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"GitHub Fake Stars: How Reputation-as-a-Service Is Poisoning Open GitHub's Fake Star Economy: How Reputation-as-a-Service Is Poisoning Open SourceDaniel Singer · Apr 13, 2026 · 12 min readShare Six million fake stars identified across GitHub."
+R66,I46,OC03,stars exchanged or rewarded,FS,K,D,D,adjudicated: airdrop text links fake stars to wallet scams; no stars given for rewards,
+R66,I46,OC04,frequent trivial automated commits or updates,AU,K,D,D,"adjudicated: daily trivial commits target private contribution graphs, not recency ranking (AU); covered by OC14/FK",
+R66,I46,OC08,phishing or malware content in issues,IS,D,D,D,agreement,
+R66,I46,OC09,spam or malicious comments,IS,M,K,K,adjudicated: IS: LLM-generated fake comments in issues and discussions,"The most dangerous evolution is fake issue comments and discussions generated by large language models. GPT-4, Claude, and open-source models are being used to create a veneer of legitimacy that is increasingly hard to distinguish from real developer feedback."
+R66,I46,OC13,forged commit authorship,SC,D,D,D,agreement,
+R66,I46,OC14,backdated commits or fabricated contribution graph,FK,K,K,K,agreement,Contribution graphs don't mean what they used to mean.
+R66,I46,OC15,fake or farmed followers,FK,K,K,K,agreement,"Star-farming operations now use ""aged"" profiles with months of fake commit history, forked repositories, bio text, profile photos (often AI-generated), and followers."
+R66,I46,OC16,farmed achievements or badges,FK,K,K,K,agreement,"Achievement farming: Sellers advertise ""pick your own GitHub trophies,"" offering to add specific badges and achievements without actual contributions."
+R66,I46,OC17,inflated or borrowed profile signals,FK,K,K,K,agreement,"Star-farming operations now use ""aged"" profiles with months of fake commit history, forked repositories, bio text, profile photos (often AI-generated), and followers."
+R66,I46,OC26,contributions or endorsements made to build reputation,RF,(not coded),K,K,adjudicated (supplemented in manual review): RF: bot rings endorse each other's PRs to fake a track record,"Fake endorsements: Bot rings leave positive feedback on each other's PRs and Discussions. ""Great refactor!"" on a PR that changes nothing. ""Clean code, well structured"" on copy-pasted boilerplate. Automated hiring tools that scrape GitHub activity are especially vulnerable to this manufactured signal."
+R67,I05,OC01,stars bought or sold,FS,K,K,K,agreement,"TierPrice per starDeliveryAccount quality Budget (disposable accounts)$0.03 - $0.10DaysNew, empty profiles Mid-range$0.20 - $0.501-2 weeksSome activity history Premium (aged accounts)$0.80 - $0.90Gradual, ""natural"" deliveryYears-old profiles with repos and contributions On Fiverr, 24 active gigs sell GitHub promotion, with packages from $5 for basic stars and forks to $25+ for ""organic promotion."""
+R67,I05,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,A change that would structurally undermine the fake star economy.
+R67,I05,OC03,stars exchanged or rewarded,FS,K,K,K,agreement,Star exchange platforms like GithubStarMate.com and SafeStarExchange.com - both live and operational - enable free mutual starring through credit-based systems.
+R67,I05,OC05,popular or unrelated keywords as topics,KS,D,D,D,agreement,
+R67,I05,OC09,spam or malicious comments,IS,D,D,D,agreement,
+R67,I05,OC14,backdated commits or fabricated contribution graph,FK,M,M,M,agreement,
+R67,I05,OC15,fake or farmed followers,FK,D,D,D,agreement,
+R67,I05,OC16,farmed achievements or badges,FK,M,D,M,adjudicated: selling aged profiles with badges is market background,
+R67,I05,OC17,inflated or borrowed profile signals,FK,D,D,D,agreement,
+R68,I52,OC04,frequent trivial automated commits or updates,AU,D,D,D,agreement,
+R68,I52,OC13,forged commit authorship,SC,K,K,K,agreement,"By setting a fake author name and email in Git, the team made a commit appear to originate from a trusted source, then passed it through an automated review flow where the model approved it."
+R69,I05,OC01,stars bought or sold,FS,K,K,K,agreement,早就听说Star能买，甚至比点外卖还方便，5毛一颗，量大打折。
+R69,I05,OC02,stars from fake or low-activity accounts,FS,(not coded),K,K,adjudicated (supplemented in manual review): FS: cheap services register empty accounts to star repositories,低价套餐多用批量注册的空白小号快速点星，容易触发风控；而高价服务会特意选用养号多年的优质老账号，模拟真人的浏览、点赞节奏，自然平缓涨星。
+R69,I05,OC14,backdated commits or fabricated contribution graph,FK,D,M,M,adjudicated: account farms with fake contribution graphs are market background,
+R70,I37,OC11,low-quality or spam pull requests,IS,K,D,D,"adjudicated: the PR is described as padding a resume, i.e., reputation farming (coded OC26/RF)",
+R70,I37,OC26,contributions or endorsements made to build reputation,RF,(not coded),K,K,adjudicated (supplemented in manual review): RF: a contribution made to pad a resume,该PR由某辅导机构辅导学员提出，解决一个不存在的问题，糊弄维护者，并且@了大量维护者，利用维护者的善心包装学员的简历，同时为开源社区带来不必要的维护成本。
+R71,I44,OC02,stars from fake or low-activity accounts,FS,M,D,D,"adjudicated: a commenter's generalisation, not observed starring",
+R71,I44,OC09,spam or malicious comments,IS,D,D,D,agreement,
+R71,I44,OC15,fake or farmed followers,FK,K,K,K,agreement,Found a Coordinated GitHub Follow Botnet Hiding in My Followers?
+R72,I36,OC06,names identical or similar to popular projects,TS,D,D,D,agreement,
+R72,I36,OC08,phishing or malware content in issues,IS,K,D,D,"adjudicated: ""Support MCP Apps"" is a genuine issue that attracted spam PRs; IS of I36 rests on OC11",
+R72,I36,OC11,low-quality or spam pull requests,IS,K,K,K,agreement,AI-generated pull requests create several review traps: They can be syntactically clean while missing product context.
+R72,I36,OC13,forged commit authorship,SC,K,K,K,agreement,"According to Archestra’s write-up, spam accounts were able to set commit authorship to an existing contributor and then pass GitHub’s prior-contributor interaction limit."
+R73,I35,OC11,low-quality or spam pull requests,IS,K,K,K,agreement,"Archiving pull requests (shipping soon): Repository admins will be able to archive pull requests, hiding low-quality or spammy pull requests out of the main pull request view."
+R73,I35,OC18,fake organization affiliation,FK,D,D,D,agreement,
+R74,I19,OC02,stars from fake or low-activity accounts,FS,K,K,K,agreement,"Malicious GitHub repository Source: Island Many of the repositories imitate consumer and enterprise tools such as Gmail, WhatsApp, Databricks, Jenkins, and Docker, and include convincing documentation, fabricated stars and fork counts, copied project descriptions, and real developer account names."
+R74,I19,OC06,names identical or similar to popular projects,TS,K,K,K,agreement,"Malicious GitHub repository Source: Island Many of the repositories imitate consumer and enterprise tools such as Gmail, WhatsApp, Databricks, Jenkins, and Docker, and include convincing documentation, fabricated stars and fork counts, copied project descriptions, and real developer account names."
+R74,I19,OC07,copies of legitimate projects carrying malicious code,TS,D,D,D,agreement,

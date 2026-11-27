@@ -1,0 +1,10846 @@
+{
+ "description": "Topic alias groups for keyword_stuffing (topic / aliases / display_name of the GitHub featured topics, github/explore); names in a group are aliases of each other.",
+ "sources": {
+  "github/explore": {
+   "url": "https://github.com/github/explore",
+   "commit": "c8d7bc516928a4f17845b767884a80cc53affd57",
+   "groups": 1252,
+   "aliases_definition": "docs/API.md: \"Synonyms for the topic name\""
+  }
+ },
+ "groups": [
+  {
+   "source": "github/explore",
+   "names": [
+    "3d",
+    "3d-printing",
+    "3d-graphics",
+    "3d-modeling",
+    "3d-animation",
+    "3d-cad",
+    "3d-rendering",
+    "3d-models",
+    "3D"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "3ds-homebrew",
+    "nintendo-3ds-homebrew",
+    "3ds-custom-firmware",
+    "Nintendo 3DS Homebrew"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "4d-component",
+    "4D Components"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "4x",
+    "4x-game",
+    "xxxx",
+    "4X"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "5g",
+    "5gc",
+    "5g-nr",
+    "5G"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "abap",
+    "ABAP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "abap2ui5",
+    "abap2UI5"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "abapgit",
+    "abapGit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "action-adventure",
+    "action-adventure-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "action-game",
+    "Action Game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "action-role-playing",
+    "arpg",
+    "action-rpg",
+    "Action-role-playing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "actions",
+    "github-actions",
+    "action",
+    "Actions"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "actionscript",
+    "ActionScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "activitypub",
+    "ActivityPub"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ada",
+    "ada-2012",
+    "ada2012",
+    "ada95",
+    "Ada"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "adobe-acrobat",
+    "adobe-acrobat-dc",
+    "adobe-acrobat-reader",
+    "Adobe Acrobat"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "adoptium",
+    "adoptopenjdk",
+    "temurin",
+    "aqavit",
+    "Adoptium"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "advent-of-code",
+    "aoc",
+    "adventofcode",
+    "advent-of-code-2015",
+    "aoc-2015",
+    "advent-of-code-2016",
+    "aoc-2016",
+    "advent-of-code-2017",
+    "aoc-2017",
+    "advent-of-code-2018",
+    "aoc-2018",
+    "advent-of-code-2019",
+    "aoc-2019",
+    "advent-of-code-2020",
+    "aoc-2020",
+    "advent-of-code-2021",
+    "aoc-2021",
+    "advent-of-code-2022",
+    "aoc-2022",
+    "advent-of-code-2023",
+    "aoc-2023",
+    "advent-of-code-2024",
+    "aoc-2024",
+    "advent-of-code-2025",
+    "aoc-2025",
+    "Advent of Code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "adventure-game",
+    "adventure"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "adventure-game-interpreter",
+    "Adventure Game Interpreter"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "adventurex2025",
+    "adventure-x",
+    "AdventureX 2025"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "adventurex2026",
+    "AdventureX 2026"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "adversarial-attacks",
+    "Adversarial attacks"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "agent-browser",
+    "browser-for-agents",
+    "ai-browser",
+    "agent-web-browser",
+    "Agent Browser"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "agent-harness",
+    "agent-harnesses",
+    "Agent Harness"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "agent-skills",
+    "agent-skill",
+    "ai-agent-skills",
+    "Agent Skills"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "agentic-ai",
+    "agentic-workflows",
+    "AI Agents"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "agenticsfoundation",
+    "agentics-foundation",
+    "Agentics Foundation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "agile",
+    "agile-development",
+    "agile-software-development",
+    "Agile"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ai",
+    "artificial-intelligence",
+    "machine-intelligence",
+    "Artificial Intelligence"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ai-agent",
+    "ai-agents",
+    "ai-autonomous-agent",
+    "AI Agent"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ai-chat",
+    "AI Chat"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ai-for-science",
+    "ai4science",
+    "ml-for-science",
+    "artificial-intelligence-for-science",
+    "AI for science"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ai-governance",
+    "AI Governance"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ai-marketing",
+    "marketing-ai",
+    "ai-in-marketing",
+    "ai-for-marketing",
+    "marketing-with-ai",
+    "AI marketing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ai-sandbox",
+    "ai-sandboxing",
+    "llm-sandbox",
+    "AI Sandbox"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "airprint",
+    "AirPrint"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ajax",
+    "Ajax"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "algolia",
+    "algoliasearch",
+    "algolia-search",
+    "Algolia"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "algorithm",
+    "algorithms",
+    "Algorithm"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "alloy-analyzer",
+    "alloy",
+    "Alloy Analyzer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "alternate-reality-game",
+    "alternate-reality",
+    "arg",
+    "Alternate reality game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "altium-designer",
+    "altium",
+    "Altium Designer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "altv",
+    "altvmp",
+    "alt:V"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "amphp",
+    "Amp"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "android",
+    "android-application",
+    "android-app",
+    "android-development",
+    "Android"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "android-library",
+    "Android Library"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "android-studio",
+    "Android Studio"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "angular",
+    "angularjs",
+    "angular2",
+    "angular4",
+    "angular-2",
+    "angular1",
+    "Angular"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "angular-cli",
+    "Angular CLI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "anidb",
+    "AniDB"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "animal-crossing",
+    "animal-crossing-new-horizons",
+    "new-horizons",
+    "Animal Crossing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "animation",
+    "Animation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "anime",
+    "animes",
+    "Anime"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "anki",
+    "Anki"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ansible",
+    "Ansible"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ansible-role",
+    "ansible-roles",
+    "Ansible Roles"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "antlr",
+    "antlr4",
+    "antlr3",
+    "ANTLR"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "anyland",
+    "anyland-vr",
+    "Anyland"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "api",
+    "api-client",
+    "api-wrapper",
+    "api-rest",
+    "api-gateway",
+    "api-server",
+    "API"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "apk",
+    "APK"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "apm",
+    "application-performance-management",
+    "application-performance-monitor",
+    "Application Performance Management",
+    "APM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "app",
+    "application",
+    "App"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "appimage",
+    "AppImage"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "apple",
+    "Apple"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "apple-music",
+    "Apple Music"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "appwrite",
+    "appwrite-io",
+    "appwriteio",
+    "Appwrite"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "arcade",
+    "arcade-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "archlinux",
+    "arch",
+    "arch-linux",
+    "Arch Linux"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "arduino",
+    "Arduino"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "argo-floats",
+    "argo",
+    "argo-float",
+    "Argo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "art",
+    "artwork",
+    "fine-art",
+    "visual-arts",
+    "creative-work",
+    "Art"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "art-net",
+    "artnet",
+    "Art-Net"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "artillery-game",
+    "artillery"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "arturo",
+    "arturo-lang",
+    "arturolang",
+    "arturo-language",
+    "Arturo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "asgi",
+    "ASGI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "aspire",
+    "Aspire"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "aspnet",
+    "asp-net",
+    "aspnet-core",
+    "ASP.NET"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "assembly",
+    "assembler",
+    "assembly-language",
+    "Assembly"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "assemblyscript",
+    "as",
+    "AssemblyScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "astro",
+    "astro-build",
+    "Astro"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "astronomy",
+    "Astronomy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "astrophysics",
+    "Astrophysics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "async-await",
+    "async/await"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "asyncapi",
+    "aas",
+    "async-api",
+    "asyncapi-specification",
+    "async-api-specification",
+    "asyncapi-spec",
+    "async-api-spec",
+    "AsyncAPI Specification"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "atom",
+    "atom-package",
+    "atom-packages",
+    "atom-theme",
+    "atom-themes",
+    "Atom"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "atom-feed",
+    "Atom Feed"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "atproto",
+    "AT Protocol"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "auth0",
+    "Auth0"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "authentication",
+    "Authentication"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "authorization",
+    "authz",
+    "Authorization"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "autohotkey",
+    "auto-hotkey",
+    "ahk-script",
+    "autohotkeys",
+    "Autohotkey"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "automation",
+    "Automation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "automaton",
+    "automata",
+    "automatons",
+    "Automaton"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "avalonia",
+    "avaloniaui",
+    "Avalonia"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "awesome",
+    "awesome-lists",
+    "awesome-list",
+    "Awesome Lists"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "awesomewm",
+    "AwesomeWM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "aws",
+    "Amazon Web Services"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "azd-templates",
+    "Azure Developer CLI templates"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "azure",
+    "Azure"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "azure-devops",
+    "Azure DevOps"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "b4x",
+    "b4x-programming-language",
+    "B4X"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "babel",
+    "babeljs",
+    "Babel"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "backbonejs",
+    "backbone",
+    "Backbone.js"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "backdropcms",
+    "Backdrop CMS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "backend",
+    "backend-developer",
+    "Back end"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "barcode",
+    "barcodes",
+    "bar-code",
+    "Barcode"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bash",
+    "bash-script",
+    "Bash"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "basic8",
+    "basic-8",
+    "BASIC8"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "batch-file",
+    "Batch file"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "battle-royale",
+    "battle-royale-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "battlesnake",
+    "Battlesnake"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bcsamples",
+    "bcdemos",
+    "Business Central Samples"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bdd",
+    "behavior-driven-development",
+    "Behavior-driven development"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "beat-em-up",
+    "beat-em-up-game",
+    "brawler",
+    "brawler-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bedrock-dedicated-server",
+    "bds",
+    "Bedrock Dedicated Server"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bevy",
+    "Bevy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bigquery",
+    "bq",
+    "BigQuery"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "binance",
+    "Binance"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bioinformatics",
+    "Bioinformatics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "biological-expression-language",
+    "bel",
+    "openbel",
+    "Biological Expression Language"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "biological-simulation",
+    "biological-simulations",
+    "biological-modelling",
+    "Biological Simulation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bitcoin",
+    "bitcoin-wallet",
+    "bitcoins",
+    "bitcoin-payment",
+    "Bitcoin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bitcoin-cash",
+    "bch",
+    "p2p-cash",
+    "bitcoin-cash-wallet",
+    "bitcoin-cash-payment",
+    "bitcoin-cash-mining",
+    "Bitcoin Cash"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "blazing-fast",
+    "blazingly-fast",
+    "Blazing Fast"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "blazor",
+    "Blazor"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "blockchain",
+    "Blockchain"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "blockly",
+    "google-blockly",
+    "Blockly"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "blogger",
+    "Blogger"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bluearchive",
+    "Blue Archive"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bluesky-social",
+    "Bluesky"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "board-game",
+    "boardgame"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "boilerplate",
+    "boilerplate-code",
+    "Boilerplate"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "boinc",
+    "BOINC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bonsai-rx",
+    "Bonsai"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bootcamp",
+    "boot-camp",
+    "bootcamps",
+    "Bootcamp"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bootstrap",
+    "bootstrap3",
+    "bootstrap4",
+    "bootstrap-4",
+    "bootstrap5",
+    "bootstrap-5",
+    "Bootstrap"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bosque",
+    "bosquelang",
+    "bosque-lang",
+    "Bosque"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bot",
+    "bots",
+    "Bot"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bridgetown",
+    "bridgetownrb"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "browser-automation",
+    "web-automation",
+    "browser-testing",
+    "Browser Automation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "browser-extension",
+    "browser-extensions",
+    "Browser Extension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "browser-game",
+    "pbbg",
+    "browser-based-game",
+    "persisant-browser-based-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bugbounty",
+    "bug-bounty",
+    "Bug Bounty"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "build-engine",
+    "build1",
+    "build2",
+    "duke-nukem-3d-engine",
+    "con-script",
+    "con-files",
+    "Build Engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bukkit",
+    "spigot",
+    "paper",
+    "papermc",
+    "craftbukkit",
+    "Bukkit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bulma",
+    "bulmacss",
+    "bulma-css",
+    "Bulma"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bun",
+    "bunjs",
+    "Bun"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "bzflag",
+    "BZFlag"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "c",
+    "c-language",
+    "c-programming-language",
+    "c99",
+    "c89",
+    "c-ansi",
+    "k-and-r",
+    "C"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cadquery",
+    "CadQuery"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "calculate-pi",
+    "calculatepi",
+    "Calculate Pi"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "canvas",
+    "Canvas"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "capnproto",
+    "capnp",
+    "capn-proto",
+    "Cap'n Proto"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cargo-generate",
+    "cargogenerate"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "casejs",
+    "case",
+    "case-app",
+    "case-js",
+    "CASE"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cassandra",
+    "apache-cassandra",
+    "Apache Cassandra"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "casual-game",
+    "casual"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cd",
+    "CD",
+    "Disambiguation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cellular-automaton",
+    "cellular-automata",
+    "cellular-automatons",
+    "Cellular automaton"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cfd",
+    "Computational Fluid Dynamics",
+    "CFD"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chacha-cipher",
+    "chacha20",
+    "xchacha20",
+    "chacha12",
+    "xchacha12",
+    "chacha8",
+    "xchacha8",
+    "chacha20-poly1305",
+    "xchacha-poly1305",
+    "ChaCha"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chai",
+    "chaijs",
+    "Chai"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chaos-engineering",
+    "Chaos Engineering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chapel",
+    "chapel-lang",
+    "The Chapel Parallel Programming Language"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chatbot",
+    "chat-bot",
+    "Chat Bot"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chatgpt",
+    "ChatGPT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chatgpt-api",
+    "ChatGPT API"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cheatsheet",
+    "cheat-sheet",
+    "cheat-sheets",
+    "cheatsheets",
+    "quick-reference",
+    "Cheat sheet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chemistry",
+    "Chemistry"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "christianity",
+    "Christianity"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chrome",
+    "google-chrome",
+    "Chrome"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chrome-extension",
+    "chrome-extensions",
+    "google-chrome-extension",
+    "extension-chrome",
+    "Chrome extension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "chromium",
+    "Chromium"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cicd",
+    "ci-cd",
+    "CI/CD"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cinnamon",
+    "cinnamon-desktop",
+    "Cinnamon"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "circuitpython",
+    "circuit-python",
+    "CircuitPython"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "citizen-science",
+    "Citizen science"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "city-building-game",
+    "city-building",
+    "town-building",
+    "town-building-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "clab-topo",
+    "Containerlab topology"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "clash",
+    "Clash"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "classless",
+    "classless-css",
+    "classless-theme",
+    "Classless CSS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "claude",
+    "Claude"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "claude-code",
+    "claude-cli",
+    "anthropic-claude-code",
+    "claude-code-cli",
+    "Claude Code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cli",
+    "commandline-interface",
+    "command-line-interface",
+    "commandline",
+    "command-line",
+    "Command-line interface"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "climate-change",
+    "climatechange",
+    "climate-crisis",
+    "carbon-emissions",
+    "carbon-footprint",
+    "global-warming",
+    "Climate change"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "climate-change-mitigation",
+    "reducing-ghg-emissions",
+    "reducing-carbon-emissions",
+    "recapturing-ghg-emissions",
+    "recapturing-carbon-emissions",
+    "Climate change mitigation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "clojure",
+    "clj",
+    "Clojure"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "clojurescript",
+    "cljs",
+    "ClojureScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cloud-run",
+    "google-cloud-run",
+    "Cloud Run"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cloudflare",
+    "Cloudflare"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "clu",
+    "CLU"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cms",
+    "content-management-system",
+    "content-management",
+    "Content Management System"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "coap",
+    "coaps",
+    "coap-protocol",
+    "CoAP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "code",
+    "coding",
+    "Code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "code-quality",
+    "quality",
+    "Code quality"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "code-review",
+    "review",
+    "Code review"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "codeception",
+    "codeception-module",
+    "Codeception"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "codechef",
+    "codechef-solutions",
+    "CodeChef"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "codeigniter",
+    "code-igniter",
+    "codeigniter4",
+    "ci4",
+    "CodeIgniter"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "collectible-card-game",
+    "tcg",
+    "ccg",
+    "card-game",
+    "trading-card-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "combat-flight-simulator",
+    "combat-flight-simulator-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "common-lisp",
+    "Common Lisp"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "community-driven",
+    "community-led",
+    "community-based",
+    "Community Driven"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "compiler",
+    "Compiler"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "composer",
+    "packagist",
+    "composer-package",
+    "packagist-package",
+    "Composer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "computer-algebra",
+    "computeralgebra",
+    "symbolic-algebra",
+    "symbolicalgebra",
+    "Computer algebra"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "computer-science",
+    "cs",
+    "compsci",
+    "comp-sci",
+    "Computer science"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "computer-vision",
+    "machine-vision",
+    "computervision",
+    "Computer vision"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "computercraft",
+    "ComputerCraft"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "computercraft-tweaked",
+    "CC: Tweaked"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "conan",
+    "conanio",
+    "Conan"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "confidential-computing",
+    "Confidential Computing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "configuration",
+    "config"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "contentful",
+    "Contentful"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "continuous-delivery",
+    "Continuous Delivery",
+    "CD"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "continuous-deployment",
+    "Continuous Deployment",
+    "CD"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "continuous-integration",
+    "ci",
+    "Continuous integration"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "coq",
+    "Coq"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cordova",
+    "apache-cordova",
+    "Cordova"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "coregames",
+    "CoreGames"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "corruptor",
+    "data-corruptor",
+    "rom-corruptor",
+    "game-corruptor",
+    "Corruptor"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cors",
+    "Cross-origin resource sharing",
+    "CORS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "coursera",
+    "Coursera"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "coverage",
+    "Test coverage"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "covid-19",
+    "covid19",
+    "COVID-19"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cpp",
+    "cplusplus",
+    "c-plus-plus",
+    "cpps",
+    "cpp98",
+    "cpp03",
+    "cpp11",
+    "cpp14",
+    "cpp17",
+    "cpp20",
+    "cpp0x",
+    "cpp1y",
+    "cpp1z",
+    "cpp2a",
+    "cplusplus-11",
+    "C++"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "craftstudio",
+    "Craftstudio engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "crawler",
+    "Crawler"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "creative-commons",
+    "creativecommons",
+    "cc0",
+    "cc-by",
+    "cc-by-sa",
+    "cc-by-nd",
+    "cc-by-nc",
+    "cc-by-nc-sa",
+    "cc-by-nc-nd",
+    "Creative Commons License"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "credo",
+    "Credo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "crud",
+    "crudl",
+    "CRUD"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cryptocurrency",
+    "cryptocurrency-symbols",
+    "cryptocurrency-exchanges",
+    "cryptocurrency-list",
+    "Cryptocurrency"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cryptography",
+    "Cryptography"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "crystal",
+    "crystal-lang",
+    "crystallang",
+    "crystal-language",
+    "Crystal"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "csg",
+    "constructive-solid-geometry",
+    "constructive-solid-geometries",
+    "Constructive Solid Geometry"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "csharp",
+    "c-sharp",
+    "csharp-code",
+    "csharp-library",
+    "C#"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "css",
+    "css3",
+    "CSS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "css-framework",
+    "CSS Framework"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "css-modules",
+    "cssmodules",
+    "CSS Modules"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "css-reset",
+    "reset",
+    "normalizer",
+    "normalize",
+    "normalization",
+    "reset-css",
+    "normalize-css",
+    "css-normalise",
+    "CSS Resets"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cst",
+    "parse-tree",
+    "parsing-tree",
+    "derivation-tree",
+    "Concrete syntax tree"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "csv",
+    "CSV"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cube-engine",
+    "assault-cube-engine",
+    "Cube engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cucumber",
+    "Cucumber"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cuda",
+    "CUDA"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "curl",
+    "libcurl",
+    "cURL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cursor",
+    "cursor-ai",
+    "cursor-editor",
+    "cursor-ide",
+    "Cursor"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cve",
+    "Common Vulnerabilities and Exposures",
+    "CVE"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cwl",
+    "common-workflow-language",
+    "commonwl",
+    "Common Workflow Language"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "cybersecurity",
+    "information-security",
+    "infosec",
+    "Cybersecurity"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "d",
+    "d2",
+    "dlang",
+    "d-programming",
+    "d-language",
+    "D"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dark-mode",
+    "dark-theme",
+    "Dark Mode"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dart",
+    "dartlang",
+    "dart-lang",
+    "Dart"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "data-analysis",
+    "Data analysis"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "data-load-tool",
+    "dlt",
+    "dlthub",
+    "DLT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "data-recovery",
+    "data-carving",
+    "digital-forensic",
+    "recovery-tool",
+    "photo-recovery",
+    "Data Recovery"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "data-science",
+    "datasciences",
+    "data-science-project",
+    "data-science-algorithm",
+    "Data Science"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "data-space",
+    "dataspace",
+    "dataspaces",
+    "data-spaces",
+    "Data Space"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "data-structures",
+    "data-structure",
+    "Data structures"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "data-visualization",
+    "dataviz",
+    "Data visualization"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "database",
+    "db",
+    "databases",
+    "Database"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dataops",
+    "data-ops",
+    "DataOps"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dataset",
+    "datasets",
+    "data-set"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "datetime",
+    "date-time",
+    "DateTime"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dcode-2025",
+    "dcode",
+    "dcode2025",
+    "devclub-nstru",
+    "DCODE 2025"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "debian",
+    "debian-linux",
+    "debianlinux",
+    "Debian"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "declarative-programming",
+    "declarative-language",
+    "Declarative programming"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "deep-learning",
+    "deeplearning",
+    "deep-learning-tutorial",
+    "deep-learning-algorithms",
+    "deep-learning-papers",
+    "Deep learning"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "deep-neural-networks",
+    "deep-neural-network",
+    "Deep neural networks"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "defold",
+    "defold-engine",
+    "defold-game-engine",
+    "defold-module",
+    "defold-extension",
+    "defold-library",
+    "Defold"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "demo",
+    "demos",
+    "Demo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "demoscene",
+    "demo-scene",
+    "Demoscene"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "deno",
+    "Deno"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dependency-injection",
+    "dependency-injection-pattern",
+    "Dependency injection"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dependency-management",
+    "dependencies",
+    "dependency-manager",
+    "Dependency management"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "deployer",
+    "deployer-php",
+    "deployer-recipes",
+    "Deployer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "deployment",
+    "deploy-tool",
+    "deployment-manager",
+    "Deployment"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "design-system",
+    "Design system"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "desktop",
+    "desktop-computing",
+    "desktop-applications",
+    "Desktop"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "deta",
+    "Deta"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "deta-space",
+    "Deta Space"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "detection-engineering",
+    "Detection engineering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "developer-experience",
+    "dx",
+    "Developer experience"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "development",
+    "dev",
+    "software-dev",
+    "Development"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "devops",
+    "dev-ops",
+    "DevOps"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "devsecops",
+    "dev-sec-ops",
+    "security-operations",
+    "DevSecOps"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "digital-forensics",
+    "Digital forensics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "digital-public-goods",
+    "digital-public-good",
+    "dpg",
+    "Digital Public Good"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "digital-signage",
+    "Digital signage"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "discord",
+    "discordapp",
+    "Discord"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "discord-bot",
+    "Discord bot"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "discord-bots",
+    "discordbots",
+    "Discord Bots",
+    "Extensions"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "discord-js",
+    "discordjs",
+    "djs",
+    "discord-js-bot",
+    "Discord.JS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "disk-image",
+    "Disk image"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "django",
+    "django-framework",
+    "django-application",
+    "Django"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dle",
+    "dle12",
+    "dle13",
+    "datalife",
+    "Data Life Engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dll-injector",
+    "DLL Injector"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dmx512",
+    "dmx",
+    "dmx-512",
+    "dmx512a",
+    "dmx-512a",
+    "DMX512"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "docker",
+    "docker-container",
+    "Docker"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "docker-compose",
+    "dockercompose",
+    "Docker Compose"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "docker-image",
+    "Docker Image"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dockerfile",
+    "docker-file",
+    "Dockerfile"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "documentation",
+    "docs",
+    "documentations",
+    "documentation-generator",
+    "Documentation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dom",
+    "dom-tree",
+    "dom-node",
+    "dom-element",
+    "dom-elements",
+    "Document Object Model",
+    "DOM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "domain-driven-design",
+    "ddd",
+    "Domain-driven design",
+    "DDD"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dotenv",
+    "dot-env",
+    "env-file",
+    ".env"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dotfiles",
+    "dot-files"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dotnet",
+    "dotnet-core",
+    "dotnetcore",
+    "dot-net",
+    ".NET"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dragonruby",
+    "dragonruby-gtk",
+    "dragonrubygtk",
+    "DragonRuby Game Toolkit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "drupal",
+    "drupal7",
+    "drupal8",
+    "drupal9",
+    "drupal10",
+    "Drupal"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dsh",
+    "DeepSeek Harness"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dsh-plugin",
+    "DeepSeek Harness Plugins"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "duckduckgo",
+    "DuckDuckGo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dungeon-crawl",
+    "dungeon-crawl-game",
+    "dungeon-crawler"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "dwd",
+    "deutscherwetterdienst",
+    "deutscher-wetterdienst",
+    "Deutscher Wetterdienst"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ebpf",
+    "eBPF"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ecmascript",
+    "es6",
+    "ECMAScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "edge",
+    "microsoft-edge",
+    "edge-browser",
+    "Edge"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "edge-computing",
+    "aiot",
+    "edge-ai",
+    "Edge Computing & AIoT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "edi",
+    "Electronic data interchange"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "education",
+    "Education"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "edupage",
+    "asc",
+    "EduPage"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "eeg",
+    "electroencephalography",
+    "EEG"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "effector",
+    "effectorjs",
+    "effector-js",
+    "Effector"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "egui",
+    "egui-rs",
+    "egui-rust"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "einstein-problem",
+    "Einstein problem"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ejs",
+    "ejs-templating",
+    "EJS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "eksisozluk",
+    "eksi-sozluk",
+    "eksi",
+    "Ekşi Sözlük"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "electron",
+    "electronjs",
+    "atom-shell",
+    "Electron"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "eleventy",
+    "11ty",
+    "Eleventy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "elite-dangerous",
+    "Elite Dangerous"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "elixir",
+    "Elixir"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "elm",
+    "elm-lang",
+    "elmlang",
+    "elm-language",
+    "Elm"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "eloquent",
+    "eloquent-orm",
+    "Eloquent ORM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "emacs",
+    "Emacs"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "embeddings",
+    "embedding",
+    "Embeddings"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ember",
+    "emberjs",
+    "Ember"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "emoji",
+    "emojis",
+    "emoji-unicode",
+    "emoji-keyboard",
+    "emojipacks",
+    "Emoji"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "emqx",
+    "emq",
+    "emqtt",
+    "EMQX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "emulator",
+    "emulators",
+    "Emulator"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "end-to-end-encryption",
+    "e2ee",
+    "End-to-End Encryption"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "endless-sky",
+    "Endless Sky"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "endless-sky-plugins",
+    "Endless Sky Plugins"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ens",
+    "Ethereum Name Service",
+    "ENS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ensisa",
+    "ENSISA"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "entity-resolution",
+    "entity-matching",
+    "entity-linking",
+    "link-discovery",
+    "deduplication",
+    "de-duplication",
+    "data-matching",
+    "record-linkage",
+    "data-disambigation",
+    "Entity resolution"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "epics",
+    "EPICS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "epitech",
+    "EPITECH"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "erlang",
+    "Erlang"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "error-propagation",
+    "uncertainty-propagation",
+    "Error Propagation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "escape-the-room",
+    "escape-the-room-game",
+    "room-escape",
+    "room-escape-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "eslint",
+    "eslint-plugin",
+    "eslint-config",
+    "ESLint"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "esolang",
+    "esolangs",
+    "esoteric-language",
+    "esoteric",
+    "Esolang"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "esp32",
+    "esp32s2",
+    "esp32s3",
+    "esp32c3",
+    "ESP32"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "esp8266",
+    "ESP8266"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "esprit",
+    "ESPRIT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ethereum",
+    "Ethereum"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "evergreen-ils",
+    "evergreenils",
+    "Evergreen ILS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "example",
+    "examples",
+    "Example"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "exploit",
+    "exploits",
+    "vulnerability-exploit",
+    "Exploit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "expo",
+    "expo-cli",
+    "Expo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "express",
+    "expressjs",
+    "express-js",
+    "Express"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "extension",
+    "extensions",
+    "plugin",
+    "plugins",
+    "Extension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "f-droid",
+    "fdroid",
+    "F-Droid"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fable",
+    "Fable"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fabricmc",
+    "fabric",
+    "fabric-mod",
+    "fabricmc-mod",
+    "minecraft-fabric-mod",
+    "minecraft-fabric",
+    "FabricMC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "facebook",
+    "fb",
+    "facebook-api",
+    "facebook-graph-api",
+    "Facebook"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "factorio",
+    "Factorio"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fair-source",
+    "Fair Source"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fantasy-console",
+    "fantasy-computer",
+    "Fantasy console"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fastapi",
+    "FastAPI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fastify",
+    "fastify1",
+    "fastify-1",
+    "fastify2",
+    "fastify-2",
+    "Fastify"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "feathers",
+    "feathersjs",
+    "feathers-js",
+    "Feathers"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "feature-engineering",
+    "feature-extraction",
+    "feature-selection",
+    "feature-transformation",
+    "feature-creation",
+    "Feature Engineering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fediverse",
+    "Fediverse"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fedora",
+    "fedora-workstation",
+    "fedoraworkstation",
+    "fedoralinux",
+    "fedora-linux",
+    "Fedora"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "felgo",
+    "v-play",
+    "vplay-engine",
+    "Felgo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ffmpeg",
+    "FFmpeg",
+    "Fast Forward Moving Picture Experts Group"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "figma",
+    "Figma"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "finance",
+    "Finance"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fine-tuning",
+    "fine-tune",
+    "Fine-tuning"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "finite-element-method",
+    "fem",
+    "fea",
+    "finite-element-analysis",
+    "finite-elements",
+    "Finite Element Method",
+    "FEM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "finite-state-machine",
+    "finite-state-machines",
+    "fsm",
+    "finite-state-automaton",
+    "finite-state-automata",
+    "finite-state-automatons",
+    "fsa",
+    "finite-automaton",
+    "finite-automata",
+    "finite-automatons",
+    "state-machine",
+    "Finite-state machine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "firebase",
+    "Firebase"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "firefox",
+    "mozilla-firefox",
+    "firefox-quantum",
+    "firefox-browser",
+    "Firefox"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "firefox-extension",
+    "firefox-extensions",
+    "firefox-addon",
+    "firefox-addons",
+    "add-ons-for-firefox",
+    "firefox-webextension",
+    "firefox-webextensions",
+    "Firefox extension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "first",
+    "first-robotics",
+    "firstrobotics",
+    "FIRST"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "first-person-shooter",
+    "fps",
+    "first-person-shooter-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "first-robotics-competition",
+    "frc",
+    "first-frc",
+    "FIRST Robotics Competition"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "first-tech-challenge",
+    "ftc",
+    "first-ftc",
+    "ftc-robot-controller",
+    "ftc-sdk",
+    "FIRST Tech Challenge"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fish",
+    "fish-shell",
+    "fishshell",
+    "fish-plugin",
+    "fish-packages",
+    "fisherman",
+    "fisher",
+    "oh-my-fish",
+    "friendly interactive shell"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flask",
+    "Flask"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flathub",
+    "Flathub"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flatpak",
+    "Flatpak"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flight",
+    "flight-php",
+    "flightphp",
+    "Flight"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flight-simulator",
+    "flight-simulation",
+    "flight-simulator-game",
+    "flight-simulation-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flightgear",
+    "flightgear-flight-simulator",
+    "flightgear-simulator",
+    "FlightGear"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flipperzero",
+    "flipper-zero",
+    "Flipper Zero"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flow-blockchain",
+    "onflow",
+    "Flow blockchain"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fluent-design",
+    "fluent",
+    "Fluent Design System"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "flutter",
+    "Flutter"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "font",
+    "fonts",
+    "font-face",
+    "font-size",
+    "Font"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "for-the-love-of-code",
+    "fortheloveofcode",
+    "ftloc",
+    "For the Love of Code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fortran",
+    "f95",
+    "f77",
+    "fortran90",
+    "fortran77",
+    "fortran95",
+    "fortran2003",
+    "fortran2008",
+    "fortran2018",
+    "Fortran"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "frame-interpolation",
+    "video-interpolation",
+    "image-interpolation",
+    "Frame Interpolation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "framer-motion",
+    "motion",
+    "Framer Motion"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "framework",
+    "frameworks",
+    "Framework"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "freeswitch",
+    "fs",
+    "FreeSWITCH"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "frontend",
+    "frontend-developer",
+    "Front end"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fsharp",
+    "F#"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "functional-programming",
+    "Functional programming"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "fuzzing",
+    "fuzz-testing",
+    "api-fuzzing",
+    "Fuzzing/Fuzz testing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "game-development",
+    "game-dev",
+    "gamedev",
+    "Game Development"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "game-engine",
+    "game-engine-framework",
+    "game-engine-development",
+    "game-engines",
+    "Game engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "game-jam",
+    "gamejam",
+    "Game Jam"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "game-jam-game",
+    "jam-code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "game-off",
+    "github-game-off",
+    "githubgameoff",
+    "gameoff",
+    "ggo12",
+    "ggo13",
+    "ggo14",
+    "ggo15",
+    "ggo16",
+    "Game Off"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gameboy",
+    "gb",
+    "gba",
+    "gbc",
+    "gameboy-color",
+    "gameboy-advance",
+    "Game Boy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gamemaker",
+    "gml",
+    "gamemaker-language",
+    "game-maker-language",
+    "gamemaker-studio",
+    "gamemaker-studio-2",
+    "gms2",
+    "GameMaker Studio"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "garrysmod",
+    "garrys-mod",
+    "gmod",
+    "garrysmodlua",
+    "Garry's Mod"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gatsby",
+    "gatsbyjs",
+    "gatsby-js"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gcj02",
+    "gcj-02",
+    "bd09",
+    "bd09ll",
+    "bd09mc",
+    "bd-09ll",
+    "bd-09mc",
+    "GCJ-02"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "geneontology",
+    "gene-ontology",
+    "The Gene Ontology Consortium"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "generative-adversarial-network",
+    "gan",
+    "generative-adversarial-networks",
+    "Generative Adversarial Network"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "generative-ai",
+    "gen-ai",
+    "genai",
+    "generative-artificial-intelligence",
+    "Generative AI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "generator",
+    "generators",
+    "power-generator",
+    "electricity-generator",
+    "Generator"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "genshin-impact",
+    "Genshin Impact"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "geocaching",
+    "geocache",
+    "Geocaching"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "geode-mods",
+    "Geode Mods"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "geojson",
+    "geojsonl",
+    "geo-json",
+    "rfc-7946",
+    "GeoJSON"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "geometry-dash",
+    "Geometry Dash"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "getting-things-done",
+    "gtd",
+    "Getting Things Done"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gh-extension",
+    "GitHub CLI extension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ghidra",
+    "Ghidra"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gin",
+    "gin-gonic",
+    "gin-contrib",
+    "Gin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gis",
+    "Geographic Information System"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "giscus",
+    "Giscus"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "git",
+    "Git"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gitea",
+    "Gitea"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "github",
+    "GitHub"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "github-api",
+    "GitHub API"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "github-desktop",
+    "GitHub Desktop"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gitlab",
+    "GitLab"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gitops",
+    "GitOps"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gitpod",
+    "Gitpod"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "glam",
+    "glams",
+    "GLAM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "global-game-jam",
+    "globalgamejam",
+    "ggj",
+    "ggj2009",
+    "ggj2010",
+    "ggj2011",
+    "ggj2012",
+    "ggj2013",
+    "ggj2014",
+    "ggj2015",
+    "ggj2016",
+    "ggj2017",
+    "ggj2018",
+    "ggj2019",
+    "ggj2020",
+    "ggj2021",
+    "ggj2022",
+    "ggj2023",
+    "ggj2024",
+    "Global Game Jam"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gmail",
+    "google-mail",
+    "gmail-inbox",
+    "gmail-smtp",
+    "gmail-bot",
+    "gmail-api",
+    "gmail-login",
+    "Gmail"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "go",
+    "golang",
+    "golang-examples",
+    "Go"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "god-game",
+    "artificial-life-game",
+    "artificial-life"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "godot",
+    "godotengine",
+    "godot-engine",
+    "godot-game-engine",
+    "gdscript",
+    "Godot"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gogs",
+    "Gogs"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "goldsrc",
+    "Goldsrc"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "golem",
+    "golem-network",
+    "Golem Network"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "golfing-language",
+    "golflang",
+    "Golfing language"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google",
+    "Google"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-admin",
+    "google-admin-sdk",
+    "google-admin-api",
+    "Google Admin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-apps-script",
+    "apps-script",
+    "google-script",
+    "google-apps-script-api",
+    "Google Apps Script"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-calendar",
+    "gcalendar",
+    "google-calendar-api",
+    "Google Calendar"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-chat",
+    "hangouts-chat",
+    "google-chat-api",
+    "Google Chat"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-classroom",
+    "google-classroom-api",
+    "Google Classroom"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-cloud",
+    "google-cloud-platform",
+    "gcp",
+    "googlecloudplatform",
+    "googlecloud",
+    "Google Cloud Platform",
+    "GCP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-cloud-identity",
+    "google-cloud-identity-api",
+    "Google Cloud Identity"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-docs",
+    "gdocs",
+    "google-docs-api",
+    "Google Docs"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-drive",
+    "gdrive",
+    "google-drive-api",
+    "Google Drive"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-forms",
+    "google-forms-api",
+    "Google Forms"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-groups",
+    "google-groups-api",
+    "Google Groups"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-keep",
+    "google-keep-api",
+    "Google Keep"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-maps",
+    "Google Maps"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-meet",
+    "google-meet-api",
+    "Google Meet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-sheets",
+    "gsheets",
+    "google-sheets-api",
+    "google-spreadsheet",
+    "google-spreadsheets",
+    "Google Sheets"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-slides",
+    "google-slides-api",
+    "Google Slides"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-tasks",
+    "google-tasks-api",
+    "Google Tasks"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-vault",
+    "google-vault-api",
+    "Google Vault"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "google-workspace",
+    "gsuite",
+    "google-workspace-api",
+    "Google Workspace"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gpl",
+    "gplv2",
+    "gplv3",
+    "gnu-public-license",
+    "gnu-general-public-license",
+    "GNU General Public License"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gradescope",
+    "Gradescope"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gradle",
+    "Gradle"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "grafana",
+    "Grafana"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "grapheneos",
+    "androidhardening",
+    "android-hardening",
+    "androidhardening-project",
+    "android-hardening-project",
+    "copperhead",
+    "copperhead-os",
+    "copperheados",
+    "graphene-os",
+    "GrapheneOS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "graphic-design",
+    "graphic-designs",
+    "graphic",
+    "Graphic Design"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "graphql",
+    "graphql-client",
+    "graphql-api",
+    "graphql-schema",
+    "graphql-query",
+    "graphql-server",
+    "GraphQL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "green-software",
+    "sustainable-software",
+    "green-computing",
+    "Green Software"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "grid-computing",
+    "Grid computing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "groovy",
+    "Groovy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "grpc",
+    "gRPC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gtfs",
+    "gtfs-dataset",
+    "gtfs-realtime",
+    "GTFS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gtk",
+    "gtk2",
+    "gtk3",
+    "gtk4",
+    "GTK"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gui",
+    "graphical-user-interface",
+    "GUI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "guilded",
+    "guilded-gg",
+    "Guilded"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "guildwars2",
+    "guildwars-2",
+    "gw2",
+    "guild-wars-2",
+    "guildwarstwo",
+    "Guild Wars 2"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "gulp",
+    "gulpjs",
+    "gulp-js",
+    "Gulp"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "guzzle",
+    "Guzzle"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hack-and-slash",
+    "hack-n-slash",
+    "hack-and-slash-game",
+    "hack-n-slash-game",
+    "hack-and-slay-game",
+    "hack-n-slay",
+    "hack-n-slay-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hackathon",
+    "hackfest",
+    "codefest",
+    "hackday",
+    "hackathons",
+    "Hackathon"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hackathon-kit",
+    "hack-kit",
+    "resources",
+    "resource",
+    "Hackathon-Kit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hackathon-organiser",
+    "event-organiser",
+    "hack-organiser",
+    "hack-organizer",
+    "event-organizer",
+    "hackathon-organizer",
+    "Hackathon-Organiser"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hackclub",
+    "Hack Club"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hackerrank",
+    "hackerrank-solutions",
+    "hackerrank-python",
+    "hackerrank-challenges",
+    "hackerrank-algorithms-solutions",
+    "hackerrank-java",
+    "hackerrank-30dayschallange",
+    "hackerrank-cpp",
+    "hackerrank-javascript",
+    "hackerrank-sql",
+    "HackerRank"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hacking",
+    "Hacking"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hacksquad",
+    "HackSquad"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hacktoberfest",
+    "hacktoberfest-contributions",
+    "hacktoberfest-repo",
+    "hacktoberfest-contribute",
+    "hacktoberfest-participants",
+    "hacktoberfest-challenge",
+    "hacktoberfest-topic",
+    "hacktoberfest-project",
+    "hacktoberfest-maintainer",
+    "Hacktoberfest"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hammer",
+    "valve-hammer",
+    "worldcraft",
+    "hammer-editor",
+    "Hammer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hanami",
+    "Hanami"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "handlebars",
+    "handlebarsjs",
+    "Handlebars"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "handshake",
+    "Handshake"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "haskell",
+    "Haskell"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "haxe",
+    "hx",
+    "hxml",
+    "Haxe"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hdu",
+    "hangzhou-dianzi-university",
+    "Hangzhou Dianzi University"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "headless-browser",
+    "headless-browsers",
+    "headless",
+    "Headless Browser"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "heroku",
+    "Heroku"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "highlightjs",
+    "highlight-js",
+    "Highlight.js"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hms",
+    "hms-core"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "home-assistant",
+    "homeassistant",
+    "Home Assistant"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "homebrew",
+    "brew",
+    "Homebrew"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "homebridge",
+    "Homebridge"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "honojs",
+    "hono",
+    "hono-js",
+    "Hono"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "html",
+    "html5",
+    "HTML"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "http",
+    "http2",
+    "https",
+    "HTTP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "hugo",
+    "hugo-theme",
+    "Hugo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "i18n",
+    "internationalization",
+    "internationalisation",
+    "Internationalization"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "iced",
+    "icedrs",
+    "Iced"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "icon-font",
+    "icon-fonts",
+    "Icon font"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "id-tech",
+    "Id Tech"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "identicons",
+    "identicon",
+    "Identicons"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ietf",
+    "Internet Engineering Task Force",
+    "IETF"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "iiif",
+    "IIIF"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "image",
+    "images",
+    "pictures",
+    "photo",
+    "picture",
+    "photos",
+    "Image"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "image-processing",
+    "digital-image-processing",
+    "Image processing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "imagej",
+    "fiji",
+    "fiji-plugin",
+    "ImageJ"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "imagenet",
+    "ImageNet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "incremental-game",
+    "idle-game",
+    "clicker-game",
+    "clicking-game",
+    "clicker"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "indieweb",
+    "indiewebcamp",
+    "IndieWeb"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "infoarena",
+    "infoarena-ro",
+    "info-arena",
+    "info-arena-ro"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "infrastructure-as-code",
+    "iac",
+    "Infrastructure as code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "inkscape",
+    "Inkscape"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "instagram",
+    "insta",
+    "ig",
+    "Instagram"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "instrumentation",
+    "Instrumentation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "integration-testing",
+    "integration-tests",
+    "Integration testing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "intellij-idea",
+    "intellij",
+    "IntelliJ IDEA"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "interactive-fiction",
+    "if",
+    "Interactive fiction"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "interactive-film",
+    "interative-movie",
+    "interactive-video",
+    "movie-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "internal-tools",
+    "internal-tooling",
+    "Low-Code / Internal Tools"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "internet-archive",
+    "wayback-machine",
+    "Internet Archive"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "interview",
+    "job-interview",
+    "interview-questions",
+    "Interview"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "io",
+    "io-domain",
+    "io-game",
+    "io-website",
+    "IO"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ioc",
+    "IoC",
+    "Disambiguation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ionic",
+    "ionicframework",
+    "Ionic"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ios",
+    "ios-app",
+    "ios-swift",
+    "ios10",
+    "ios11",
+    "iOS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "iot",
+    "internet-of-things",
+    "Internet of things"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ipfs",
+    "ipfs-daemon",
+    "ipfs-api",
+    "ipfs-webui",
+    "js-ipfs",
+    "ipfs-protocol",
+    "go-ipfs",
+    "IPFS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ipython",
+    "IPython"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "irc",
+    "irc-network",
+    "irc-website",
+    "irc-chat",
+    "internet-relay-chat",
+    "IRC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "iris",
+    "iris-golang",
+    "iris-framework",
+    "iris-go",
+    "iris12",
+    "Iris"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "iso-8601",
+    "iso8601",
+    "ISO 8601"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "itmo",
+    "ifmo",
+    "itmo-university",
+    "ITMO"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jakarta-ee",
+    "jakartaee",
+    "Jakarta EE"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jamstack",
+    "jam-stack",
+    "Jamstack"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jasmine",
+    "Jasmine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "java",
+    "java-8",
+    "java8",
+    "java11",
+    "java-11",
+    "jvm",
+    "jdk",
+    "openjdk",
+    "javase",
+    "java-se",
+    "Java"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "javafx",
+    "javafx-application",
+    "javafx-desktop-apps",
+    "javafx-gui",
+    "javafx-library",
+    "openjfx",
+    "JavaFX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "javascript",
+    "js",
+    "JavaScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jekyll",
+    "jekyll-theme",
+    "jekyll-site",
+    "jekyll-themes",
+    "jekyll-website",
+    "Jekyll"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jenkins",
+    "jenkins-ci",
+    "jenkinsci",
+    "jenkins-pipeline",
+    "Jenkins"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jest",
+    "Jest"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jetbrains-mps",
+    "JetBrains MPS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jetpack-compose",
+    "Jetpack Compose"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "joplin",
+    "Joplin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jquery",
+    "jQuery"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "js13kgames",
+    "js13k",
+    "Js13kGames"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "json",
+    "JSON"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "json-api",
+    "JSON:API"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "json-feed",
+    "JSON Feed"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "json-schema",
+    "jsonschema",
+    "JSON Schema"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jsx",
+    "JSX",
+    "JavaScript XML"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jule",
+    "julelang",
+    "Jule"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "julia",
+    "julia-language",
+    "julialang",
+    "The Julia Language"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "julia-sets",
+    "julia-fractal",
+    "julia-set",
+    "Julia Sets"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jupyter-notebook",
+    "jupyter",
+    "ipython-notebook",
+    "ipynb",
+    "ipynb-jupyter-notebook",
+    "ipynb-notebook",
+    "Jupyter Notebook"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "jwt",
+    "rfc-7519",
+    "jsonwebtoken",
+    "json-web-tokens",
+    "json-web-token",
+    "jwa",
+    "jwt-authentication",
+    "jwt-auth",
+    "jwt-token",
+    "jwt-tokens",
+    "JSON Web Tokens"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kakoune",
+    "kak",
+    "Kakoune"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kart-racing",
+    "cart-racing",
+    "cart-racing-game",
+    "kart-racing-game",
+    "go-kart-racing-game",
+    "go-kart-racing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "keras",
+    "Keras"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kerbal-space-program",
+    "ksp",
+    "kerbal",
+    "kerbal-space",
+    "kerbalspaceprogram",
+    "Kerbal Space Program"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kerbal-space-program-2",
+    "ksp2",
+    "kerbalspaceprogram2",
+    "Kerbal Space Program 2"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kernel",
+    "microkernel",
+    "micro-kernel",
+    "exokernel",
+    "nanokernel",
+    "Kernel"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kex-engine",
+    "kex",
+    "Kex-engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kiota-index",
+    "openapi-index",
+    "Kiota Index"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kivy",
+    "kivy-framework",
+    "kivy-application",
+    "kivy-language",
+    "kivy-widget",
+    "python-kivy",
+    "Kivy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "koa",
+    "koajs",
+    "koa2",
+    "koa-middleware",
+    "Koa"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "koans",
+    "Koans"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kokkos",
+    "Kokkos"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kontent-ai",
+    "kontent",
+    "Kontent.ai"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kotlin",
+    "Kotlin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kotlin-multiplatform",
+    "Kotlin Multiplatform"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "kubernetes",
+    "k8s",
+    "Kubernetes"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "lametric",
+    "lametric-app",
+    "lametric-time",
+    "lametric-sky",
+    "LaMetric"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "lamp",
+    "lamp-server",
+    "LAMP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "langchain",
+    "langchain-core",
+    "LangChain"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "laravel",
+    "laravel4",
+    "laravel5",
+    "laravel54",
+    "laravel55",
+    "laravel-framework",
+    "laravel6",
+    "laravel7",
+    "laravel8",
+    "laravel9",
+    "laravel10",
+    "Laravel"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "latex",
+    "latex-template",
+    "latex-class",
+    "latex-package",
+    "latex-document",
+    "latex-examples",
+    "LaTeX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "league-of-legends",
+    "leagueoflegends",
+    "league-of-legends-api",
+    "league-of-legends-client",
+    "league-client",
+    "league-client-api",
+    "lcu",
+    "lcu-api",
+    "riot-games-league",
+    "League of Legends"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "lean",
+    "lean3",
+    "lean4",
+    "leanprover",
+    "Lean"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "learning",
+    "Learning"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "learning-by-doing",
+    "Learning by Doing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "leetcode",
+    "LeetCode"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "less",
+    "lessjs",
+    "lesscss",
+    "less-css",
+    "Less"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "libcloud",
+    "Apache Libcloud"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "library",
+    "lib",
+    "libraries",
+    "Library"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "life-simulator",
+    "life-simulator-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "light-gun-shooter",
+    "light-gun-shooter-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "liko-12",
+    "liko12",
+    "LIKO-12"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "lineageos",
+    "LineageOS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "linkstack",
+    "LinkStack"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "linux",
+    "linux-kernel",
+    "linux-app",
+    "linux-distribution",
+    "linux-desktop",
+    "Linux"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "linux-learning",
+    "linux-education",
+    "learn-linux",
+    "linux-tutorials",
+    "linux-guides",
+    "linux-knowledge",
+    "Linux learning"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "linuxmint",
+    "mint",
+    "Linux Mint"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "lisp",
+    "Lisp"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "livewire",
+    "laravel-livewire",
+    "Livewire"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ll-parser",
+    "LL parser"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "llm",
+    "large-language-model",
+    "llms",
+    "Large Language Model"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "llvm",
+    "LLVM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "localization",
+    "localisation",
+    "l10n",
+    "Localization"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "localstorage",
+    "local-storage",
+    "LocalStorage"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "logging",
+    "event-logging",
+    "data-logging",
+    "application-logging",
+    "system-logging",
+    "error-logging",
+    "audit-trail",
+    "logging-framework",
+    "log-analysis",
+    "Logging"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "loop-engineering",
+    "agent-loops",
+    "agentic-loops",
+    "Loop Engineering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "love2d",
+    "love2d-framework",
+    "LÖVE"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "low-code",
+    "low-code-development",
+    "Low code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "lr-parser",
+    "lr-parsing",
+    "LR parser"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "lua",
+    "Lua"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ludum-dare",
+    "ludumdare",
+    "ldjam",
+    "ld0",
+    "ldjam0",
+    "ld1",
+    "ldjam1",
+    "ld2",
+    "ldjam2",
+    "ld3",
+    "ldjam3",
+    "ld4",
+    "ldjam4",
+    "ld5",
+    "ldjam5",
+    "ld6",
+    "ldjam6",
+    "ld7",
+    "ldjam7",
+    "ld8",
+    "ldjam8",
+    "ld9",
+    "ldjam9",
+    "ld10",
+    "ldjam10",
+    "ld11",
+    "ldjam11",
+    "ld12",
+    "ldjam12",
+    "ld13",
+    "ldjam13",
+    "ld14",
+    "ldjam14",
+    "ld15",
+    "ldjam15",
+    "ld16",
+    "ldjam16",
+    "ld17",
+    "ldjam17",
+    "ld18",
+    "ldjam18",
+    "ld19",
+    "ldjam19",
+    "ld20",
+    "ldjam20",
+    "ld21",
+    "ldjam21",
+    "ld22",
+    "ldjam22",
+    "ld23",
+    "ldjam23",
+    "ld24",
+    "ldjam24",
+    "ld25",
+    "ldjam25",
+    "ld26",
+    "ldjam26",
+    "ld27",
+    "ldjam27",
+    "ld28",
+    "ldjam28",
+    "ld29",
+    "ldjam29",
+    "ld30",
+    "ldjam30",
+    "ld31",
+    "ldjam31",
+    "ld32",
+    "ldjam32",
+    "ld33",
+    "ldjam33",
+    "ld34",
+    "ldjam34",
+    "ld35",
+    "ldjam35",
+    "ld36",
+    "ldjam36",
+    "ld37",
+    "ldjam37",
+    "ld38",
+    "ldjam38",
+    "ld39",
+    "ldjam39",
+    "ld40",
+    "ldjam40",
+    "ld41",
+    "ldjam41",
+    "ld42",
+    "ldjam42",
+    "ld43",
+    "ldjam43",
+    "ld44",
+    "ldjam44",
+    "ld45",
+    "ldjam45",
+    "ld46",
+    "ldjam46",
+    "ld47",
+    "ldjam47",
+    "ld48",
+    "ldjam48",
+    "ld49",
+    "ldjam49",
+    "Ludum Dare"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "luvit",
+    "Luvit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "m3o",
+    "Micro"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "machine-learning",
+    "machine-learning-algorithms",
+    "machine-learning-library",
+    "machine-learning-application",
+    "machine-learning-models",
+    "machinelearning",
+    "ml",
+    "Machine learning"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "machinima",
+    "machine-cinema",
+    "quake-movie",
+    "Machinima"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "macos",
+    "macosx",
+    "macos-sierra",
+    "macos-app",
+    "mac-osx",
+    "mac",
+    "macOS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mahapps",
+    "mahapps-metro",
+    "MahApps.Metro"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mainframe",
+    "Mainframe"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "malware",
+    "computer-malware",
+    "Malware"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mantine",
+    "mantine-core",
+    "mantine-ui",
+    "mantine-hooks",
+    "Mantine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mariadb",
+    "mariadb-server",
+    "MariaDB"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "markdown",
+    "md",
+    "markdown-editor",
+    "Markdown"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "marketing",
+    "digital-marketing",
+    "growth",
+    "martech",
+    "gtm",
+    "gotomarket",
+    "go-to-market",
+    "Marketing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "massively-multiplayer-online",
+    "mmo",
+    "mmog",
+    "massively-multiplayer-online-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mastodon",
+    "Mastodon"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "material-design",
+    "material-design-principles",
+    "material",
+    "materialdesign",
+    "material3",
+    "Material Design"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "material-design-for-bootstrap",
+    "Material Design for Bootstrap"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mathcomp",
+    "math-comp",
+    "Mathematical Components"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mathematics",
+    "math",
+    "Mathematics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "matlab",
+    "matrix-laboratory",
+    "MATLAB"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "matrix-org",
+    "matrix",
+    "Matrix"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "matter",
+    "matter-iot",
+    "matter-smarthome",
+    "matter-devices",
+    "Matter"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "maven",
+    "apache-maven",
+    "Maven"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "maze",
+    "mazes",
+    "maze-algorithms",
+    "maze-generator",
+    "maze-solver",
+    "maze-generation",
+    "maze-generation-algorithms",
+    "maze-solving-algorithms",
+    "maze-creation",
+    "maze-solving",
+    "Mazes"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mcnp",
+    "mcnp5",
+    "mcnp6",
+    "MCNP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mcp",
+    "model-context-protocol",
+    "MCP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mcp-server",
+    "mcp-servers",
+    "MCP Server"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mdx",
+    "mdx-js",
+    "MDX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mean-stack",
+    "mean",
+    "MEAN"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "media-queries",
+    "media-query",
+    "Media Queries"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mediawiki",
+    "mediawiki-api",
+    "MediaWiki"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "medical-imaging",
+    "biological-imaging",
+    "ultrasound-imaging",
+    "Medical imaging"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "medium",
+    "medium-article",
+    "medium-api",
+    "medium-editor",
+    "medium-app",
+    "medium-com",
+    "Medium"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "megengine",
+    "mge",
+    "MegEngine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "meilisearch",
+    "MeiliSearch"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mercury-lang",
+    "Mercury"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mern",
+    "mern-stack",
+    "MERN"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "meteor",
+    "meteorjs",
+    "Meteor"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "metroidvania",
+    "metroidvania-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "microcontroller",
+    "mcu",
+    "microcontrollers",
+    "micro-controllers",
+    "micro-controller",
+    "Microcontroller"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "microformats",
+    "microformat",
+    "mikroformate",
+    "mikroformat",
+    "microformats2",
+    "mf2",
+    "Microformats"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "micropython",
+    "micro-python",
+    "upython",
+    "MicroPython"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "microservice",
+    "microservices",
+    "Microservice"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "microsoft",
+    "Microsoft"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "midi",
+    "MIDI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "midi2",
+    "MIDI 2.0"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mikrotik",
+    "MikroTik"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mill-plugin",
+    "Mill Plugin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "minecraft",
+    "minecraft-java",
+    "Minecraft"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "minecraft-addon",
+    "minecraft-bedrock-addon",
+    "mcpe-addon",
+    "minecraftpe-mods",
+    "Minecraft Addon"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "minecraft-bedrock-edition",
+    "bedrock-edition",
+    "mcpe",
+    "mcbe",
+    "Minecraft Bedrock Edition"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "minecraft-forge",
+    "forge",
+    "minecraftforge",
+    "minecraft-forge-mod",
+    "minecraft-forge-mods",
+    "minecraft-forge-modification",
+    "forgemc",
+    "Minecraft Forge"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "minecraft-mod",
+    "minecraft-modding",
+    "minecraft-modpack",
+    "Minecraft Mod"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "minecraft-plugin",
+    "Minecraft Plugin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "minecraft-server",
+    "mc-server",
+    "mcpe-server",
+    "bedrock-server",
+    "Minecraft Server"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "minetest",
+    "minetest-mod",
+    "minetest-game",
+    "Minetest"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "misskey",
+    "Misskey"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mkdocs",
+    "MkDocs"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mlx",
+    "ml-explore",
+    "MLX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mobile",
+    "mobile-apps",
+    "Mobile"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mocha",
+    "mochajs",
+    "Mocha"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "molecular-dynamics",
+    "molecular-dynamics-simulation",
+    "Molecular Dynamics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "molecule",
+    "Molecule"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "moleculer",
+    "moleculerjs",
+    "moleculer-framework",
+    "Moleculer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "monero",
+    "monero-cryptocurrency",
+    "monero-crypto",
+    "Monero"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mongodb",
+    "mongodb-database",
+    "mongo",
+    "mongo-db",
+    "MongoDB"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mongoose",
+    "mongoosejs",
+    "mongoose-js",
+    "mongoose-plugin",
+    "mongoose-model",
+    "Mongoose"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "monitoring",
+    "monitor",
+    "metrics",
+    "Monitoring"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "motorola-68000",
+    "m68k",
+    "68k",
+    "m68000",
+    "68000",
+    "68000-series",
+    "68000-family",
+    "68000-processor",
+    "mc68000",
+    "motorola-680x0",
+    "Motorola 68000"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mount-and-blade-bannerlord",
+    "bannerlord",
+    "bannerlord-mod",
+    "Mount & Blade II: Bannerlord"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "move-sui",
+    "move-lang",
+    "move",
+    "Move-sui"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mozilla",
+    "mozilla-foundation",
+    "Mozilla"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mqtt",
+    "MQTT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "msp-mcp",
+    "MSP MCP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mud-game",
+    "mud",
+    "multi-user-dungeon",
+    "multiple-user-dungeon"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mvc",
+    "model-view-controller"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mvvmcross",
+    "mvvmcross-plugin",
+    "xamarin-mvvmcross",
+    "MvvmCross"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "myanimelist",
+    "MyAnimeList"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "mysql",
+    "mysql-database",
+    "MySQL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nanocurrency",
+    "nano-currency",
+    "raiblocks",
+    "Nano"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nasa",
+    "NASA"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nasa-pace",
+    "NASA's PACE Mission"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nashville",
+    "Nashville, Tennessee"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nativescript",
+    "tns",
+    "NativeScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "navidrome",
+    "Navidrome"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nebula-graph",
+    "NebulaGraph"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "neo",
+    "NEO"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "neo4j",
+    "Neo4j"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "neovim",
+    "nvim",
+    "neovim-qt",
+    "neovim-guis",
+    "neovim-clients",
+    "Neovim"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nestjs",
+    "nest",
+    "nest-js",
+    "Nest"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "netbox",
+    "NetBox"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "netbox-plugin",
+    "netbox-plugins",
+    "NetBox Plugin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "netflix",
+    "none",
+    "Netflix"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "netfree",
+    "Netfree"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "netlify",
+    "Netlify"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "netrexx",
+    "NetRexx"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nette",
+    "nettefw",
+    "nette-framework",
+    "Nette"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "netty",
+    "Netty"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "network",
+    "networking",
+    "computer-networks",
+    "Network"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "neural-network",
+    "artificial-neural-network",
+    "Neural Network"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nextcloud",
+    "Nextcloud"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nextjs",
+    "next",
+    "next-js",
+    "Next"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nextra",
+    "Nextra"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nexus-mods",
+    "nexusmods",
+    "Nexus Mods"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nhost",
+    "Nhost"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nim",
+    "nim-lang",
+    "nimlang",
+    "nim-language",
+    "Nim"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nix",
+    "nixos",
+    "nixpkgs",
+    "nix-lang",
+    "Nix"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nlp",
+    "natural-language-processing",
+    "nlp-machine-learning",
+    "nlp-resources",
+    "Natural language processing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "no-ai",
+    "no-ai-used",
+    "No AI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "no-code",
+    "nocode",
+    "No-code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "noaa-nsap",
+    "NOAA National Stock Assessment Program"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nodejs",
+    "node",
+    "node-js",
+    "Node.js"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nosql",
+    "nosql-databases",
+    "nosql-database",
+    "no-sql",
+    "NoSQL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nostr",
+    "Nostr"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "notion",
+    "Notion"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "npm",
+    "npmjs",
+    "npm-package"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nuget",
+    "nuget-package",
+    "NuGet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "numpy",
+    "NumPy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nunjucks",
+    "njk",
+    "Nunjucks"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nuxt",
+    "nuxtjs",
+    "Nuxt.js"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "nvidia",
+    "nvidia-gpu",
+    "Nvidia"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "oai-pmh",
+    "oai",
+    "OAI-PMH"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "oauth2",
+    "rfc-6749",
+    "rfc6749",
+    "OAuth 2.0"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "objective-c",
+    "Objective-C"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "obofoundry",
+    "obo",
+    "OBO Foundry"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "obsidian-md",
+    "obsidian",
+    "Obsidian"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ocaml",
+    "OCaml"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "oidc",
+    "openid-connect",
+    "OpenID connect",
+    "OIDC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "olm",
+    "operator-lifecycle-manager",
+    "Operator Lifecycle Manager"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "online-judge",
+    "onlinejudge",
+    "Online Judge"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "oop",
+    "object-oriented-programming",
+    "object-oriented-design",
+    "Object-oriented programming",
+    "OOP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "oorexx",
+    "orexx",
+    "Open Object Rexx"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "open-access",
+    "openaccess",
+    "Open Access"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "open-data",
+    "opendata",
+    "Open Data"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "open-graph",
+    "opengraph",
+    "open-graph-tags",
+    "opengraph-tags",
+    "open-graph-protocol",
+    "Open Graph protocol"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "open-policy-agent",
+    "opa",
+    "openpolicyagent",
+    "Open Policy Agent"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "open-props",
+    "openprops",
+    "Open Props"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "open-source",
+    "opensource",
+    "oss",
+    "Open Source"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openacc",
+    "OpenACC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openai",
+    "OpenAI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openal",
+    "OpenAL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openapi",
+    "open-api",
+    "swagger-spec",
+    "swagger-specification",
+    "openapi-spec",
+    "openapi-specification",
+    "open-api-specification",
+    "oas",
+    "openapi-description",
+    "OpenAPI Specification"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openbsd",
+    "OpenBSD"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openclaw",
+    "openclaw-ai",
+    "openclaw-assistant",
+    "openclaw-agent",
+    "OpenClaw"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "opencomputers",
+    "OpenComputers"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "opencv",
+    "OpenCV"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openfaas",
+    "open-faas",
+    "faasd",
+    "faas-cli",
+    "OpenFaaS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openfeature",
+    "open-feature",
+    "OpenFeature"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openfin",
+    "openfin-api",
+    "OpenFin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "opengl",
+    "OpenGL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openstreetmap",
+    "collaborative-mapping",
+    "OpenStreetMap"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "opentelemetry",
+    "open-telemetry",
+    "OpenTelemetry"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openui5",
+    "sapui5",
+    "OpenUI5"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "openutau",
+    "OpenUtau"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "operating-system",
+    "os",
+    "operating-systems",
+    "operating-systems-tutorials",
+    "operating-system-examples",
+    "Operating system"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "oracle-database",
+    "oracle-db",
+    "oracle",
+    "Oracle Database"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "orgmode",
+    "Org mode"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "orm",
+    "object-relational-mapping",
+    "object-relational-mapper",
+    "Object–relational mapping"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "osint",
+    "OSINT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "p2p",
+    "peer2peer",
+    "peer-to-peer",
+    "P2P"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "package-manager",
+    "package-manager-tool",
+    "Package manager"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pandas",
+    "python-pandas",
+    "pandas-library",
+    "pandas-dataframe"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "parser",
+    "Parser"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "parsing",
+    "parser-generator",
+    "ast",
+    "lexer",
+    "tokenizer",
+    "grammar",
+    "lexical-analysis",
+    "parse",
+    "bnf",
+    "backus-naur-form",
+    "lalr",
+    "Parsing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "passkeys",
+    "passkey",
+    "Passkeys"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "password-store",
+    "passwordstore",
+    "pass"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pdo",
+    "PHP Data Objects",
+    "PDO"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pepeland",
+    "ppl",
+    "Pepeland"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "perceptual-hashing",
+    "perceptual-hash",
+    "Perceptual hashing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "perl",
+    "perl5",
+    "perl-script",
+    "Perl"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pewpew-live",
+    "pewpew",
+    "PewPew Live"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pharo",
+    "pharo-smalltalk",
+    "pharo-project",
+    "Pharo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "phaser",
+    "phaserjs",
+    "Phaser"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "photogrammetry",
+    "Photogrammetry"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "php",
+    "php1",
+    "php-1",
+    "php2",
+    "php4",
+    "php5",
+    "php-5",
+    "php52",
+    "php-52",
+    "php53",
+    "php-53",
+    "php54",
+    "php-54",
+    "php55",
+    "php56",
+    "php-56",
+    "php6",
+    "php-6",
+    "php7",
+    "php-7",
+    "php71",
+    "php-71",
+    "php72",
+    "php-72",
+    "php73",
+    "php74",
+    "php-74",
+    "php8",
+    "php-8",
+    "php81",
+    "php-81",
+    "php82",
+    "php-82",
+    "php83",
+    "php-83",
+    "php84",
+    "PHP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "php-fusion",
+    "phpfusion",
+    "php-fusion-cms",
+    "php-fusion-themes",
+    "php-fusion-infusions",
+    "PHP-Fusion"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "phpunit",
+    "PHPUnit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "physics",
+    "Physics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pico-8",
+    "pico8",
+    "PICO-8"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pihole",
+    "pi-hole",
+    "Pi-hole"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pim",
+    "PIM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pip",
+    "pypi",
+    "pip-package",
+    "pypi-package"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pipewire",
+    "Pipewire"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pixel-art",
+    "pixelart",
+    "Pixel Art"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pixel-vision-8",
+    "pixelvision-8",
+    "pixelvision8",
+    "Pixel Vision 8"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pixiv",
+    "Pixiv"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "plaintext-accounting",
+    "plaintextaccounting",
+    "plain-text-accounting",
+    "Plain Text Accounting"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "platform-engineering",
+    "internal-developer-platform",
+    "idp",
+    "Platform Engineering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "platform-game",
+    "platformer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "platformio",
+    "pio",
+    "PlatformIO"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "playdate",
+    "panic-playdate",
+    "playdate-console",
+    "Panic Playdate"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "playdate-sdk",
+    "panic-playdate-sdk",
+    "Panic Playdate SDK"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "playwright",
+    "Playwright"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "plover",
+    "Plover"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pmmp",
+    "pocketmine-mp",
+    "pocketmine",
+    "pocketmine-plugin",
+    "pocketmine-plugins",
+    "pocketmine-mp-plugin",
+    "pmmp-plugin",
+    "PocketMine-MP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "point-and-click",
+    "point-n-click"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "point-cloud",
+    "pointcloud",
+    "pointclouds",
+    "3d-point-clouds",
+    "Point cloud"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ponylang",
+    "pony-language",
+    "Pony"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "portainer",
+    "Portainer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "portapps",
+    "Portapps"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "portfolio",
+    "career-portfolio",
+    "portfolio-website",
+    "personal-website",
+    "portfolio-template",
+    "Portfolio"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "portugol",
+    "Portugol"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "post-quantum-cryptography",
+    "pqc",
+    "pqcrypto",
+    "postquantum",
+    "post-quantum",
+    "quantum-safe-cryptography",
+    "Post-quantum cryptography"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "postcss",
+    "PostCSS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "postgresql",
+    "postgres",
+    "psql",
+    "pgsql",
+    "plpgsql",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "postman",
+    "Postman"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pov-ray",
+    "povray",
+    "POV-Ray"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "powershell",
+    "powershell-script",
+    "windows-powershell",
+    "powershell-core",
+    "PowerShell"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "powertoys",
+    "microsoft-powertoys",
+    "Microsoft PowerToys"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "preact",
+    "preactjs",
+    "preact-js",
+    "Preact.js"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "prestashop",
+    "prestashop16",
+    "prestashop17",
+    "prestashop8",
+    "prestashop-ecommerce",
+    "project-prestashop",
+    "PrestaShop"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "prettier",
+    "prettier-js",
+    "Prettier"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "primer",
+    "Primer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "privacy",
+    "Privacy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "probot",
+    "Probot"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "product-management",
+    "pm",
+    "Product Management"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "producthunt",
+    "ProductHunt"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "programming",
+    "software-programming",
+    "Programming"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "programming-language",
+    "programming-languages",
+    "Programming language"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "project",
+    "projects",
+    "Project"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "project-demo",
+    "project-demos",
+    "Project Demo"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "project-management",
+    "Project management"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "promise",
+    "Promise"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "prompt-engineering",
+    "prompt-design",
+    "ai-prompting",
+    "prompt-optimization",
+    "prompting",
+    "Prompt Engineering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "protocol",
+    "Protocol",
+    "disambiguation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "provisioning",
+    "Provisioning"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "psr-11",
+    "PSR-11: Container interface"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "psr-15",
+    "PSR-15: HTTP Server Request Handlers"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "psr-4",
+    "PSR-4: Autoloader"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "psr-7",
+    "PSR-7: HTTP message interfaces"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "publishing",
+    "Publishing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pubsub",
+    "publish-subscribe-pattern",
+    "publish-subscribe",
+    "Publish-subscribe pattern"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pug",
+    "pugjs",
+    "jade",
+    "Pug"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pulsar",
+    "apache-pulsar",
+    "Apache Pulsar"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "puppet",
+    "Puppet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "puppeteer",
+    "Puppeteer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "purescript",
+    "pure-script",
+    "PureScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pwa",
+    "progressive-web-app",
+    "progressive-web-apps",
+    "PWA"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pycharm",
+    "pycharm-ide",
+    "PyCharm"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pydantic",
+    "pydantic-core",
+    "Pydantic"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "python",
+    "python3",
+    "python2",
+    "python-3",
+    "python-2",
+    "python27",
+    "python-3-6",
+    "python-3-5",
+    "py",
+    "Python"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pytorch",
+    "PyTorch"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "pyxel",
+    "Pyxel"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "qdrant",
+    "qdrant-engine",
+    "Qdrant"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "qft",
+    "quantum-field-theory",
+    "Quantum Field Theory"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "qiskit",
+    "qiskit-sdk",
+    "qiskit-addon",
+    "ibm-qiskit",
+    "qiskit-ibm-sdk",
+    "Qiskit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "qmk",
+    "Quantum Mechanical Keyboard"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "qrcode",
+    "qrcodes",
+    "qr-code",
+    "QR Code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "qt",
+    "qt-framework",
+    "qt-application",
+    "qt5",
+    "qt6",
+    "Qt"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "quakec",
+    "Quakec"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "quantum-computing",
+    "quantum",
+    "quantum-computer",
+    "quantum-computers",
+    "Quantum Computing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "quarkus",
+    "quarkus-framework",
+    "Quarkus"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "quarto",
+    "quarto-pub"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "queer",
+    "lgbtq",
+    "lgbt"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "query",
+    "Query",
+    "disambiguation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "quicklook",
+    "quicklook-plugin",
+    "quicklook-extension",
+    "Quick Look"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "quickshell",
+    "qs",
+    "Quickshell"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "quiltmc",
+    "quilt",
+    "quilt-mod",
+    "quiltmc-mod",
+    "minecraft-quilt-mod",
+    "minecraft-quilt",
+    "QuiltMC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "r",
+    "R"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "racing-simulator",
+    "racing-simulator-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "racket",
+    "rkt",
+    "racket-lang",
+    "racket-language",
+    "racketscript",
+    "urlang",
+    "Racket"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rag",
+    "retrieval-augmented-generation",
+    "rag-pipeline",
+    "Retrieval-Augmented Generation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rails",
+    "rails7",
+    "rails6",
+    "rails5",
+    "rails4",
+    "rails-application",
+    "ruby-on-rails",
+    "rubyonrails",
+    "rails-tutorial",
+    "Rails"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "raku",
+    "perl6",
+    "Raku"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "randomizer",
+    "video-game-randomizer",
+    "randomizer-tool",
+    "randomizer-mod",
+    "Randomizer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "raspberry-pi",
+    "raspberry-pi-4",
+    "raspberry-pi-3",
+    "raspberry-pi-2",
+    "raspberry-pi-camera",
+    "raspberrypi",
+    "Raspberry Pi"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ratchet",
+    "Ratchet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "raycast-extension",
+    "Raycast extension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rdf",
+    "RDF",
+    "Resource Description Framework"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "react",
+    "reactjs",
+    "react-js",
+    "React"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "react-native",
+    "react-native-app",
+    "React Native"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "react-router",
+    "React Router"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "reactiveui",
+    "ReactiveUI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "reactphp",
+    "ReactPHP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "real-time-strategy",
+    "rts",
+    "real-time-strategy-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "real-time-tactics",
+    "rtt",
+    "real-time-tactics-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "reason",
+    "reasonml",
+    "Reason"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "recon",
+    "Reconnaissance"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "red",
+    "red-language",
+    "Red"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "reddit",
+    "reddit-client",
+    "reddit-api",
+    "reddit-application",
+    "reddit-bot",
+    "reddit-clone",
+    "reddit-scraper",
+    "Reddit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "redis",
+    "redis-db",
+    "redisdb",
+    "Redis"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "redux",
+    "Redux"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "reflex-frp",
+    "reflexfrp",
+    "Reflex FRP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "regular-expression",
+    "regex",
+    "regexp",
+    "regular-expressions",
+    "Regular expression"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "reinforcement-learning",
+    "Reinforcement learning"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "remarkable-tablet",
+    "reMarkable tablet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "remix-stack",
+    "Remix Stack"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "replit",
+    "repl",
+    "replit-ide",
+    "Repl.it"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "representation-learning",
+    "Representation learning"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "responsive-design",
+    "Responsive Design"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rest-api",
+    "rest",
+    "rest-api-tutorial",
+    "REST API"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "retro-game",
+    "retro-gaming",
+    "retrogaming",
+    "retrogame",
+    "classic-game",
+    "classic-gaming",
+    "old-school-game",
+    "old-school-gaming"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "retrocomputing",
+    "Retrocomputing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "reverse-engineering",
+    "Reverse Engineering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rexx",
+    "Rexx"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "riot-games",
+    "riotgames",
+    "riot-games-api",
+    "riotgames-api",
+    "Riot Games"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "riot-os",
+    "riotos",
+    "RIOT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "riscos",
+    "risc-os",
+    "RISC OS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "riscv",
+    "risc-v",
+    "riscv-cpu",
+    "riscv-core",
+    "RISC-V"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "roblox",
+    "roblox-studio",
+    "Roblox"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "robomaster",
+    "RoboMaster"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "robotframework",
+    "robot-framework",
+    "rf",
+    "rbtfrmwrk",
+    "Robot Framework"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "robotics",
+    "Robotics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rocket",
+    "rocket-rust",
+    "rocket-api",
+    "Rocket"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rocketseat",
+    "Rocketseat"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rockset",
+    "Rockset"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "roguelike",
+    "roguelike-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "roguelite",
+    "roguelite-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "role-playing-game",
+    "rpg",
+    "role-playing",
+    "computer-role-playing",
+    "computer-role-playing-game",
+    "crpg"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "roomba",
+    "Roomba"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "routing",
+    "Routing",
+    "disambiguation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rpc",
+    "remote-procedure-call",
+    "Remote Procedure Call",
+    "RPC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rspec",
+    "RSpec"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rss",
+    "rfc4287",
+    "rfc-4287",
+    "RSS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rss-feed",
+    "RSS Feed"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ruby",
+    "Ruby"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "runtime-node",
+    "node-runtime",
+    "distroless-node",
+    "scratch-node",
+    "secure-node",
+    "hardened-node",
+    "Runtime Node"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "rust",
+    "rust-lang",
+    "rustlang",
+    "rust-language",
+    "Rust"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "saas",
+    "software-as-a-service",
+    "Software as a service"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sailfishos",
+    "sailfish-os",
+    "Sailfish OS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sandstorm",
+    "sandstorm-io",
+    "Sandstorm"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sanitization",
+    "sanitizer",
+    "sanitizers",
+    "sanitize",
+    "Sanitization"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sas",
+    "viya",
+    "sas-viya",
+    "sas-programming",
+    "sas-studio",
+    "SAS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sass",
+    "scss",
+    "sass-library",
+    "sass-mixins",
+    "sass-framework",
+    "scss-framework",
+    "sass-embedded",
+    "node-sass",
+    "libsass",
+    "Sass"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sauerbraten",
+    "cube-2-engine",
+    "sauerbraten-engine",
+    "Sauerbraten"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sbml",
+    "SBML"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "scala",
+    "Scala"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "scambaiting",
+    "Scambaiting"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "scapy",
+    "Scapy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "schema",
+    "schemas",
+    "schema-org",
+    "Schema"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "scikit",
+    "scikits",
+    "SciKits"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "scikit-learn",
+    "sklearn"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "scipy",
+    "SciPy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sciter",
+    "sciter-sdk",
+    "Sciter"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "scpsl-labapi",
+    "labapi",
+    "SCP:SL LabAPI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "screenwriting",
+    "screen-writing",
+    "script-writing",
+    "Screenwriting"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "script",
+    "scripts",
+    "Script"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "scumm",
+    "Scumm"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sdk",
+    "software-development-kit",
+    "SDK"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sdl",
+    "libsdl",
+    "sdl2",
+    "sdl3",
+    "Simple DirectMedia Layer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sdmx",
+    "SDMX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sdn",
+    "software-defined-networking",
+    "software-defined-network",
+    "Software-defined networking"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "security",
+    "security-tools",
+    "security-vulnerability",
+    "security-audit",
+    "Security"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "selenium",
+    "selenium-webdriver",
+    "Selenium"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "self-hosted",
+    "selfhosted",
+    "self-hosting",
+    "selfhosting",
+    "self-host",
+    "selfhost",
+    "self-hostable",
+    "selfhostable",
+    "Self-hosted"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "semantic-web",
+    "Semantic Web"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "seo",
+    "search-engine-optimization",
+    "Search engine optimization",
+    "SEO"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "serious-engine",
+    "croteam-engine",
+    "serious-editor",
+    "serious-sam-engine",
+    "Serious Engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "server",
+    "servers",
+    "Server"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "server-side-rendering",
+    "Server-side rendering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "serverless",
+    "serverless-architecture",
+    "serverless-examples",
+    "serverless-computing",
+    "Serverless"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "service-fabric",
+    "azure-service-fabric",
+    "Service fabric"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "shadcn-ui",
+    "shadcn",
+    "shadcnui",
+    "Shadcn UI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "shadowsocks",
+    "ss",
+    "Shadowsocks"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sharex",
+    "share-x",
+    "ShareX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "shell",
+    "shell-script",
+    "shell-scripts",
+    "shellscript",
+    "Shell"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "shizuku",
+    "shizuku-app",
+    "shizuku-android",
+    "Shizuku"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "shoot-em-up",
+    "shoot-em-up-game",
+    "shmup",
+    "stf"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "shooter",
+    "shooter-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sidekiq",
+    "Sidekiq"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "simulation",
+    "simulations",
+    "Simulation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "simulator",
+    "simulator-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sitecore",
+    "xdb",
+    "Sitecore"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sketch",
+    "sketch-plugin",
+    "Sketch"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "slack",
+    "Slack"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "smoke-tests",
+    "smoke-test",
+    "Smoke Tests"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "social-simulator",
+    "social-simulator-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "socket-io",
+    "Socket.IO"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "software",
+    "software-applications",
+    "software-programs",
+    "Software"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "software-challenge-germany",
+    "softwarechallengegermany",
+    "Software-Challenge Germany"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "software-engineering",
+    "software-development",
+    "software-design",
+    "Software Engineering"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "solana",
+    "Solana"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "solidity",
+    "solidity-language",
+    "Solidity"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "soundcloud",
+    "soundcloud-api",
+    "soundcloud-desktop",
+    "SoundCloud"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "source-2-engine",
+    "source-2",
+    "source2",
+    "Source 2 Engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "source-engine",
+    "source-2013",
+    "source-sdk",
+    "source-1",
+    "Source"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "source-port",
+    "Source Port"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "southpaw-engine",
+    "doom-advance",
+    "duke-nukem-advance",
+    "Southpaw Engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sovereign-ai",
+    "sovereign-artificial-intelligence",
+    "Sovereign AI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spa",
+    "Single-page application",
+    "SPA"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "space-engineers",
+    "spaceengineers",
+    "Space Engineers"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "space-flight-simulator",
+    "space-flight-simulator-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spacetraders",
+    "spacetraders-api",
+    "spacetraders-client",
+    "spacetraders-gui",
+    "spacetraders-v2",
+    "SpaceTraders"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spacevim",
+    "space-vim",
+    "SpaceVim"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spacy",
+    "spaCy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spark",
+    "apache-spark",
+    "Apache Spark"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sports",
+    "sport",
+    "Sports"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spotify",
+    "spotify-playlist",
+    "Spotify"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spreadsheet",
+    "spreadsheets",
+    "Spreadsheet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spring",
+    "spring-framework",
+    "Spring"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spring-boot",
+    "springboot",
+    "Spring Boot"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "spring-mvc",
+    "springmvc",
+    "spring-webmvc",
+    "Spring MVC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sql",
+    "SQL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sql-server",
+    "mssql",
+    "sqlserver",
+    "mssqlserver",
+    "mssql-database",
+    "microsoft-sql-server",
+    "ms-sql-server"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sqlite",
+    "SQLite"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "squeak",
+    "squeak-smalltalk",
+    "Squeak/Smalltalk"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "squirrel-lang",
+    "alberto-demichelis",
+    "Squirrel"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sre",
+    "site-reliability-engineering",
+    "SRE"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ss13",
+    "space-station-13",
+    "Space Station 13"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sso",
+    "single-sign-on",
+    "Single sign-on",
+    "SSO"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "stackoverflow",
+    "stack-overflow",
+    "stackoverflow-questions",
+    "stackoverflow-answer",
+    "Stack Overflow"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "stackql",
+    "infraql",
+    "StackQL"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "standard-ml",
+    "sml",
+    "Standard ML"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "stata",
+    "stata-command",
+    "stata-packages",
+    "stata-package",
+    "Stata"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "static-code-analysis",
+    "static-program-analysis",
+    "Static code analysis"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "statistics",
+    "Statistics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "stealth-game",
+    "stealth",
+    "sneak-em-up"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "steam",
+    "Steam"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "steganography",
+    "Steganography"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "stem",
+    "stem-education",
+    "STEM"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "stimulus",
+    "stimulusjs",
+    "stimulus-js",
+    "stimulus-controller",
+    "stimulus-controllers",
+    "Stimulus"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "storybook",
+    "storybooks",
+    "Storybook"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "strategy-game",
+    "strategy"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "streamlit",
+    "Streamlit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "structured-data",
+    "data-model",
+    "Structured-data"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "styled-components",
+    "styledcomponents"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "stylus",
+    "Stylus",
+    "Disambiguation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sublime-text",
+    "sublime",
+    "sublime-text-3",
+    "Sublime Text"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "suckless",
+    "suckless-org",
+    "suckless.org"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "sui",
+    "Sui"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "supabase",
+    "supabase-js",
+    "supabasejs",
+    "Supabase"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "superproductivity",
+    "superProductivity"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "support",
+    "ticketing",
+    "helpdesk",
+    "Support"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "survival",
+    "survival-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "survival-horror",
+    "survival-horror-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "svelte",
+    "sveltejs",
+    "svelte3",
+    "Svelte"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "svg",
+    "SVG"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "swift",
+    "swift3",
+    "swift-3",
+    "swift4",
+    "swift-4",
+    "swift-language",
+    "Swift"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "swift-vapor",
+    "Vapor"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "swiftui",
+    "SwiftUI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "swing",
+    "java-swing",
+    "Swing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "symfony",
+    "symfony2",
+    "symfony3",
+    "symfony-component",
+    "symfony-bundle",
+    "Symfony"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "syntax-highlighting",
+    "Syntax Highlighting"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "synthetic-biology",
+    "synbio",
+    "Synthetic biology"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "t3-stack",
+    "t3",
+    "T3 Stack"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tactical-role-playing",
+    "tactical-role-playing-game",
+    "trpg"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tactical-shooter",
+    "tactical-shooter-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tads",
+    "text-adventure-development-system",
+    "TADS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tailwind",
+    "tailwind-css",
+    "tailwindcss",
+    "tailwind-scaffolding",
+    "Tailwind CSS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tas",
+    "tool-assisted-speedrun",
+    "TAS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "taskfile",
+    "taskfiles",
+    "Taskfile"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tauri",
+    "Tauri"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tdd",
+    "test-driven-development",
+    "Test-driven development"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "teamfight-tactics",
+    "teamfighttactics",
+    "Teamfight Tactics"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "teeworlds",
+    "Teeworlds"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "telegram",
+    "telegram-client",
+    "telegram-bot",
+    "telegram-api",
+    "Telegram"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "template",
+    "project-template",
+    "starter-template",
+    "Template"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tennis",
+    "Tennis"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tensorflow",
+    "tensorflow-tutorials",
+    "tensorflow-experiments",
+    "tensorflow-models",
+    "tensorflow-examples",
+    "tensorflow-1-0",
+    "tensorflow-tutorial",
+    "Tensorflow"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "terminal",
+    "command-prompt",
+    "computer-terminal",
+    "Terminal"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "termux",
+    "termux-app",
+    "Termux"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "terraform",
+    "hashicorp-terraform",
+    "terraform-configurations",
+    "terraform-module",
+    "terraform-modules",
+    "terraform-providers",
+    "Terraform"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "test-automation",
+    "automated-tests",
+    "automated-testing",
+    "testing-automation",
+    "Test automation"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "testing",
+    "test",
+    "testing-framework",
+    "testing-practices",
+    "testing-tools",
+    "Testing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tex",
+    "TeX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "text-adventure",
+    "text-adventure-game",
+    "text-game",
+    "text-based-game",
+    "text-based"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "thedreamlab",
+    "dreamlab",
+    "DreamLab"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "thelounge",
+    "thelounge-theme",
+    "The Lounge"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "third-person-shooter",
+    "third-person-shooter-game",
+    "3rd-person-shooter",
+    "3rd-person-shooter-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "threejs",
+    "three-js",
+    "Three.js"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tic-80",
+    "tic80",
+    "TIC-80"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tiktok",
+    "tik-tok",
+    "TikTok"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "time-management-game",
+    "time-management"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "time-series",
+    "timeseries",
+    "Time Series"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tldr",
+    "tldr-pages",
+    "tldr pages"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tls",
+    "ssl",
+    "TLS",
+    "Transport Layer Security"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "todo",
+    "todo-list",
+    "task-manager",
+    "to-do",
+    "To-Do"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "toit",
+    "toit-language",
+    "Toit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ton",
+    "The Open Network"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tool",
+    "tools",
+    "Tool"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "touhou",
+    "Touhou Project"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tower-defense",
+    "tower-defense-game",
+    "tower-defence",
+    "tower-defence-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "transformer",
+    "Transformer"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "transformers",
+    "huggingface-transformers",
+    "Transformers"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "transgender",
+    "Transgender"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tree-sitter",
+    "Tree-sitter"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tridecco",
+    "Tridecco"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tui",
+    "text-based-user-interface",
+    "terminal-user-interface",
+    "Text-based user interface"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tumblr",
+    "Tumblr"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "turn-based",
+    "turn-based-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "turn-based-strategy",
+    "turn-based-strategy-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "turn-based-tactics",
+    "turn-based-tactics-game",
+    "tbt",
+    "tactical-turn-based",
+    "tactical-turn-based-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tutorial",
+    "Tutorial"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tuya",
+    "Tuya"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tvos",
+    "tvOS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "tweakpane",
+    "Tweakpane"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "twitch",
+    "twitch-tv",
+    "twitchtv",
+    "twitch-extensions",
+    "twitchdev",
+    "twitch-irc",
+    "twitch-chat",
+    "twitch-api",
+    "twitch-pubsub",
+    "twitch-bot",
+    "twitch-kraken",
+    "twitch-helix",
+    "Twitch"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "twitter",
+    "X",
+    "Twitter"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "twrp",
+    "TWRP",
+    "software"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "typescript",
+    "typescript2",
+    "TypeScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "typst",
+    "typst-canvas",
+    "typst-cv",
+    "typst-package",
+    "typst-plugin",
+    "typst-template",
+    "Typst"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ublock-origin-filters",
+    "uBlock Origin Filters"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ubuntu",
+    "kubuntu",
+    "xubuntu",
+    "lubuntu",
+    "edubuntu",
+    "ubuntu1604",
+    "ubuntu1404",
+    "ubuntu1704",
+    "ubuntu1204",
+    "ubuntu-core",
+    "Ubuntu"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "uefi",
+    "UEFI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ui",
+    "user-interface"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ui-design",
+    "user-interface-design",
+    "User interface design"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ukagaka",
+    "nanika",
+    "Ukagaka"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "umbraco",
+    "umbraco-cms",
+    "umbraco-backoffice",
+    "umbraco-v7",
+    "umbraco-v8",
+    "umbraco-v9",
+    "umbraco-v10",
+    "Umbraco"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "undertale",
+    "under-tale",
+    "Undertale"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "unigine",
+    "unigine-engine",
+    "Unigine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "unipi",
+    "unipisa",
+    "universitadipisa",
+    "University of Pisa"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "unist",
+    "Universal Syntax Tree."
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "unit-testing",
+    "unit-tests",
+    "Unit testing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "unity",
+    "unity3d",
+    "unity3d-plugin",
+    "unity-plugin",
+    "unity3d-editor",
+    "unity-editor",
+    "unity-package-manager",
+    "unity-scripts",
+    "unity-script",
+    "unity3d-script",
+    "unity3d-scripts",
+    "unity-development",
+    "unity3d-development",
+    "upm-package",
+    "unity-game-engine",
+    "Unity"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "university-of-texas-arlington",
+    "uta",
+    "ut-arlington",
+    "The University of Texas at Arlington"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "unix",
+    "unix-system",
+    "unix-os",
+    "Unix"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "unreal-engine",
+    "ue4",
+    "unrealengine",
+    "unrealengine4",
+    "unreal-engine-4",
+    "Unreal Engine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "unrealscript",
+    "unreal-script",
+    "UnrealScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "uportal",
+    "uPortal"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "uri-template",
+    "rfc-6570",
+    "uri-templates",
+    "URI template"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "userscript",
+    "userjs",
+    "greasemonkey",
+    "tampermonkey",
+    "violentmonkey",
+    "Userscripts"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "utau",
+    "UTAU"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "utility",
+    "Utility Software"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "uwp",
+    "universal-windows-platform",
+    "Universal Windows Platform"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ux",
+    "user-experience",
+    "ux-design",
+    "user-experience-design",
+    "User experience",
+    "UX"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "v",
+    "v-lang",
+    "vlang",
+    "v-language",
+    "V"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "v8",
+    "V8"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vae",
+    "variational-autoencoder",
+    "VAE"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vagrant",
+    "Vagrant"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vala",
+    "Vala"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "valorant",
+    "valorant-video-game",
+    "valorant-api",
+    "valorant-stats",
+    "valorant-skins",
+    "VALORANT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vanilla-js",
+    "vanilla-javascript",
+    "vanillajs",
+    "Vanilla JavaScript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vapor",
+    "Vapor"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vba",
+    "vba7",
+    "visual-basic-for-applications",
+    "vba-macros",
+    "VBA"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vehicle-simulator",
+    "vehicle-sim",
+    "vehicle-simulator-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vehicular-combat",
+    "vehicular-combat-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vercel",
+    "Vercel"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "verilog",
+    "hdl",
+    "hardware-description-language",
+    "Verilog"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vertx",
+    "vert-x",
+    "Eclipse Vert.x"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vibe-coding",
+    "Vibe coding"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "video",
+    "videos",
+    "Video"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vim",
+    "Vim"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "virtual-reality",
+    "virtual-reality-experiences",
+    "virtual-reality-worlds",
+    "vr",
+    "Virtual reality"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "visionos",
+    "xros",
+    "visionos-app",
+    "visionos-swift",
+    "visionos1",
+    "visionos2",
+    "visionOS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "visual-basic",
+    "visualbasic",
+    "vb",
+    "vbnet",
+    "vb-net",
+    "Visual Basic"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "visual-novel",
+    "Visual novel"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "visual-studio",
+    "vs",
+    "Visual Studio"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "visual-studio-code",
+    "vscode",
+    "Visual Studio Code"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vite",
+    "vitejs",
+    "Vite"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "viur",
+    "viur-framework",
+    "ViUR"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vk",
+    "vk-api",
+    "vkontakte",
+    "vkontakte-api",
+    "VK"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vlc-media-player",
+    "vlc-player",
+    "videolan",
+    "vlc",
+    "VLC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vm-box",
+    "virtualbox",
+    "vm-virtualbox",
+    "Oracle-VM-VirtualBox"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vpn",
+    "virtual-private-network",
+    "Virtual Private Network"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vr-game",
+    "virtual-reality-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vrchat",
+    "VRChat"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vscode-extension",
+    "VS Code Extension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vue",
+    "vuejs",
+    "vuejs2",
+    "vuejs3",
+    "vue2",
+    "vue3",
+    "vuex",
+    "Vue.js"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "vut",
+    "vutbr",
+    "brno-university-of-technology",
+    "Vysoké učení technické v Brně"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wagtail",
+    "wagtail-cms",
+    "Wagtail"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wails",
+    "Wails"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wargame",
+    "war-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "watchos",
+    "watchOS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wayland",
+    "wayland-client",
+    "wayland-compositor",
+    "wayland-protocol",
+    "Wayland"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "web",
+    "www",
+    "worldwideweb",
+    "world-wide-web",
+    "Web"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "web-accessibility",
+    "accessibility",
+    "a11y",
+    "Web Accessibility"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "web-assembly",
+    "webassembly",
+    "wasm",
+    "WebAssembly"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "web-components",
+    "webcomponent",
+    "web-component",
+    "webcomponents",
+    "Web Components"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "web-monetization",
+    "webmonetization",
+    "interledger",
+    "ilp",
+    "Web Monetization"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "web-of-things",
+    "wot",
+    "Web of Things"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "web-scraping",
+    "scraping",
+    "webscraping",
+    "Web Scraping"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "webapp",
+    "web-application",
+    "web-app",
+    "webapps",
+    "webapplication",
+    "Web app"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "webauthn",
+    "WebAuthn"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "webextension",
+    "webextensions",
+    "web-extension",
+    "web-extensions",
+    "browserext",
+    "WebExtension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "webkit",
+    "WebKit"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "webpack",
+    "webpack2",
+    "webpack3",
+    "Webpack"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "webrtc",
+    "WebRTC"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "website",
+    "Website"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "websocket",
+    "websockets",
+    "ws",
+    "WebSocket"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "webview",
+    "WebView"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "webxr",
+    "WebXR"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wechat",
+    "weixin",
+    "WeChat"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "whatsapp",
+    "whatsapp-web",
+    "whatsapp-chat",
+    "whatsapp-bot",
+    "WhatsApp"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "whisper",
+    "Whisper"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "whistleblowing",
+    "whistleblowing-app",
+    "whistleblowing-tool",
+    "whistleblowing-software",
+    "Whistleblowing"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wiiconnect24",
+    "wc24",
+    "WiiConnect24"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wiki",
+    "wikis",
+    "Wiki"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wikidata",
+    "Wikidata"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wikidot",
+    "Wikidot"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wikipedia",
+    "wikimedia-commons",
+    "wiktionary",
+    "wikiquote",
+    "wikibooks",
+    "wikisource",
+    "wikinews",
+    "wikiversity",
+    "wikispecies",
+    "wikivoyage",
+    "wikifunctions",
+    "wikimedia",
+    "wikiproject",
+    "Wikipedia"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "windows",
+    "windows-10",
+    "windows10",
+    "windows-7",
+    "windows-8",
+    "windows-11",
+    "windows11",
+    "Windows"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "windows-subsystem-for-android",
+    "wsa",
+    "Windows Subsystem for Android",
+    "WSA"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "winforms",
+    "windowsforms",
+    "windows-forms",
+    "WinForms"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "winui",
+    "winui2",
+    "winui3",
+    "Windows UI Library",
+    "WinUI"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "woodpeckerci",
+    "woodpecker-ci",
+    "WoodpeckerCI",
+    "Pipelines"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wordplate",
+    "WordPlate"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wordpress",
+    "wordpress-development",
+    "wordpress-site",
+    "WordPress"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "world-models",
+    "World models"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wow",
+    "world-of-warcraft",
+    "wow-retail",
+    "wow-classic",
+    "retail-wow",
+    "classic-wow",
+    "World of Warcraft"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wpf",
+    "windows-presentation-foundation",
+    "WPF"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "wsl",
+    "windows-subsystem-linux",
+    "Windows Subsystem for Linux"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xamarin",
+    "Xamarin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xampp",
+    "xampp-server",
+    "xampp-control-panel",
+    "XAMPP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xcode",
+    "xcode-theme",
+    "xcode-themes",
+    "Xcode"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xk6",
+    "Grafana k6 extension"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xml",
+    "XML"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xmpp",
+    "XMPP"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xonsh",
+    "Xonsh"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xontrib",
+    "Xontrib"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "xsoar",
+    "demisto",
+    "Cortex XSOAR"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "yaml",
+    "yml",
+    "YAML"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "yarn",
+    "yarn2",
+    "yarkpkg",
+    "yarn-package",
+    "yarn-packages",
+    "Yarn"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "yii",
+    "yii2",
+    "yii-framework",
+    "yii2-framework",
+    "yii2-extension",
+    "Yii Framework"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "ynab",
+    "youneedabudget",
+    "You Need a Budget",
+    "YNAB"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "yourls",
+    "yourls-plugin",
+    "yourls-extension",
+    "yourls-client",
+    "yourls-translation",
+    "YOURLS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "youtube",
+    "youtube-video",
+    "youtube-channel",
+    "youtube-search",
+    "YouTube"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "yugioh",
+    "yu-gi-oh",
+    "Yu-Gi-Oh!"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "z-machine",
+    "Z-machine"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zeit",
+    "ZEIT"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zenscript",
+    "zen-script",
+    "Zenscript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zephyr-rtos",
+    "zephyr",
+    "zephyros",
+    "Zephyr RTOS"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zeplin",
+    "zeplin-extension",
+    "zem",
+    "Zeplin"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zeronet",
+    "zeroframe",
+    "zite",
+    "ZeroNet"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zig",
+    "ziglang",
+    "zig-lang",
+    "zig-language",
+    "Zig"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zip",
+    "Zip"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zkp",
+    "zkps",
+    "zkproof",
+    "zero-knowledge-proofs",
+    "Zero-knowledge proof"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zork",
+    "zil",
+    "zork-implementation-language",
+    "zork-ii",
+    "zork-iii",
+    "zork-game"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zscript",
+    "Zscript"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zsh",
+    "zshell",
+    "Zsh"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zustand",
+    "Zustand"
+   ]
+  },
+  {
+   "source": "github/explore",
+   "names": [
+    "zx-spectrum",
+    "spectrum",
+    "speccy",
+    "spectrum-zx",
+    "zxspectrum",
+    "spectrumzx",
+    "sinclair",
+    "sinclair-spectrum",
+    "ZX Spectrum"
+   ]
+  }
+ ]
+}

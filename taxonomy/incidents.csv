@@ -1,0 +1,55 @@
+incident_id,name,period,card_summary,report_ids,status
+I01,StarScout measurement of fake-star campaigns,2019-2024,"Large-scale measurement: ~6M suspected fake stars in 18,617 repos from ~301k accounts; campaigns peak in 2024; many boosted repos are short-lived phishing/malware or AI/blockchain projects; GitHub deleted most flagged repos.",R38;R39;R54;R32,active
+I02,Star black market (Wired),2023,Journalistic investigation of vendors selling GitHub stars; buyers seek popularity for jobs and funding.,R10,active
+I03,Promotion-as-a-Service market (ACSAC),2020,"Promoters perform paid star and fork operations on specified repositories and forge historical commits to boost account reputation; 1,023 promotion accounts from the market, 63,872 detected in GH Archive 2015-2019.",R5,active
+I04,Dagster fake-star investigation,2023,"Engineer bought stars from grey-market sites and built a detector; cheap stars come from fresh accounts, expensive ones from aged accounts.",R12,active
+I05,Fake stars and venture funding,2026,"Investigations link fast star growth to VC screening (e.g., ROSS Index) and report a top-ranked startup with ~47% suspected fake stars; Chinese coverage reports per-star prices.",R67;R69,active
+I06,QuipNetwork airdrop-for-stars,2026-02,Candidate report alleged incentivized starring for an airdrop; full-text verification did not corroborate the claim.,,dropped (report R95 excluded)
+I07,Checkmarx GitHub search manipulation campaign,2024-04,"Malicious repos with popular names and topics; GitHub Actions commit to a ""log"" file at high frequency to rank under ""recently updated""; sockpuppet accounts add stars; payload hidden in Visual Studio project files.",R20;R21;R23;R22,active
+I08,Stargazers Ghost Network,2024-07,"More than 3,000 Ghost accounts star, fork and watch phishing repositories (cracked software) so that malicious links look legitimate; distribution-as-a-service; GitHub removed ~1,559 repos.",R31,active
+I09,Repo confusion campaign (Apiiro),2023-2024,"Popular repos cloned, injected with malware loaders, re-uploaded under identical names; >100k repos; automated forking partly caught by GitHub.",R16;R14;R17;R15;R18,active
+I10,35k cloned repos with malicious commits,2022-08,"Clones/forks of legitimate projects carrying a malicious URL and backdoor; the 35,000 figure is code-search results (over 13,000 from one repo), not repositories.",R9,active
+I11,Banana Squad trojanized repos,2023-2025,67 repos impersonating benign hacking tools with the same names; each account hosts one repo; payload hidden via long whitespace.,R53,active
+I12,BoryptGrab SEO repositories,2026-03,"Over 100 repos (Trend Micro) and 292 brand-impersonation repos (Arctic Wolf) pose as free software, with SEO-keyword READMEs and hidden download links; topics and stars not reported.",R79;R81,out of coding scope
+I13,Mods and cracks repositories (Redox stealer),2025,"A guide tells operators to tag repos with combinations of popular game/software names and crack/free/download; 1,115 repos built this way; re-upload with new tags if topics are banned.",R45;R46,active
+I14,ischhfd83 backdoored repositories,2025-06,"141 repos (133 backdoored) traced to one actor; a GitHub Actions workflow commits a timestamp file every minute; one repo had almost 60,000 commits.",R51;R52,active
+I15,GitHub Actions typosquatting PoC,2024-09,"Researchers registered typo organizations (e.g., actons, circelci) and found workflows referencing misspelled actions.",R35,active
+I16,Actions Marketplace longitudinal study,2025,Academic measurement of the Actions marketplace including typosquatting of popular actions.,R40,active
+I17,Typosquatted Go module repos (hypert/layout),2025-02/03,GitHub-hosted Go modules impersonating popular libraries deliver loaders.,R47,active
+I18,Typosquatted Go modules with disk wiper,2025-04/05,Go modules masquerading as popular libraries fetch a destructive payload.,,"dropped (report R91 excluded, I3)"
+I19,FakeGit campaign,2026,"~7,600 repos imitate named tools (e.g., Gmail, WhatsApp, Docker, Jenkins), copy descriptions, use real developer account names and fabricate stars and forks; >800 AI-themed.",R74,active
+I20,OpenClaw lure factory (Netskope),2026,"Fake openclaw-docker repo boosted by throwaway accounts adding stars and forks, with topic tags to reach searches.",R65,active
+I21,Fake OpenClaw repo surfaced by AI search,2026-03,"Lookalike openclaw-installer org and repo (live 2026-02-02..10) hosted malware in releases and was the top suggestion of Bing AI search for ""OpenClaw Windows"".",R60;R62;R61,active
+I22,Fake DeepSeek repositories,2026-04/05,Repos impersonating DeepSeek TUI/V4 appear shortly after launches and push malware; real org differs.,,dropped (report R96 excluded)
+I23,"Fake ""Security Alert"" issues (OAuth phishing)",2025-03,"Fake security-alert issues opened in nearly 12,000 repos link to a malicious OAuth app; issues trigger notification e-mails.",R49;R48,active
+I24,Gitloker notification phishing,2024-02..06,Spam comments tag developers in random repos so GitHub emails fake job offers / alerts from notifications@github.com; OAuth app then wipes repos.,R25;R30,active
+I25,"""GitHub Scanner"" fake vulnerability issues",2024-09,Issues claiming a security vulnerability lead to a fake GitHub site that tricks users into running PowerShell.,R36;R37,active
+I26,Lumma Stealer fake-fix comments,2024-08,"~29k comments over three days offer ""fixes"" with links to password-protected archives containing Lumma Stealer.",R34;R33,active
+I28,Comment attachments under Microsoft repo URLs,2024-04,"Files attached to unsaved comments get URLs under reputable repos (Microsoft vcpkg, STL); used to host malware with trustworthy-looking links.",R77,out of coding scope
+I29,Y Combinator impersonation via notifications,2025,Mass notifications impersonating Y Combinator (W2026 program) lead to crypto drainers.,R55,active
+I30,OpenClaw airdrop mention phishing,2026-03,Fake accounts open threads and tag developers promising token airdrops; wallet-drainer site.,R64,active
+I31,Crypto-targeted spam campaigns (Hensel),2024-01..03,Two spam campaigns observed; users targeted algorithmically by crypto-related interests.,R19,active
+I32,Issue spam dataset and ML filter,2025,Academic spam classifier for GitHub issues (dataset of spam issues).,R41,active
+I33,Hacktoberfest PR spam,2020-10,Event rewards (T-shirts) drove floods of trivial PRs; organizers changed rules to opt-in and maintainer-approved PRs.,R3;R4,active
+I34,Airdrop farming on GitHub (Scroll),2024-02,"After Starknet/Celestia rewarded contributors, farmers flooded token-less projects with low-quality PRs/comments (600+ overnight at Scroll).",R13,active
+I35,AI-generated PR/issue flood,2025-2026,Maintainers overwhelmed by low-quality AI-generated PRs and issues; GitHub adds PR restriction controls; some projects close external PRs.,R58;R50;R73,active
+I36,Spam PRs spoofing contributor authorship (Archestra),2026,Spam accounts set commit authorship to an existing contributor to pass the prior-contributor interaction limit.,R72,active
+I37,Alleged resume-padding PR (vLLM),2026-05,Community comment accuses a merged PR of fixing a non-existent problem and tagging many maintainers to pad a resume (unverified).,R70,active
+I38,Reputation farming on closed issues/PRs (OpenSSF),2024-06,Non-member accounts approve or comment on long-closed issues and merged PRs to pad their GitHub reputation; OpenSSF Siren advisory.,R28;R29;R26;R27,active
+I39,AI agent reputation farming,2026,An AI agent account opened 103 PRs across 95 repositories within weeks of creation; described by the source as reputation farming; no late comments.,R59,active
+I40,Spoofed commit metadata (Checkmarx),2022,Commit author name/email and timestamps can be forged to attribute commits to reputable developers and fill activity graphs; spoofed users not notified.,R8;R6;R7,active
+I41,README badges misrepresent status,2018,"README badges are hotlinked third-party images whose providers can swap them for ads or tracking (e.g., pypip.in, CircleCI ad badges).",,"dropped (report R82 excluded, E1)"
+I42,Fake GitHub profiles (Checkmarx),2023,"Attackers fake profile signals (contributions, stats, affiliations) to appear trustworthy.",R11,active
+I43,Contribution-graph faking tools,2025,Tools backdate commits to fill the contribution graph; graph used as a hiring signal.,R56,active
+I44,GitHub follow botnet,2026,Coordinated accounts follow large numbers of users; follow-back inflates follower counts.,R71,active
+I45,Follower farming PoC,2013,"Author registered bot accounts (fake names, disposable e-mails, Tor) that followed one target account, gaining ~5,000 followers in under 24 hours.",R1,active
+I46,Reputation-as-a-service sellers,2026,"Sellers offer stars, followers and achievement-loaded profiles for money.",R66,active
+I47,DPRK IT worker GitHub personas,2025,"Fake developer personas reuse portfolios, commit metadata and avatars across synthetic identities to win remote jobs.",R78;R80,out of coding scope
+I48,Jade Sleet social engineering via GitHub personas,2023-07,Personas posing as developers/recruiters invite targets to collaborate on repos with malicious npm dependencies.,R75;R76,out of coding scope
+I49,Fake repos with hourly README updates (rushter),2026-01..03,"Fake repos mimic legitimate projects, ship only malicious binaries, and update the README every hour to rank higher in GitHub search; >100 found.",R63,active
+I50,Imposter commit impersonating Guillermo Rauch,2026-01,Commit in actions/checkout network impersonates Vercel CEO; commit metadata is trivially spoofable.,R57,active
+I51,Linus Torvalds as contributor PoC,2015-11,Commits authored with Linus Torvalds e-mail make him appear as a contributor of a random repository.,R2,active
+I52,Spoofed maintainer identity fools AI reviewer,2026-04,Fake Git author name/e-mail made a commit appear from a trusted maintainer; an AI code reviewer approved it.,R68,active
+I53,Rewriting commit dates to keep a streak,2024-04,Developer rewrote commit dates to keep a daily GitHub contribution streak.,R24,active
+I54,Attribution manipulation attacks (NDSS 2025),2025,"Contributor Spoofing, Reputation Hijacking (adding popular contributors to malicious repos), and Contribution Hijacking (claiming unattributed commits).",R42,active
+I55,GitVenom fake projects (Kaspersky),2023-2025,">200 fake-project repos (Telegram bots, Valorant hacks, Bitcoin tools) with AI-written READMEs; timestamp files updated every few minutes to fake activity; tags added.",R43;R44,active

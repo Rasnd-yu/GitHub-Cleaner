@@ -1,0 +1,9 @@
+concept,category,open_codes,n_reports,n_incidents,incidents
+FS,Discovery Manipulation,OC01 stars bought or sold (10); OC02 stars from fake or low-activity accounts (17); OC03 stars exchanged or rewarded (3),18,11,I01 I02 I03 I04 I05 I07 I08 I14 I19 I20 I46
+AU,Discovery Manipulation,OC04 frequent trivial automated commits or updates (9),9,4,I07 I14 I49 I55
+KS,Discovery Manipulation,OC05 popular or unrelated keywords as topics (4),4,2,I07 I13
+TS,Discovery Manipulation,OC06 names identical or similar to popular projects (14); OC07 copies of legitimate projects carrying malicious code (8),16,10,I09 I10 I11 I15 I16 I17 I19 I20 I21 I49
+IS,Collaboration Abuse,OC08 phishing or malware content in issues (14); OC09 spam or malicious comments (6); OC10 mentions that trigger notification e-mails (9); OC11 low-quality or spam pull requests (6),22,14,I21 I23 I24 I25 I26 I29 I30 I31 I32 I33 I34 I35 I36 I46
+RF,Collaboration Abuse,OC12 late interactions on closed or merged items (4); OC26 contributions or endorsements made to build reputation (3),7,4,I37 I38 I39 I46
+SC,Credential Forgery,OC13 forged commit authorship (9),9,7,I36 I40 I42 I50 I51 I52 I54
+FK,Credential Forgery,OC14 backdated commits or fabricated contribution graph (8); OC15 fake or farmed followers (5); OC16 farmed achievements or badges (2); OC17 inflated or borrowed profile signals (4); OC18 fake organization affiliation (1),13,11,I03 I04 I08 I40 I42 I43 I44 I45 I46 I53 I54

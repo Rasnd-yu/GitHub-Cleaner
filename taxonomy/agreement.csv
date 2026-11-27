@@ -1,0 +1,12 @@
+unit,n,observed_agreement,kappa_or_alpha
+segment cells (K/M/D),243,0.914,0.844
+segment cells (kept vs not kept),243,0.947,0.893
+"incidents, FS",46,0.978,0.938
+"incidents, AU",46,0.978,0.877
+"incidents, KS",46,1.000,1.000
+"incidents, TS",46,1.000,1.000
+"incidents, IS",46,0.935,0.849
+"incidents, RF",46,1.000,1.000
+"incidents, SC",46,0.978,0.911
+"incidents, FK",46,0.957,0.873
+"incidents, label sets (Krippendorff alpha, MASI)",46,0.848,0.860
