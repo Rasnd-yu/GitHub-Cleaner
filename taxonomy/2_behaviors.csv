@@ -1,0 +1,9 @@
+behavior,category,labels,n_descriptions,n_reports
+FS,Discovery Manipulation,L01 stars bought or sold (11); L02 stars from fake or low-activity accounts (20); L03 stars exchanged or rewarded (3),34,18
+AU,Discovery Manipulation,L04 frequent trivial automated commits or updates (11),11,9
+KS,Discovery Manipulation,L05 popular or unrelated keywords as topics (3),3,3
+TS,Discovery Manipulation,L06 names identical or similar to popular projects (15); L07 copies of legitimate projects carrying malicious code (8),23,16
+IS,Collaboration Abuse,"L08 spam, phishing or malware content in issues (10); L09 spam or malicious comments (8); L10 notification e-mails triggered by issues, comments or mentions (10); L11 low-quality or spam pull requests (6)",33,22
+RF,Collaboration Abuse,L12 late interactions on closed or merged items (4); L13 contributions or endorsements made to build reputation (2),6,6
+SC,Credential Forgery,L14 forged commit authorship (9),9,9
+FK,Credential Forgery,L15 backdated commits or fabricated contribution graph (8); L16 fake or farmed followers (5); L17 farmed achievements or badges (2); L18 inflated or borrowed profile signals (4); L19 fake organization affiliation (1),20,14

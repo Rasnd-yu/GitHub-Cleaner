@@ -1,0 +1,220 @@
+description_id,report_id,coder1_open_label,coder2_open_label
+D001,R1,scripted account creation to follow user,mass-registered accounts following one profile
+D002,R2,forging commit email to spoof author,spoofed commit authorship via forged email
+D003,R3,low-quality Hacktoberfest spam PRs,Hacktoberfest README garbage PR spam
+D004,R3,organizer or platform anti-spam controls,anti-spam moderation controls and limits
+D005,R4,low-quality Hacktoberfest spam PRs,Hacktoberfest README garbage PR spam
+D006,R4,organizer or platform anti-spam controls,anti-spam moderation controls and limits
+D007,R5,paid star and fork promotion pricing,commercial star-and-fork pricing and revenue
+D008,R5,promoter accounts performing bulk stars and forks,bulk starring and forking by promoter accounts
+D009,R5,mutual star-exchange website,reciprocal star-exchange site
+D010,R5,backdated fake commits filling activity graph,forged historical commits altering activity graph
+D011,R5,exploiting GitHub domain rank for link SEO,blackhat SEO riding GitHub web ranking
+D012,R5,compromised accounts repurposed for promotion,suspected hijacked developer accounts in promotion pool
+D013,R6,forging commit email to spoof author,spoofed commit authorship via forged email
+D014,R6,backdated fake commits filling activity graph,forged historical commits altering activity graph
+D015,R7,forging commit email to spoof author,spoofed commit authorship via forged email
+D016,R7,private-repo fake commits hiding inside activity graph,unverifiable fake commits masked via private repos
+D017,R8,forging commit email to spoof author,spoofed commit authorship via forged email
+D018,R8,backdated fake commits filling activity graph,forged historical commits altering activity graph
+D019,R9,cloned repos embedded with exfiltration backdoor,malicious clones hiding env-stealer and backdoor
+D020,R9,GitHub removing reported malicious repos,platform takedown of reported repositories
+D021,R10,buying stars with crypto from online store,test purchase of 50 stars via BuyGithub.com
+D022,R10,GitHub removing purchased fake stars,post-purchase star removal by GitHub
+D023,R10,GitHub comment acknowledging ongoing fake-star removal,GitHub Security statement on removing fake starrers
+D024,R11,forging commit email to spoof author,spoofed commit authorship via forged email
+D025,R11,backdated fake commits filling activity graph,forged historical commits altering activity graph
+D026,R11,automating GitHub API to unlock badges quickly,API scripts rapidly farming profile achievement badges
+D027,R11,unverified statistics written in profile README,self-reported unverified stats in profile README
+D028,R11,misleading verified-domain badge implying employment,organization verification symbol misrepresented as affiliation
+D029,R12,commercial fake-star pricing,paid fake-star packages and pricing
+D030,R12,disposable accounts starring repos,disposable throwaway stargazer accounts
+D031,R12,secondary following and forking by star-farm profiles,coordinated fake profiles following same target users
+D032,R13,airdrop-farming issues submitted to Scroll repo,maintainer request discouraging airdrop-farming issues
+D033,R13,"weekend flood of 1,000+ airdrop-farming comments",mass airdrop-farmer comment spam on Scroll repo
+D034,R14,copycat repos using identical project names,identically named clone repositories
+D035,R14,cloned legitimate repos injected with malware,trojanized clones of legitimate projects
+D036,R14,GitHub removing reported malicious repos,platform takedown of reported repositories
+D037,R14,"over 100,000 infected repos harming developers","large-scale malware impact across 100,000+ repos"
+D038,R15,copycat repos using identical project names,identically named clone repositories
+D039,R15,cloned legitimate repos injected with malware,trojanized clones of legitimate projects
+D040,R16,cloned legitimate repos injected with malware,trojanized clones of legitimate projects
+D041,R17,copycat repos tricking rushed developers into forking,look-alike copycat repositories trapping hurried developers
+D042,R17,cloned legitimate repos injected with malware,trojanized clones of legitimate projects
+D043,R18,malicious repository impersonation campaign,brief article summary of GitHub impersonation news
+D044,R19,coordinated crypto-promo comments in unrelated threads,off-topic cryptocurrency promo comments on issues/PRs
+D045,R19,mentions triggering GitHub alert emails,user @-mentions triggering official alerts
+D046,R20,stargazer accounts registered on identical date,synchronized same-day stargazer account creation
+D047,R20,GitHub Actions pushing trivial log commits,high-frequency automated log commits
+D048,R20,popular names and topics boosting search,popular topic keywords boosting malicious repos
+D049,R20,malware URL updated to serve encrypted 7z binary,remote encrypted archive payload swapped in campaign
+D050,R21,modest fake star counts added to avoid suspicion,contrast noting modest star counts vs earlier campaigns
+D051,R21,GitHub Actions pushing trivial log commits,high-frequency automated log commits
+D052,R21,popular names and topics boosting search,popular topic keywords boosting malicious repos
+D053,R21,malware hidden in Visual Studio project files,malicious Visual Studio build-event payload
+D054,R21,citing prior Checkmarx fake-star research,prior-work citation of 2023 star market
+D055,R22,fake accounts starring malicious repos,fake accounts starring malicious repositories
+D056,R22,GitHub Actions pushing trivial log commits,high-frequency automated log commits
+D057,R22,malware hidden in Visual Studio project files,malicious Visual Studio build-event payload
+D058,R22,repos named after popular topics and projects,headline summary of topic-themed malware repo names
+D059,R23,fake accounts starring malicious repos,fake accounts starring malicious repositories
+D060,R23,GitHub Actions pushing trivial log commits,high-frequency automated log commits
+D061,R24,backdating commit to fix contribution streak gap,altering past commit date to fill graph gap
+D062,R25,victims' accounts disabled after comment spam abuse,hijacked accounts abused to push comment spam
+D063,R25,mentions triggering GitHub alert emails,user @-mentions triggering official alerts
+D064,R25,rogue OAuth app phishing to hijack repos,malicious OAuth consent phishing for takeover
+D065,R25,GitHub community manager response to phishing alerts,platform acknowledgment of unsolicited phishing alerts
+D066,R26,approving or commenting on closed PRs/issues,late approvals and comments on closed items
+D067,R27,approving or commenting on closed PRs/issues,late approvals and comments on closed items
+D068,R27,passing mention of commit-graph faking tools,background aside on commit-graph faking tools
+D069,R28,approving or commenting on closed PRs/issues,late approvals and comments on closed items
+D070,R28,prior 2024 tea.xyz and Express.js spam PR campaigns,historical recap of March tea.xyz and Express.js PR waves
+D071,R29,approving or commenting on closed PRs/issues,late approvals and comments on closed items
+D072,R29,passing mention of commit-graph faking tools,introductory mention of contribution-history nuisances
+D073,R30,mentions triggering GitHub alert emails,user @-mentions triggering official alerts
+D074,R30,compromised GitHub accounts leveraged in attack,hijacked GitHub accounts abused in campaign
+D075,R31,commercial fake-star pricing,paid fake-star packages and pricing
+D076,R31,fake accounts starring malicious repos,fake accounts starring malicious repositories
+D077,R31,broad dark-web vendor menu listing GitHub actions,dark-web vendor explicitly selling GitHub follows
+D078,R31,compromised GitHub accounts leveraged in attack,hijacked GitHub accounts abused in campaign
+D079,R31,GitHub removing reported malicious repos,platform takedown of reported repositories
+D080,R31,network distributing malware links across GitHub,multi-account infrastructure delivering malware payloads
+D081,R32,commercial fake-star pricing,paid fake-star packages and pricing
+D082,R32,disposable accounts starring repos,disposable throwaway stargazer accounts
+D083,R32,GitHub removing reported malicious repos,platform takedown of reported repositories
+D084,R33,bots posting MediaFire malware links in issues,hijacked issue threads spammed with MediaFire links
+D085,R33,spam comments reaching subscribers' email inboxes,issue comment spam forwarded to subscriber emails
+D086,R33,malicious executable downloads spread via issue bots,executable malware payloads distributed through comment links
+D087,R34,fake fix comments hiding malware on teloxide repo,malicious 'fix' comments targeting teloxide contributors
+D088,R34,compromised GitHub accounts leveraged in attack,hijacked GitHub accounts abused in campaign
+D089,R34,Lumma Stealer delivered via fake issue fix comments,Lumma Stealer infostealer payload spread in comments
+D090,R35,registering typo-squatted GitHub Action org names,PoC typo organizations mimicking popular Action publishers
+D091,R36,fake security-alert phishing issues,fraudulent security-alert GitHub Issues
+D092,R36,fake alert issue circulated via GitHub emails,official GitHub email alerts sent to subscribers
+D093,R36,counterfeit scanner domain installing Windows malware,Windows malware hosted on fake GitHub Scanner site
+D094,R37,fake security-alert phishing issues,fraudulent security-alert GitHub Issues
+D095,R37,fake alert issue circulated via GitHub emails,official GitHub email alerts sent to subscribers
+D096,R38,online vendors selling GitHub stars,open-web commercial star vendors
+D097,R38,single-star accounts detected via WatchEvent footprint,minimal-activity one-repo stargazer heuristic in StarScout
+D098,R38,accounts operating hundreds of SEO-spam repositories,SEO-spamming accounts stuffing search keywords across repos
+D099,R38,GitHub removing reported malicious repos,platform takedown of reported repositories
+D100,R38,background note on resume-fraud motive for fake stars,cited hiring motivation behind profile star faking
+D101,R38,star exchange sites and reward-based star faking,introductory literature review of star-faking methods
+D102,R39,low-activity and synchronized stargazers,coordinated short-window starring by low-activity accounts
+D103,R39,GitHub removing reported malicious repos,platform takedown of reported repositories
+D104,R40,25 active GitHub Actions under typo-based accounts,live GitHub Actions published by typo-squatted accounts
+D105,R41,spammers posting unwanted or irrelevant GitHub issues,unwanted spam and irrelevant posts in GitHub Issues
+D106,R42,forging commit email to impersonate dependabot,spoofed commit attributed to dependabot via email
+D107,R42,claiming unlinked commit emails onto attacker profile,hijacking commit authorship via unclaimed email addresses
+D108,R42,compromised accounts cited as supply-chain threat,compromised accounts highlighted in supply-chain context
+D109,R42,"background reference to SolarWinds, PyPI, and XZ attacks",cited external supply-chain incidents as motivation
+D110,R42,citing prior GitHub malicious-clone campaign,prior-work citation of earlier clone campaign
+D111,R43,automated timestamp commits faking activity,automated timestamp commits faking maintenance
+D112,R43,AI-generated README and setup docs,AI-written README and project documentation
+D113,R43,infostealer and RAT malware payloads,infostealer and backdoor malware payloads
+D114,R44,automated timestamp commits faking activity,automated timestamp commits faking maintenance
+D115,R44,AI-generated README and setup docs,AI-written README and project documentation
+D116,R44,infostealer and RAT malware payloads,infostealer and backdoor malware payloads
+D117,R45,recombining piracy keywords to fill repository topics,stuffing repo topics with crack/cheat terms
+D118,R45,LLM-tweaked keyword README templates for search,rephrasing SEO lure READMEs with ChatGPT
+D119,R45,infostealer and RAT malware payloads,infostealer and backdoor malware payloads
+D120,R46,tagging repos with search-optimized crack topics,stuffing repo topics with crack/cheat terms
+D121,R46,AI-generated README and setup docs,AI-written README and project documentation
+D122,R46,reported malicious repo spreadsheet still awaiting takedown,delayed bulk takedowns for reported malicious repos
+D123,R46,password-protected RARs and Anonfiles dodging scans,obfuscated RAR archives and external links hiding malware
+D124,R47,malicious Go modules impersonating areknoster/hypert,impersonated Go module repos mimicking hypert library
+D125,R47,typosquatted hypert clones hiding remote code execution,cloned hypert packages embedding concealed RCE code
+D126,R47,Go campaign installing Linux and macOS loader malware,hidden loader malware targeting Linux and macOS
+D127,R48,fake security-alert phishing issues,fraudulent security-alert GitHub Issues
+D128,R48,rogue OAuth app phishing to hijack repos,malicious OAuth consent phishing for takeover
+D129,R49,fake security-alert phishing issues,fraudulent security-alert GitHub Issues
+D130,R49,fake alert issue circulated via GitHub emails,official GitHub email alerts sent to subscribers
+D131,R49,rogue OAuth app phishing to hijack repos,malicious OAuth consent phishing for takeover
+D132,R50,low-effort AI-hallucinated issues burning out maintainers,wave of low-effort AI-hallucinated GitHub issues
+D133,R50,maintainers requesting block on Copilot AI submissions,maintainer pushback against Copilot-generated submissions
+D134,R50,curl introducing AI-disclosure policy after fake report,project AI-disclosure policy following fake vuln report
+D135,R51,GitHub Actions workflow automating commits,GitHub Actions workflow automating commits
+D136,R51,researchers reporting active backdoored repos to GitHub,abuse disclosure of backdoored repos and 7z host
+D137,R51,133 of 141 repos containing PreBuild backdoors,PreBuild backdoor payloads found in 133 of 141 repos
+D138,R51,citing prior GitHub malicious-clone campaign,prior-work citation of earlier clone campaign
+D139,R51,citing prior GitHub malicious-clone campaign,prior-work citation of earlier clone campaign
+D140,R51,citing prior Checkmarx fake-star research,prior-work citation of 2023 star market
+D141,R51,low 2.78 average stars contrasting with star campaigns,script flagging 25% of campaign repos for fake stars
+D142,R52,GitHub Actions workflow automating commits,GitHub Actions workflow automating commits
+D143,R52,infostealer and RAT malware payloads,infostealer and backdoor malware payloads
+D144,R53,copycat repos using identical project names,identically named clone repositories
+D145,R53,60+ trojanized look-alike Python tool repos (Banana Squad),Banana Squad campaign deploying 60+ trojanized clones
+D146,R54,online vendors selling GitHub stars,open-web commercial star vendors
+D147,R54,low-activity and synchronized stargazers,default-avatar lone accounts and synchronized star rings
+D148,R54,mutual star-exchange website,reciprocal star-exchange site
+D149,R54,general framing remark on buying online fake stars,broad opening analogy on buying unearned online signals
+D150,R55,opening multi-repo issues tagging targeted developers,fraudulent issues opened across repos to tag targets
+D151,R55,issue mentions sending official GitHub emails to inboxes,explaining GitHub automatic mention-notification routing
+D152,R56,auto-generating daily commits for profile graph,automated backdated commits generating 1-year graph
+D153,R56,auto-generating daily commits for profile graph,134 repositories pushing automated autopilot commits 24/7
+D154,R57,imposter commit spoofing Vercel CEO via cross-fork sharing,forged Guillermo Rauch commit surfaced in actions/checkout
+D155,R57,sidebar reference to prior maintainer-spoofing fork attack,spoofing maintainer identities via git config in forks
+D156,R58,waves of low-quality AI slop PRs,repetitive low-quality AI PR slop
+D157,R58,Voiceflow lead noting 9 of 10 AI PRs fail quality bar,maintainer estimate that 90% of AI PRs miss standards
+D158,R59,deliberate non-malicious PRs farming trust and provenance,reputation farming via deliberate reviewed OSS contributions
+D159,R59,self-described autonomous AI coding agent persona,autonomous AI agent identity claimed in account bio
+D160,R60,fake repos impersonating OpenClaw installer,impersonated OpenClaw installer repository
+D161,R60,spam promotional issue on official OpenClaw repo,self-promotional spam issue on official OpenClaw
+D162,R60,copied moltworker repo bundling malicious release exe,unmodified moltworker decoy with Releases malware
+D163,R61,fake repos impersonating OpenClaw installer,impersonated OpenClaw installer repository
+D164,R61,spam promotional issue on official OpenClaw repo,self-promotional spam issue on official OpenClaw
+D165,R61,malicious OpenClaw_x64.exe archive hidden in Releases,unmodified moltworker decoy with Releases malware
+D166,R62,fake repos impersonating OpenClaw installer,impersonated OpenClaw installer repository
+D167,R62,Bing-discovered fake installer compromising Windows hosts,system compromise warning for downloaded fake installers
+D168,R63,hourly README edits gaming GitHub search ranking,automated hourly README updates chasing search rank
+D169,R63,impostor repo mimicking real project with malicious builds,look-alike repository serving trojanized Windows binaries
+D170,R63,100+ LLM-generated repos farming search engine traffic,LLM-generated lure repositories capturing search traffic
+D171,R63,AI-generated README and setup docs,AI-written README and project documentation
+D172,R64,"scam GitHub issues promising $5,000 CLAW token prize","phishing issues advertising fake $5,000 token allocation"
+D173,R64,mentions triggering GitHub alert emails,user @-mentions triggering official alerts
+D174,R65,disposable accounts starring repos,disposable throwaway stargazer accounts
+D175,R65,impersonating legitimate OpenClaw Docker deployment tool,fake Docker deployment repo mimicking upstream AI tool
+D176,R65,trojanized repo delivering custom evasive LuaJIT malware,trojanized GitHub repository shipping custom LuaJIT trojan
+D177,R65,AI-generated systematic lure directory naming across repos,systematically named lure directories suggesting AI generation
+D178,R65,two-stage LuaJIT runtime and encrypted script evading sandboxes,sandbox-evading two-component LuaJIT malware payload
+D179,R66,star-selling services operating openly on Fiverr and Telegram,open-web commercial star vendors
+D180,R66,"July 2024 peak with 3,216 repos and 30,779 star bots","peak wave of 30,779 bot accounts starring 3,216 repos"
+D181,R66,LLM-generated fake issue comments mimicking developer talk,fake LLM-written issue comments faking developer feedback
+D182,R66,broad commentary on bot rings leaving generic PR praise,bot rings posting fake PR endorsements for hiring scrapers
+D183,R66,bots pushing daily trivial commits via commit scripts,private-repo commit scripting filling contribution graph
+D184,R66,clusters of 2-3 month old profiles following only each other,synchronized 2-3 month old accounts in closed follow rings
+D185,R66,paid achievement farming advertising pick-your-own trophies,commercial badge-farming services selling GitHub trophies
+D186,R66,aged star-farm profiles padded with fake commits and bios,"aged farm profiles dressed with fake history, bios, and photos"
+D187,R66,Lazarus fake recruiters on LinkedIn and Reddit (graphalgo),fake LinkedIn/Reddit recruiter personas in graphalgo
+D188,R66,Shai-Hulud campaign hijacking maintainer accounts,maintainer account hijacking in Shai-Hulud worm attack
+D189,R66,LLMs used to synthesize realistic developer legitimacy,LLM models generating realistic veneer of developer activity
+D190,R66,GitHub removing reported malicious repos,platform takedown of reported repositories
+D191,R66,CMU finding that most fake-star repos distribute malware,malware payloads dominating fake-starred repositories
+D192,R66,cited workflow-trigger exploit opening 475 PRs in 26 hours,prt-scan wave of 475 malicious PRs in 26 hours
+D193,R67,online vendors selling GitHub stars,open-web commercial star vendors
+D194,R67,"aged 1,000-day empty ghost accounts starring startup repos",aged ghost accounts starring repositories
+D195,R67,Fiverr star gigs and credit-based star exchange sites,Fiverr promotion gigs and mutual star-exchange platforms
+D196,R67,fabricated X/Twitter reviewer personas fueling hype,fake reviewer personas on X/Twitter boosting startup hype
+D197,R67,GitHub statement confirming account disabling under AUP,terse GitHub enforcement confirmation under AUP
+D198,R67,pre-built 5-year profiles with badges sold on Telegram,"market aside on $5,000 Telegram resale of aged accounts"
+D199,R67,passing mention of commit-graph faking tools,background aside on commit-graph faking tools
+D200,R68,spoofed maintainer commit tricking Claude code reviewer,forged maintainer Git identity bypassing AI code review
+D201,R68,AI review model over-trusting claimed author identity,LLM reviewer relying on author identity over code safety
+D202,R69,commercial fake-star pricing,paid fake-star packages and pricing
+D203,R69,low-tier blank bots vs high-tier aged accounts pacing stars,aged ghost accounts starring repositories
+D204,R69,passing mention of commit-graph faking tools,background aside on commit-graph faking tools
+D205,R70,bogus coached PR wasting maintainer effort and tagging devs,coached PR submitted to pad a student's resume
+D206,R71,"8 botnet members simultaneously following 29,682 accounts","coordinated 8-account cluster following 29,682 targets"
+D207,R71,untested follow-up hypothesis on coordinated starring,speculative next-step note on potential repo starring
+D208,R72,waves of low-quality AI slop PRs,repetitive low-quality AI PR slop
+D209,R72,spoofing prior contributor commit email to bypass PR limit,forged commit author metadata evading contributor-only gate
+D210,R72,bot and coding-agent loop opening PRs across dozens of accounts,automated coding-agent pipeline scaling PR generation
+D211,R72,organizer or platform anti-spam controls,anti-spam moderation controls and limits
+D212,R72,Support MCP Apps issue thread acting as spam magnet,legitimate feature-request thread drawing spam PRs
+D213,R73,waves of low-quality AI slop PRs,repetitive low-quality AI PR slop
+D214,R73,AI accelerating repetitive near-identical PRs on Homebrew,AI accelerating duplicate PR review load on Homebrew
+D215,R73,organizer or platform anti-spam controls,anti-spam moderation controls and limits
+D216,R74,fabricated star and fork counts on fake tool repositories,faked star counts padding counterfeit enterprise-tool repos
+D217,R74,800+ repos posing as AI skills or MCP servers in catalogs,imposter AI-skill and MCP-server repos listed in registries
+D218,R74,AI agents parsing malicious READMEs and recommending repos,autonomous agents misled by deceptive README instructions
+D219,R74,README links to disguised Lua ZIP payloads running SmartLoader,disguised Lua installer ZIPs triggering SmartLoader malware

@@ -10,7 +10,7 @@ Beyond traditional code-level vulnerabilities, these platforms face covert socio
 exploit legitimate discovery, collaboration, and reputation mechanisms to distort platform metrics, disrupt development
 workflows, and deceive developers.
 
-Through a multivocal literature review and systematic coding of **74 abuse reports (46 incidents)**, we distill a
+Through a multivocal literature review and systematic coding of **74 abuse reports**, we distill a
 taxonomy of **8 representative abuse behaviors across 3 categories** — *Discovery Manipulation* (Fake Stars, Automatic
 Updates, Keyword Stuffing, Typo Squatting), *Collaboration Abuse* (Issue Spam, Reputation Farming), and *Credential
 Forgery* (Spoofed Contributor, Fake Stats) — and implement **SPREAD**, a symptom-driven detection framework deployed
@@ -58,7 +58,7 @@ data/                  schema.sql and load.py; scan_12k.jsonl (scanned repositor
 results/benchmark/     detection results and metrics on the benchmark (RQ1)
 results/scan_12k/      detection results and role attribution on the 12,000 repositories (RQ2-RQ4)
 analysis/              scripts that produce the figures, tables and numbers of RQ1-RQ4 (inputs in analysis/data/)
-taxonomy/              search log, reports, incidents, open codes, coding decisions, agreement and saturation (Sec. III)
+taxonomy/              report collection and three-step coding materials: open coding, card sorting, adjudication, and cumulative coverage (Sec. III)
 ```
 
 ## Setup
@@ -140,10 +140,26 @@ Run from the repository root, e.g. `python analysis/RQ2_repos.py`; outputs go to
 
 ## Taxonomy materials
 
-[taxonomy/examples.md](taxonomy/examples.md) (illustrated real-world examples for all eight behaviors), `search_log.csv` (searches),
-`reports.csv` (102 candidate reports and screening decisions), `incidents.csv`, `open_codes.csv` (26 open codes),
-`coding_decisions.csv` (decisions of both coders and the adjudicated result per report and code),
-`incident_labels.csv`, `behaviors.csv`, `categories.csv`, `agreement.csv`, `saturation.csv`.
+[taxonomy/examples.md](taxonomy/examples.md) presents illustrated real-world examples for all eight behaviors.
+Report collection and screening are documented in `search_log.csv` (56 search queries) and `reports.csv`
+(102 candidate reports: 74 in coding scope, 7 set aside, and 21 excluded or replaced). Across the 74 included
+reports, we extract 219 verbatim behavioral descriptions (`description_id`, linked to their source via `report_id`)
+and execute a three-step qualitative coding process (eight CSV tables in UTF-8 without BOM):
+
+1. **Independent open coding (`1_*`).** `1_descriptions.csv` lists all 219 extracted source descriptions.
+   `1_open_coding.csv` records `coder1_open_label` and `coder2_open_label` side by side, where two coders
+   independently assign short descriptive labels to each unit (290 distinct open labels in total) prior to codebook
+   construction.
+2. **Card sorting (`2_*`).** `2_card_sorting.csv` consolidates the open labels into 26 cards (`L01–L26`):
+   19 behavior cards grouped into 8 abuse behaviors across 3 categories, and 7 set-aside cards.
+   `2_behaviors.csv` summarizes the number of supporting descriptions and source reports for each behavior.
+3. **Independent relabeling and adjudication (`3_*`).** Applying the resulting codebook independently to all
+   219 descriptions, the two coders achieve exact behavior-set agreement on 197 descriptions (89.95%,
+   Cohen's κ = 0.87) before adjudication. An adjudicator then resolves all 22 disagreements through discussion;
+   `3_adjudication.three.csv` records each description's open labels, independent relabeling decisions
+   (`coder1_relabel`, `coder2_relabel`), final behavior and card assignments, and adjudication rationale.
+   `3_saturation.three.csv` tracks cumulative card and behavior coverage across the 74 reports ordered by
+   publication date (all 8 behaviors are covered within the first 25 reports).
 
 ## Ethics
 
