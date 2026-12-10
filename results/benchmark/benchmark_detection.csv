@@ -347,6 +347,8 @@ spoofed_contributor,BSC065,manthonydj0/gf,abuse,abuse,yes,True
 spoofed_contributor,BSC066,youg78218/0l322like,abuse,abuse,yes,True
 spoofed_contributor,BSC067,basnaav/auto-green,abuse,abuse,yes,True
 spoofed_contributor,BSC068,alott2223/cyber-container-platform,abuse,abuse,yes,True
+spoofed_contributor,BSC069,seaweedfs/goexif,benign,look-alike,no,True
+spoofed_contributor,BSC070,cran/S7,benign,look-alike,no,True
 typo_squatting,BTS003,groupthinking/12-factor-agents,abuse,abuse,yes,True
 typo_squatting,BTS004,8Bit1coin/Metro-UI,abuse,abuse,no,False
 typo_squatting,BTS005,plakidan/bombardier,abuse,abuse,yes,True

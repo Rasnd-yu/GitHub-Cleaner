@@ -20,9 +20,10 @@ across **12,000 GitHub repositories**. Concrete illustrated examples of all eigh
 ### Research Questions & Key Findings
 
 - **RQ1 — Detection Effectiveness** (*How accurate and effective is SPREAD?*)
-  Evaluated on a balanced benchmark of **476** labeled instances covering all eight behaviors, SPREAD achieves an
-  overall **F1 of 0.88** (precision **0.86**, recall **0.90**). Manual verification of **344** detection results on the
-  scanning corpus further validates its performance beyond the benchmark.
+  Evaluated on a balanced benchmark of **478** labeled instances covering all eight behaviors, SPREAD achieves an
+  overall **F1 of 0.88** (precision **0.86**, recall **0.90**). Manual verification on the scanning corpus—covering
+  **344** behavior instances (precision **0.92**, NPV **0.99**) and **60** whole repositories (**0.92** exact match,
+  **0.99** per-behavior agreement)—further validates its performance beyond the benchmark.
 - **RQ2 — Prevalence & Involved Accounts** (*How prevalent are abuse behaviors across repositories, and which accounts are involved?*)
   Across **12,000** repositories (trending, companion, and general), abuse is detected in **7.16%** overall and rises to
   **37.85%** among repositories with ≥ 10,000 stars; the higher prevalence in trending repositories (**14.42%** vs.
@@ -50,7 +51,7 @@ The full ClickHouse database snapshot, trained models, and archived replication 
 ```
 detect.py              run the detectors on a list of repositories
 evaluate.py            precision / recall / F1 against labeled items
-config.json            detector parameters (thresholds of Sec. V-B)
+config.json            detector parameters (thresholds calibrated in Sec. V-A)
 spread/                framework (db.py, data.py, store.py, base.py, runner.py) and detectors/<category>.py
 reference/             fixed reference data used by the detectors (see below)
 data/                  schema.sql and load.py; scan_12k.jsonl (scanned repositories), benchmark.jsonl and
@@ -97,9 +98,9 @@ All detectors read only the database; the reference time is 2026-05-01 (`--as-of
 
 ## Dataset
 
-The dataset holds the GitHub data needed to run the detectors on the 12,000 scanned repositories and the 476 benchmark
+The dataset holds the GitHub data needed to run the detectors on the 12,000 scanned repositories and the 478 benchmark
 repositories with reference time 2026-05-01 (`--as-of`): GH Archive events of these repositories (the event types used
-by the detectors, payloads reduced to the fields they read; observation windows follow Sec. V-B: 2025-05-01 to
+by the detectors, payloads reduced to the fields they read; observation windows follow Sec. IV and the Supplementary Material: 2025-05-01 to
 2026-05-01 for FS, 24 h preceding 2026-05-01 for AU, and full history up to 2026-05-01 for IS, RF, and SC), the window
 activity of the stargazers, repository metadata, READMEs, core developers, account profiles, and commit data collected
 through the GitHub REST / GraphQL APIs. `data/schema.sql` documents every table.
@@ -133,7 +134,7 @@ Run from the repository root, e.g. `python analysis/RQ2_repos.py`; outputs go to
 
 | Script | Paper |
 |---|---|
-| `RQ1_benchmark.py`, `RQ1_verify.py` | RQ1 figure and tables (benchmark, manual verification on the scanning corpus) |
+| `RQ1_benchmark.py`, `RQ1_verify.py`, `RQ1_verify_repo.py` | RQ1 figure, tables, and numbers (benchmark, manual verification on the scanning corpus, repository-level verification) |
 | `RQ2_repos.py` (with `firth.py`), `RQ2_roles.py` | RQ2 prevalence figure, regression table, role table |
 | `RQ3_cooccurrence.py` | RQ3 figure and numbers |
 | `RQ4_profiles.py`, `RQ4_cluster.py`, `RQ4_cluster_draw.py` | RQ4 profile and cluster figures (run in order: profiles -> cluster -> cluster_draw) |

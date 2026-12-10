@@ -158,13 +158,27 @@ plt.rcParams.update({'font.family': [FONT] + SERIF, 'font.size': 8, 'axes.labels
 INK, MUTED = '#1f1f1f', '#6b6b6b'
 GCOL = {'trending': '#2a78d6', 'companion': '#eb6834', 'general': '#1baf7a'}
 GMARK = {'trending': 'o', 'companion': 's', 'general': '^'}
+AVG_COL = '#3d3d3d'
+CELL_FS = 7.5
 BLUES = LinearSegmentedColormap.from_list('seq', ['#f4f8fd', '#cde2fb', '#9ec5f4', '#6da7ec', '#3987e5',
                                                   '#256abf', '#184f95', '#0d366b'])
 
-fig = plt.figure(figsize=(7.16, 2.9))
-gs = fig.add_gridspec(1, 2, width_ratios=[1, 3.1], wspace=0.2, left=0.06, right=0.995, top=0.83, bottom=0.17)
+# layout in inches: (a) top level with the top of the block headers of (b); the Repos row sits right below the column
+# labels and the bottom of (a) is raised so that 'Stars' is level with it (aligned on the drawn text at the end);
+# panel titles bold, centered below
+W, H = 7.16, 2.89
+ROW = 0.225
+CELL_B = 0.59
+REPOS_GAP = 5 / 72
+A_L, A_W = 0.46, 1.36
+B_L, B_R = 2.44, 7.14
+GAP = 0.3
+TITLE_Y = 0.05
+fig = plt.figure(figsize=(W, H))
+fx, fy = (lambda v: v / W), (lambda v: v / H)
 
-ax = fig.add_subplot(gs[0])
+# (a) any abuse by stars per source group (Wilson 95% CI; tiers with < 20 repositories omitted) and the average over all repositories
+ax = axa = fig.add_axes([fx(A_L), fy(CELL_B), fx(A_W), fy(9 * ROW)])
 labs = TIERS['stars'][1]
 x = np.arange(len(labs))
 off = {'trending': -0.14, 'companion': 0.0, 'general': 0.14}
@@ -177,22 +191,27 @@ for g, name, _ in GROUPS:
     ax.vlines(xs, 100 * lo[ok], 100 * hi[ok], color=GCOL[g], lw=1.1, alpha=0.6, zorder=2)
     ax.plot(xs, pr[ok], color=GCOL[g], lw=1.4, marker=GMARK[g], ms=4.8, mec='white', mew=0.7, zorder=3,
             label=f'{name} ({100*d[d.group==g]["any"].mean():.2f}%)')
+avg = 100 * d.groupby('stars_t', observed=False)['any'].mean().reindex(labs)
+ax.plot(x, avg, color=AVG_COL, lw=1.3, ls=(0, (4, 2)), marker='D', ms=3.8, mec='white', mew=0.6, zorder=4,
+        label=f'Average ({100*d["any"].mean():.2f}%)')
 ax.set_xticks(x, labs, fontsize=9)
 ax.tick_params(axis='y', labelsize=9, width=1.1, length=3.5)
 ax.tick_params(axis='x', width=1.1, length=3.5)
-ax.set_xlabel('Stars', fontsize=10)
+ax.set_xlabel('Stars', fontsize=10, labelpad=2)
 ax.set_ylabel('Repositories with abuse (%)', fontsize=10)
 ax.set_ylim(0, 52)
 for sp in ('top', 'right'):
     ax.spines[sp].set_visible(False)
 for sp in ('left', 'bottom'):
     ax.spines[sp].set_linewidth(1.1)
-ax.legend(loc='upper left', frameon=False, handlelength=1.8, borderaxespad=0.1, fontsize=8.5,
-          title='Source group (overall)', title_fontsize=8.5, alignment='left')
-fig.text(0.005, 0.975, '(a) Any abuse by stars', fontsize=9, va='top')
+ax.legend(loc='upper left', frameon=False, handlelength=1.6, borderaxespad=0.1, fontsize=7.5,
+          title='Source group (overall)', title_fontsize=7.5, alignment='left')
+fig.text(fx(A_L + A_W / 2), fy(TITLE_Y), '(a) Any abuse by stars', fontsize=9.5, fontweight='bold',
+         ha='center', va='bottom')
 
-ax = fig.add_subplot(gs[1])
-blocks = [('Source group', 'group', [g for g, _, _ in GROUPS], ['Trend.', 'Comp.', 'Gen.']),
+# (b) prevalence (%) by behavior and repository characteristic, log color scale
+ax = axb = fig.add_axes([fx(B_L), fy(CELL_B), fx(B_R - B_L), fy(9 * ROW)])
+blocks = [('Source group', 'group', [g for g, _, _ in GROUPS], ['T', 'C', 'G']),
           ('Stars', 'stars_t', TIERS['stars'][1], TIERS['stars'][1]),
           ('Active accounts (2 years)', 'contributors_t', TIERS['contributors'][1], TIERS['contributors'][1]),
           ('Age (years)', 'age_years_t', TIERS['age_years'][1], TIERS['age_years'][1])]
@@ -200,7 +219,7 @@ rows_k = [('any', 'Any abuse')] + [(k, ab) for k, _, ab in CATS]
 cols, xt, xpos, pos = [], [], [], 0
 for bi, (title, col, levels, labels) in enumerate(blocks):
     if bi:
-        pos += 0.35
+        pos += GAP
     for lv, lb in zip(levels, labels):
         cols.append((col, lv)); xt.append(lb); xpos.append(pos); pos += 1
 M = np.array([[100 * d.loc[d[c] == lv, k].mean() for c, lv in cols] for k, _ in rows_k])
@@ -212,28 +231,44 @@ for i in range(M.shape[0]):
         fc = '#fafafa' if v == 0 else BLUES(norm(max(v, 0.05)))
         ax.add_patch(plt.Rectangle((xpos[j] - 0.5, i - 0.5), 1, 1, fc=fc, ec='white', lw=1.0))
         dark = v > 0 and norm(v) > 0.62
-        ax.text(xpos[j], i, f'{v:.2f}', ha='center', va='center', fontsize=5.8,
+        ax.text(xpos[j], i, f'{v:.2f}', ha='center', va='center', fontsize=CELL_FS,
                 fontweight='bold' if i == 0 else 'normal',
                 color='white' if dark else (MUTED if v == 0 else INK))
-
-ny = len(rows_k) - 0.5 + 1.15
-for j, nn in enumerate(NN):
-    ax.text(xpos[j], ny, f'{nn:,}', ha='center', va='center', fontsize=6.5, color=INK)
+# bottom row: number of repositories per tier
+ny = len(rows_k) - 0.5 + 1.25
+repos = [ax.text(xpos[j], ny, f'{nn:,}', ha='center', va='center', fontsize=CELL_FS, color=INK, clip_on=False)
+         for j, nn in enumerate(NN)]
 ax.set_xlim(xpos[0] - 0.5, xpos[-1] + 0.5); ax.set_ylim(len(rows_k) - 0.5, -0.5)
-ax.set_xticks(xpos, xt, rotation=0, fontsize=7)
-ax.set_yticks(range(len(rows_k)), [r[1] for r in rows_k], fontsize=7.5)
+ax.set_xticks(xpos, xt, rotation=0, fontsize=CELL_FS)
+ax.set_yticks(range(len(rows_k)), [r[1] for r in rows_k], fontsize=8.5)
 ax.get_yticklabels()[0].set_fontweight('bold')
-ax.text(-0.5 - 0.12, ny, 'Repos', ha='right', va='center', fontsize=7.5, fontweight='bold', color=INK,
-        transform=ax.transData, clip_on=False)
-ax.tick_params(length=0)
+ax.tick_params(length=0, pad=2.5)
+repos.append(ax.text(-0.5 - 0.12, ny, 'Repos', ha='right', va='center', fontsize=8.5, fontweight='bold', color=INK,
+        transform=ax.transData, clip_on=False))
 for sp in ax.spines.values():
     sp.set_visible(False)
-start = 0
+start, heads = 0, []
 for title, col, levels, _ in blocks:
     xs = xpos[start:start + len(levels)]
-    ax.text((xs[0] + xs[-1]) / 2, -0.95, title, ha='center', va='bottom', fontsize=7.5, color=INK)
+    heads.append(ax.text((xs[0] + xs[-1]) / 2, -0.95, title, ha='center', va='bottom', fontsize=8.5, color=INK))
     ax.plot([xs[0] - 0.4, xs[-1] + 0.4], [-0.75, -0.75], color=MUTED, lw=0.6, clip_on=False)
     start += len(levels)
-fig.text(0.315, 0.975, '(b) Prevalence (%) by abuse type and repository characteristic', fontsize=9, va='top')
+fig.text(fx((B_L + B_R) / 2), fy(TITLE_Y), '(b) Prevalence (%) by abuse type and repository characteristic',
+         fontsize=9.5, fontweight='bold', ha='center', va='bottom')
+
+# alignment on the drawn text (inches)
+def ext(t):
+    e = t.get_window_extent(fig.canvas.get_renderer())
+    return e.y0 / fig.dpi, e.y1 / fig.dpi
+fig.canvas.draw()
+top = max(ext(t)[1] for t in heads)
+lab_lo = min(ext(t)[0] for t in axb.get_xticklabels())
+lo, hi = ext(repos[0])
+repos_c = lab_lo - REPOS_GAP - (hi - lo) / 2
+for t in repos:
+    t.set_y(len(rows_k) - 0.5 + (CELL_B - repos_c) / ROW)
+stars_off = CELL_B - sum(ext(axa.xaxis.label)) / 2
+a_b = repos_c + stars_off
+axa.set_position([fx(A_L), fy(a_b), fx(A_W), fy(top - a_b)])
 fig.savefig('analysis/output/RQ2_prevalence.pdf')
 print('saved analysis/output/RQ2_prevalence.pdf')

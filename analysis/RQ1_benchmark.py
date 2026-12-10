@@ -1,4 +1,4 @@
-"""RQ1: detection results on the benchmark (476 instances): P/R/F1 figure, table rows and numbers."""
+"""RQ1: detection results on the benchmark (478 instances): P/R/F1 figure, table rows and numbers."""
 import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT); os.makedirs('analysis/output', exist_ok=True); sys.path.insert(0, os.path.join(ROOT, 'analysis'))

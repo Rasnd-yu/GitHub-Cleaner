@@ -197,14 +197,22 @@ plt.rcParams.update({'font.family': [FONT] + SERIF, 'font.size': 8, 'pdf.fonttyp
 INK, MUTED, FAINT = '#1f1f1f', '#6b6b6b', '#cfcfcf'
 CRUDE, ADJ = '#9BB7D9', '#1B365D'
 ROLE_COL = {'perpetrator': '#1B365D', 'medium': '#4F7CB3', 'victim': '#9BB7D9'}
+TICK_FS, YLAB_FS, XLAB_FS, NOTE_FS, TITLE_FS = 8.5, 9, 9.5, 8, 9.5
 def clean(ax, keep=('left', 'bottom')):
     for sp in ax.spines:
         ax.spines[sp].set_visible(sp in keep)
 
-fig = plt.figure(figsize=(3.5, 4.6))
-gs = fig.add_gridspec(2, 1, height_ratios=[1.0, 1.15], hspace=0.55, left=0.2, right=0.87, top=0.915, bottom=0.085)
+# layout in inches: included at 0.85\textwidth (6.07 in, natural size) in a figure*; (a) left, (b) right, plot areas
+# share top and bottom; panel titles bold, centered below
+W, H = 6.07, 2.6
+AX_B, AX_T = 0.68, 2.6 - 0.29
+A_L, A_W = 0.62, 1.95
+B_L, B_W = 3.42, 2.33
+TITLE_Y = 0.05
+fig = plt.figure(figsize=(W, H))
+fx, fy = (lambda v: v / W), (lambda v: v / H)
 
-ax = fig.add_subplot(gs[0])
+ax = fig.add_axes([fx(A_L), fy(AX_B), fx(A_W), fy(AX_T - AX_B)])
 ys = np.arange(len(pairs))
 for yi, p in zip(ys, pairs):
     for (o, lo, hi, pv), dy, adj in ((p['crude'], -0.17, False), (p['adj'], 0.17, True)):
@@ -213,25 +221,25 @@ for yi, p in zip(ys, pairs):
         ax.plot([lo, hi], [yi + dy] * 2, color=col, lw=1.4, solid_capstyle='round', zorder=2)
         ax.scatter([o], [yi + dy], s=24, marker='o', zorder=3, lw=1.1,
                    facecolor=col if adj else 'white', edgecolor=col)
-    ax.text(250, yi, f'{p["n11"]}', ha='left', va='center', fontsize=8, color=INK, clip_on=False)
-ax.text(250, -0.95, '$n$', ha='left', va='center', fontsize=8, color=INK, clip_on=False)
+    ax.text(250, yi, f'{p["n11"]}', ha='left', va='center', fontsize=NOTE_FS, color=INK, clip_on=False)
+ax.text(250, -0.95, '$n$', ha='left', va='center', fontsize=NOTE_FS, color=INK, clip_on=False)
 ax.axvline(1, color=MUTED, lw=0.8, ls=(0, (3, 2)), zorder=1)
 ax.set_xscale('log')
 ax.set_xlim(0.06, 200)
-ax.set_xticks([0.1, 1, 10, 100], ['0.1', '1', '10', '100'], fontsize=8)
+ax.set_xticks([0.1, 1, 10, 100], ['0.1', '1', '10', '100'], fontsize=TICK_FS)
 ax.minorticks_off()
-ax.set_yticks(ys, [p['pair'].replace('-', ' & ') for p in pairs], fontsize=8.5)
+ax.set_yticks(ys, [p['pair'].replace('-', ' & ') for p in pairs], fontsize=YLAB_FS)
 ax.set_ylim(len(pairs) - 0.5, -0.6)
 ax.tick_params(axis='y', length=0)
-ax.set_xlabel('Odds ratio (log scale, 95% CI)', fontsize=8.5)
+ax.set_xlabel('Odds ratio (log scale, 95% CI)', fontsize=XLAB_FS)
 clean(ax, ('bottom',))
 h1 = ax.scatter([], [], s=24, facecolor='white', edgecolor=CRUDE, lw=1.1)
 h2 = ax.scatter([], [], s=24, facecolor=ADJ, edgecolor=ADJ, lw=1.1)
 ax.legend([h1, h2], ['Crude', 'Adjusted'], loc='lower center', bbox_to_anchor=(0.5, 1.0), ncol=2, frameon=False,
-          fontsize=8, handletextpad=0.2, columnspacing=1.0, borderaxespad=0.1, borderpad=0.1)
-ax.set_title('(a) Pairwise association of behaviors', fontsize=8.5, loc='left', x=-0.25, pad=14, fontweight='bold')
+          fontsize=NOTE_FS, handletextpad=0.2, columnspacing=1.2, borderaxespad=0.1, borderpad=0.1)
+axa = ax
 
-ax = fig.add_subplot(gs[1])
+ax = fig.add_axes([fx(B_L), fy(AX_B), fx(B_W), fy(AX_T - AX_B)])
 ROLE_LAB = {'perpetrator': 'Perpetrators', 'medium': 'Media', 'victim': 'Victims'}
 y, yl, yt, spans = 0.0, [], [], []
 for role in ROLES:
@@ -244,24 +252,28 @@ for role in ROLES:
         ax.scatter([share], [y], s=28, zorder=2, lw=1.2, clip_on=False,
                    facecolor=col if share > 0 else 'white', edgecolor=col)
         lab = f'{v["k"]:,}/{v["n"]:,}' + (f'  (max {v["mx"]})' if v['mx'] >= 2 else '')
-        ax.text(share + 1.3, y, lab, ha='left', va='center', fontsize=7.8, color=INK)
+        ax.text(share + 1.3, y, lab, ha='left', va='center', fontsize=NOTE_FS, color=INK)
         yl.append(y); yt.append(v['ab'])
         y += 1
     spans.append((role, y0, y - 1))
     y += 0.6
 for role, a0, a1 in spans:
-    ax.plot([1.035, 1.035], [a0 - 0.3, a1 + 0.3], color=ROLE_COL[role], lw=2.2, transform=ax.get_yaxis_transform(),
+    ax.plot([1.03, 1.03], [a0 - 0.3, a1 + 0.3], color=ROLE_COL[role], lw=2.2, transform=ax.get_yaxis_transform(),
             clip_on=False, solid_capstyle='butt')
-    ax.text(1.065, (a0 + a1) / 2, ROLE_LAB[role], rotation=270, ha='left', va='center', fontsize=8, fontstyle='italic',
-            color=INK, transform=ax.get_yaxis_transform(), clip_on=False)
-ax.set_yticks(yl, yt, fontsize=8.5)
+    ax.text(1.055, (a0 + a1) / 2, ROLE_LAB[role], rotation=270, ha='left', va='center', fontsize=NOTE_FS,
+            fontstyle='italic', color=INK, transform=ax.get_yaxis_transform(), clip_on=False)
+ax.set_yticks(yl, yt, fontsize=YLAB_FS)
 ax.set_ylim(y - 0.6 - 0.5, -0.6)
 ax.tick_params(axis='y', length=0, pad=6)
 ax.set_xlim(0, 40)
-ax.set_xticks([0, 10, 20, 30, 40], ['0', '10', '20', '30', '40'], fontsize=8)
-ax.set_xlabel('Accounts in two or more repositories (%)', fontsize=8.5)
+ax.set_xticks([0, 10, 20, 30, 40], ['0', '10', '20', '30', '40'], fontsize=TICK_FS)
+ax.set_xlabel('Accounts in two or more repositories (%)', fontsize=XLAB_FS)
 clean(ax, ('bottom',))
-ax.set_title('(b) Accounts recurring across repositories', fontsize=8.5, loc='left', x=-0.25, pad=6, fontweight='bold')
+axb = ax
 
+fig.text(fx(A_L + A_W / 2), fy(TITLE_Y), '(a) Pairwise association of behaviors', fontsize=TITLE_FS,
+         fontweight='bold', ha='center', va='bottom')
+fig.text(fx(B_L + B_W / 2), fy(TITLE_Y), '(b) Accounts recurring across repositories', fontsize=TITLE_FS,
+         fontweight='bold', ha='center', va='bottom')
 fig.savefig('analysis/output/RQ3_cooccurrence.pdf')
 print('saved analysis/output/RQ3_cooccurrence.pdf')
