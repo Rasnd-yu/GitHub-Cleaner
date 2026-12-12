@@ -80,6 +80,11 @@ fsm = a[(a.category == 'fake_stars') & (a.role == 'medium')]
 say(f'  FS media (low-activity stargazers): {fsm.key.nunique()} accounts in {fsm.repo.nunique()} repos; '
     f'share of all media {pc(fsm.key.nunique(), a[a.role=="medium"].key.nunique())}; '
     f'machine {fsm[fsm.machine].key.nunique()}')
+for name, f in (('fake stargazers', 'rabbit_fake_stargazers.csv'), ('reference stargazers', 'rabbit_reference_stargazers.csv')):
+    rb = pd.read_csv(S + f)
+    c = rb[rb.rabbit.isin(['Bot', 'Human'])]
+    say(f'  RABBIT {name}: {len(rb)} accounts; ' + ', '.join(f'{k} {v} ({pc(v, len(rb))})' for k, v in rb.rabbit.value_counts().items())
+        + f'; Bot among classifiable {(c.rabbit == "Bot").sum()}/{len(c)} ({pc((c.rabbit == "Bot").sum(), len(c))})')
 
 say('\nAccounts across repositories and roles:')
 for role in ('perpetrator', 'medium'):

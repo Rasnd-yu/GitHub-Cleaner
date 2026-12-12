@@ -57,7 +57,7 @@ reference/             fixed reference data used by the detectors (see below)
 data/                  schema.sql and load.py; scan_12k.jsonl (scanned repositories), benchmark.jsonl and
                        calibration_set.csv (labeled items with reasons)
 results/benchmark/     detection results and metrics on the benchmark (RQ1)
-results/scan_12k/      detection results and role attribution on the 12,000 repositories (RQ2-RQ4)
+results/scan_12k/      detection results, role attribution, and RABBIT bot classification of stargazers on the 12,000 repositories (RQ2-RQ4)
 analysis/              scripts that produce the figures, tables and numbers of RQ1-RQ4 (inputs in analysis/data/)
 taxonomy/              report collection and three-step coding materials: open coding, card sorting, adjudication, and cumulative coverage (Sec. III)
 ```
