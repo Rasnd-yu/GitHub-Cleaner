@@ -162,6 +162,22 @@ and execute a three-step qualitative coding process (eight CSV tables in UTF-8 w
    `3_saturation.three.csv` tracks cumulative card and behavior coverage across the 74 reports ordered by
    publication date (all 8 behaviors are covered within the first 25 reports).
 
+### Example Source Reports
+
+Representative reports from `taxonomy/reports.csv` illustrating each abuse behavior (see `taxonomy/reports.csv` and
+`taxonomy/3_adjudication.three.csv` for all 74 coded reports):
+
+| Behavior | Example reports |
+|---|---|
+| **Fake Stars (FS)** | [R31: Stargazers Ghost Network (Check Point Research)](https://research.checkpoint.com/2024/stargazers-ghost-network/); [R38: Six Million (Suspected) Fake Stars in GitHub (He et al., ICSE 2026)](https://arxiv.org/abs/2412.13459); [R10: The GitHub Black Market (Wired)](https://www.wired.com/story/github-stars-black-market-coders-cheat/) |
+| **Automatic Updates (AU)** | [R20: GitHub Search Manipulation via Automated Commits (Checkmarx)](https://checkmarx.com/blog/new-technique-to-trick-developers-detected-in-an-open-source-supply-chain-attack/); [R51: The strange tale of ischhfd83 (Sophos)](https://www.sophos.com/en-us/blog/the-strange-tale-of-ischhfd83-when-cybercriminals-eat-their-own); [R43: GitVenom Malicious Repositories (Kaspersky)](https://www.kaspersky.com/blog/malicious-code-in-github/53085/) |
+| **Keyword Stuffing (KS)** | [R45: Thousands of "Mods" and "Cracks" Scam Investigation (timsh.org)](https://timsh.org/github-scam-investigation-thousands-of-mods-and-cracks-stealing-your-data/); [R20: Malicious Repos with Popular Topics (Checkmarx)](https://checkmarx.com/blog/new-technique-to-trick-developers-detected-in-an-open-source-supply-chain-attack/); [R46: Topic Poisoning in Fake "Mods" and "Cracks" (GBHackers)](https://gbhackers.com/new-github-scam/) |
+| **Typo Squatting (TS)** | [R53: Banana Squad Exploits GitHub Repos (ReversingLabs)](https://www.reversinglabs.com/blog/threat-actor-banana-squad-exploits-github-repos-in-new-campaign); [R14: Over 100,000 Infected Repos / Repo Confusion (Apiiro)](https://apiiro.com/blog/malicious-code-campaign-github-repo-confusion-attack/); [R60: Fake OpenClaw Installers on GitHub (Huntress)](https://www.huntress.com/blog/openclaw-github-ghostsocks-infostealer) |
+| **Issue Spam (IS)** | [R48: Fake "Security Alert" Issues on ~12,000 Repos (BleepingComputer)](https://www.bleepingcomputer.com/news/security/fake-security-alert-issues-on-github-use-oauth-app-to-hijack-accounts/); [R36: 'GitHub Scanner' Campaign Abusing Issues (BleepingComputer)](https://www.bleepingcomputer.com/news/security/clever-github-scanner-campaign-abusing-repos-to-push-malware/); [R34: Malware Disguised as Fixes in GitHub Comments (Bitdefender)](https://www.bitdefender.com/blog/hotforsecurity/beware-of-malware-disguised-as-fixes-in-github-comments/) |
+| **Reputation Farming (RF)** | [R28: OpenSSF Warns of Reputation Farming on Closed Issues/PRs (Socket)](https://socket.dev/blog/openssf-warns-of-reputation-farming-using-closed-github-issues-and-prs); [R26: OpenSSF Siren Advisory on Closed Issues/PRs (oss-security)](https://seclists.org/oss-sec/2024/q2/304); [R59: AI Agent Targeting Maintainers for Reputation Farming (InfoWorld)](https://www.infoworld.com/article/4132851/open-source-maintainers-are-being-targeted-by-ai-agent-as-part-of-reputation-farming.html) |
+| **Spoofed Contributor (SC)** | [R6: Unverified Commits & Author Spoofing (Checkmarx)](https://checkmarx.com/blog/unverified-commits-are-you-unknowingly-trusting-attackers-code/); [R42: Systematic Analysis of GitHub Contribution Attribution (Holtgrave et al., NDSS 2025)](https://www.ndss-symposium.org/wp-content/uploads/2025-613-paper.pdf); [R57: GitHub Commit Autopsy (ramimac.me)](https://ramimac.me/commit-autopsy/) |
+| **Fake Stats (FK)** | [R11: 5 Ways Attackers Fool Victims with Fake GitHub Profiles (Checkmarx Zero)](https://zero.checkmarx.com/5-easy-ways-attackers-fool-victims-with-fake-github-profiles); [R5: Understanding Promotion-as-a-Service on GitHub (Du et al., ACSAC 2020)](https://doi.org/10.1145/3427228.3427258); [R56: Developers Are Gaming Their GitHub Profiles (HackerNoon)](https://hackernoon.com/developers-are-gaming-their-github-profiles) |
+
 ## Ethics
 
 All data come from public GitHub pages, GH Archive and the official APIs. Detections are symptoms of suspected abuse,
