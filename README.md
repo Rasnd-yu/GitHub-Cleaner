@@ -162,7 +162,7 @@ and execute a three-step qualitative coding process (eight CSV tables in UTF-8 w
    `3_saturation.three.csv` tracks cumulative card and behavior coverage across the 74 reports ordered by
    publication date (all 8 behaviors are covered within the first 25 reports).
 
-### Real-World Examples by Abuse Behavior
+### Examples by Abuse Behavior
 
 | Abuse Behavior | Examples |
 |---|---|
