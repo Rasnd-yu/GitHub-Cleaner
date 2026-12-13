@@ -162,12 +162,9 @@ and execute a three-step qualitative coding process (eight CSV tables in UTF-8 w
    `3_saturation.three.csv` tracks cumulative card and behavior coverage across the 74 reports ordered by
    publication date (all 8 behaviors are covered within the first 25 reports).
 
-### Example Source Reports
+### Real-World Examples by Abuse Behavior
 
-Representative reports from `taxonomy/reports.csv` illustrating each abuse behavior (see `taxonomy/reports.csv` and
-`taxonomy/3_adjudication.three.csv` for all 74 coded reports):
-
-| Behavior | Example reports |
+| Abuse Behavior | Examples |
 |---|---|
 | **Fake Stars (FS)** | [R38: Six Million (Suspected) Fake Stars in GitHub (He et al., ICSE 2026)](https://arxiv.org/abs/2412.13459); [R32: 3.7 Million Fake GitHub Stars (Socket)](https://socket.dev/blog/3-7-million-fake-github-stars-a-growing-threat-linked-to-scams-and-malware); [R12: Tracking the Fake GitHub Star Black Market (Dagster)](https://dagster.io/blog/fake-stars) |
 | **Automatic Updates (AU)** | [R20: GitHub Search Manipulation via Automated Commits (Checkmarx)](https://checkmarx.com/blog/new-technique-to-trick-developers-detected-in-an-open-source-supply-chain-attack/); [R43: GitVenom Malicious Repositories (Kaspersky)](https://www.kaspersky.com/blog/malicious-code-in-github/53085/); [R52: 100+ Backdoored Malware Repos Traced to Single User (The Register)](https://theregister.com/2025/06/05/backdoored_malware_repos) |
