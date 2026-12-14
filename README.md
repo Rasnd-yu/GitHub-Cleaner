@@ -69,7 +69,7 @@ taxonomy/              report collection and three-step coding materials: open c
    Set `SPREAD_CLICKHOUSE_URL`, `SPREAD_CLICKHOUSE_USER`, `SPREAD_CLICKHOUSE_PASSWORD` if they differ from the defaults
    (`http://127.0.0.1:8123/`, `default`, empty); the database name is `SPREAD_DATABASE` (default `spread`).
 3. Download the dataset bundle from Zenodo ([https://doi.org/10.5281/zenodo.24589827](https://doi.org/10.5281/zenodo.24589827)),
-   which provides the 24 `*.parquet` table files and `models.tar.gz`:
+   which provides the 32 `*.parquet` table files and `models.tar.gz`:
    place the `.parquet` files in a `tables/` directory and load them with `python data/load.py tables/`, and extract
    `models.tar.gz` so that `issue_spam_model.pkl` is placed in `reference/` and `multilingual-e5-base/` (ONNX export of
    `intfloat/multilingual-e5-base`, revision `d128750597153bb5987e10b1c3493a34e5a4502a`) is placed in `reference/models/`.
