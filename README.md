@@ -13,32 +13,32 @@ exploit legitimate discovery, collaboration, and reputation mechanisms to distor
 workflows, and deceive developers.
 
 Through a multivocal literature review and systematic coding of **74 abuse reports**, we distill a
-taxonomy of **8 representative abuse behaviors across 3 categories** — *Discovery Manipulation* (Fake Stars, Automatic
+taxonomy of **8 representative abuse behaviors across 3 categories** - *Discovery Manipulation* (Fake Stars, Automatic
 Updates, Keyword Stuffing, Typo Squatting), *Collaboration Abuse* (Issue Spam, Reputation Farming), and *Credential
-Forgery* (Spoofed Contributor, Fake Stats) — and implement **SPREAD**, a symptom-driven detection framework deployed
+Forgery* (Spoofed Contributor, Fake Stats) - and implement **SPREAD**, a symptom-driven detection framework deployed
 across **12,000 GitHub repositories**. Concrete illustrated examples of all eight behaviors are available in
 **[taxonomy/examples.md](taxonomy/examples.md)**.
 
 ### Research Questions & Key Findings
 
-- **RQ1 — Detection Effectiveness** (*How accurate and effective is SPREAD?*)
+- **RQ1 - Detection Effectiveness** (*How accurate and effective is SPREAD?*)
   Evaluated on a balanced benchmark of **478** labeled instances covering all eight behaviors, SPREAD achieves an
-  overall **F1 of 0.88** (precision **0.86**, recall **0.90**). Manual verification on the scanning corpus—covering
+  overall **F1 of 0.88** (precision **0.86**, recall **0.90**). Manual verification on the scanning corpus - covering
   **344** behavior instances (precision **0.92**, NPV **0.99**) and **60** whole repositories (**0.92** exact match,
-  **0.99** per-behavior agreement)—further validates its performance beyond the benchmark.
-- **RQ2 — Prevalence & Involved Accounts** (*How prevalent are abuse behaviors across repositories, and which accounts are involved?*)
+  **0.99** per-behavior agreement) - further validates its performance beyond the benchmark.
+- **RQ2 - Prevalence & Involved Accounts** (*How prevalent are abuse behaviors across repositories, and which accounts are involved?*)
   Across **12,000** repositories (trending, companion, and general), abuse is detected in **7.16%** overall and rises to
-  **37.85%** among repositories with ≥ 10,000 stars; the higher prevalence in trending repositories (**14.42%** vs.
+  **37.85%** among repositories with >= 10,000 stars; the higher prevalence in trending repositories (**14.42%** vs.
   **2.00%** in general) is largely explained by popularity and activity. Externally initiated *Issue Spam* and
   *Reputation Farming* target popular projects, whereas *Typo Squatting* concentrates in small, young copycats. Among
   **22,231** involved accounts, core developers of externally targeted projects are victims rather than perpetrators,
   and automated accounts mainly act as media for *Issue Spam*.
-- **RQ3 — Co-occurrence Patterns** (*Do abuse behaviors exhibit co-occurrence patterns?*)
+- **RQ3 - Co-occurrence Patterns** (*Do abuse behaviors exhibit co-occurrence patterns?*)
   Only **7.68%** of flagged repositories exhibit more than one behavior, mostly trending repositories. The dominant pair
   (*Issue Spam* and *Reputation Farming*) is largely explained by target popularity and is carried out by different
   accounts. Multi-behavior accounts are predominantly victims or beneficiaries (only one account perpetrates two
   behaviors); abuse accounts instead specialize and recur across repositories within a single behavior.
-- **RQ4 — Account Characteristics** (*What are the characteristics of accounts involved in abuse behaviors?*)
+- **RQ4 - Account Characteristics** (*What are the characteristics of accounts involved in abuse behaviors?*)
   Profiling **21,152** accounts across four roles against non-abuse reference accounts reveals a clear divergence:
   accounts executing externally initiated abuse (fake stargazers, spammers, reputation farmers) are young, inactive, and
   often deleted, forming a distinct low-profile cluster; in contrast, owners conducting internally initiated abuse
@@ -153,12 +153,12 @@ and execute a three-step qualitative coding process (eight CSV tables in UTF-8 w
    `1_open_coding.csv` records `coder1_open_label` and `coder2_open_label` side by side, where two coders
    independently assign short descriptive labels to each unit (290 distinct open labels in total) prior to codebook
    construction.
-2. **Card sorting (`2_*`).** `2_card_sorting.csv` consolidates the open labels into 26 cards (`L01–L26`):
+2. **Card sorting (`2_*`).** `2_card_sorting.csv` consolidates the open labels into 26 cards (`L01-L26`):
    19 behavior cards grouped into 8 abuse behaviors across 3 categories, and 7 set-aside cards.
    `2_behaviors.csv` summarizes the number of supporting descriptions and source reports for each behavior.
 3. **Independent relabeling and adjudication (`3_*`).** Applying the resulting codebook independently to all
    219 descriptions, the two coders achieve exact behavior-set agreement on 197 descriptions (89.95%,
-   Cohen's κ = 0.87) before adjudication. An adjudicator then resolves all 22 disagreements through discussion;
+   Cohen's kappa = 0.87) before adjudication. An adjudicator then resolves all 22 disagreements through discussion;
    `3_adjudication.three.csv` records each description's open labels, independent relabeling decisions
    (`coder1_relabel`, `coder2_relabel`), final behavior and card assignments, and adjudication rationale.
    `3_saturation.three.csv` tracks cumulative card and behavior coverage across the 74 reports ordered by

@@ -31,7 +31,7 @@ This page presents **one concrete, real-world example** for each of the **8 abus
 
 **Observed phenomenon:**
 - The repository accumulated **118 stars** in `2025-06` and **176 stars** in `2025-07`, then abruptly dropped to **3 stars** in `2025-08` and **1 star** in `2025-09`.
-- Among **15** sampled stargazers from the peak month (`2025-07`), **7** were active on GitHub for only **1 day** (1–2 public events in total), and another **4** were active for only **2–3 days** (3–6 events).
+- Among **15** sampled stargazers from the peak month (`2025-07`), **7** were active on GitHub for only **1 day** (1-2 public events in total), and another **4** were active for only **2-3 days** (3-6 events).
 
 ---
 
@@ -44,7 +44,7 @@ This page presents **one concrete, real-world example** for each of the **8 abus
 ![Automatic Updates example: oVErCO1okeD-vitEjS/trading-bot-contract-script](figures/au.png)
 
 **Observed phenomenon:**
-- Between `2026-04-30 00:00` and `2026-05-01 00:00` UTC, the repository recorded **383 pushes** in 24 hours — roughly **1 push every 3.8 minutes**.
+- Between `2026-04-30 00:00` and `2026-05-01 00:00` UTC, the repository recorded **383 pushes** in 24 hours - roughly **1 push every 3.8 minutes**.
 - Sampled commits (such as `34973ef7` and `ac04c3e6`) each added exactly **1 line** (`+1 / -0`) to the `LICENSE` file: an HTML timestamp comment (`<!-- Updated: 2026-04-30 20:22:40 -->`), with no substantive code changes.
 
 ---
@@ -59,7 +59,7 @@ This page presents **one concrete, real-world example** for each of the **8 abus
 
 **Observed phenomenon:**
 - The repository is a Python library for building AI agents; 8 of its topics (`agent`, `agentic-ai`, `agentic-workflow`, `agents`, `agi`, `data-analysis`, `data-visualization`, `llm`) match its README and description.
-- It also attaches **4 trending third-party product names** as topics — `cursor`, `lovable`, `manus`, and `windsurf` — none of which appear anywhere in the repository's description or README.
+- It also attaches **4 trending third-party product names** as topics - `cursor`, `lovable`, `manus`, and `windsurf` - none of which appear anywhere in the repository's description or README.
 
 ---
 
@@ -72,7 +72,7 @@ This page presents **one concrete, real-world example** for each of the **8 abus
 ![Typo Squatting example: groupthinking/12-factor-agents](figures/ts.png)
 
 **Observed phenomenon:**
-- `groupthinking/12-factor-agents` was created on `2025-05-13` — **44 days after** the popular repository `humanlayer/12-factor-agents` (`2025-03-30`, **19,317 stars**, **1,426 forks**).
+- `groupthinking/12-factor-agents` was created on `2025-05-13` - **44 days after** the popular repository `humanlayer/12-factor-agents` (`2025-03-30`, **19,317 stars**, **1,426 forks**).
 - It uses the exact same repository name, is **not** a GitHub fork (`is_fork = False`, **1 star**, **0 forks**), and copies the original project's README almost verbatim (**97.4%** text similarity, including the original author's greeting `"Hi, I'm Dex..."`).
 
 ---
@@ -103,7 +103,7 @@ This page presents **one concrete, real-world example** for each of the **8 abus
 
 **Observed phenomenon:**
 - Four unrelated external accounts (`Charlesdev27`, `Sammiesorrow198`, `Jose1654`, `Skl5gtrdd4`) submitted **5 empty `APPROVED` reviews** (no review comment or code feedback) on four historical pull requests (`#24`, `#73`, `#93`, `#321`).
-- Every approval was posted between **389 and 747 days (over 1–2 years) after** the corresponding PR had already been merged.
+- Every approval was posted between **389 and 747 days (over 1-2 years) after** the corresponding PR had already been merged.
 
 ---
 
@@ -111,7 +111,7 @@ This page presents **one concrete, real-world example** for each of the **8 abus
 
 ### 7. Spoofed Contributor (SC)
 
-**What it is:** Git stores an author name and email inside every commit, and GitHub automatically links that email to the matching GitHub account — **unless** the commit is cryptographically signed, Git does not verify who actually wrote it. In *Spoofed Contributor*, a repository owner pushes an unsigned commit whose Git author metadata is set to a famous developer who has never participated in the repository.
+**What it is:** Git stores an author name and email inside every commit, and GitHub automatically links that email to the matching GitHub account - **unless** the commit is cryptographically signed, Git does not verify who actually wrote it. In *Spoofed Contributor*, a repository owner pushes an unsigned commit whose Git author metadata is set to a famous developer who has never participated in the repository.
 
 **Example:** `mg24242/fx-alert-tool` (`BSC027`)
 
@@ -133,4 +133,4 @@ This page presents **one concrete, real-world example** for each of the **8 abus
 
 **Observed phenomenon:**
 - Account `Tobiasiturre` has **0 followers**, **2 owned repositories**, and **0 total stars**.
-- Its profile README embeds `github-readme-stats` cards (both the summary stats card and top-languages card) configured with `?username=bhaveshlohana` — an unrelated account with **49 followers**, **63 repositories**, and **205 stars**, with different display names and no cross-reference between the two profiles.
+- Its profile README embeds `github-readme-stats` cards (both the summary stats card and top-languages card) configured with `?username=bhaveshlohana` - an unrelated account with **49 followers**, **63 repositories**, and **205 stars**, with different display names and no cross-reference between the two profiles.
