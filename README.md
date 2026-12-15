@@ -1,5 +1,7 @@
 # Weaponizing the Commons: Understanding the Abuse of the GitHub Ecosystem
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24589827.svg)](https://doi.org/10.5281/zenodo.24589827)
+
 Official replication package and detection framework (**SPREAD**) for the paper *Weaponizing the Commons: Understanding
 the Abuse of the GitHub Ecosystem*.
 
@@ -44,7 +46,7 @@ across **12,000 GitHub repositories**. Concrete illustrated examples of all eigh
   evidence rather than static profile metadata.
 
 The full ClickHouse database snapshot, trained models, and archived replication bundle are hosted on Zenodo:
-[https://doi.org/10.5281/zenodo.24589827](https://doi.org/10.5281/zenodo.24589827).
+[https://doi.org/10.5281/zenodo.24589827](https://doi.org/10.5281/zenodo.24589827) ([zenodo.org/records/24589827](https://zenodo.org/records/24589827)).
 
 ## Repository Structure
 
